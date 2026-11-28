@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-27T17:29:04Z",
+  "generatedAt": "2026-11-28T16:12:40Z",
   "channels": [
     {
       "channelID": "f1",
@@ -8,6 +8,17 @@
       "source": "the F1 teams and the FIA",
       "sourceURL": null,
       "videos": [
+        {
+          "id": "xnkVfYBEr-A",
+          "title": "How To Execute The Perfect Las Vegas GP Weekend!",
+          "publishedAt": "2026-11-27T20:00:07Z",
+          "duration": "8:23",
+          "seconds": 503,
+          "thumbnail": "https://i.ytimg.com/vi/xnkVfYBEr-A/maxresdefault.jpg",
+          "source": "Red Bull Racing",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
         {
           "id": "5c0GXSGZBx0",
           "title": "James Vowles Answers Your Las Vegas Grand Prix Fan Questions!",
@@ -412,17 +423,6 @@
           "seconds": 1155,
           "thumbnail": "https://i.ytimg.com/vi/033qwVsOR8A/maxresdefault.jpg",
           "source": "Aston Martin Aramco F1 Team",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "oxppD1J6WWA",
-          "title": "Esteban Ocon and Ryō Hirakawa Drive Shimoyama Test Track",
-          "publishedAt": "2026-08-27T15:00:23Z",
-          "duration": "5:21",
-          "seconds": 321,
-          "thumbnail": "https://i.ytimg.com/vi/oxppD1J6WWA/maxresdefault.jpg",
-          "source": "TGR Haas F1 Team",
           "blockedRegions": [],
           "allowedRegions": []
         },
