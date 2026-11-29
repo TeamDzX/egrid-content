@@ -1,27 +1,48 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T01:23:20Z",
+  "generatedAt": "2026-11-29T19:23:32Z",
   "editions": [
     {
       "id": "2026-11-29-preview",
       "kind": "preview",
-      "title": "This weekend on E-Grid",
+      "title": "Results from the weekend",
       "dateRange": "27–30 November",
-      "intro": "This week closes the season with three rounds across Sunday 29 November: Formula 1 and F2 meet at Lusail for the Qatar Grand Prix, while MotoGP finishes its campaign in Valencia.",
-      "publishedAt": "2026-11-29T01:23:20Z",
-      "expiresAt": "2026-12-04T01:23:20Z",
+      "intro": "This weekend spans three rounds across the calendar, with Formula 1 and MotoGP already run at Lusail and Valencia respectively, their results in hand, while Formula 2's Lusail round still awaits.",
+      "publishedAt": "2026-11-29T19:23:32Z",
+      "expiresAt": "2026-12-04T19:23:32Z",
       "items": [
         {
           "channelID": "f1",
           "channelName": "Formula 1",
           "headline": "Qatar Grand Prix",
           "detail": "Lusail International Circuit, Qatar · Sun 29 Nov",
-          "body": "Round 22 of Formula 1 runs at the Lusail International Circuit on Sunday 29 November, with the race starting at 16:00 UTC. Qualifying takes place the day before at 18:00 UTC, and Andrea Kimi Antonelli heads into it leading Max Verstappen by 98 points in the championship.",
+          "body": "Andrea Kimi Antonelli took his win from second on the grid, finishing 31.5 seconds ahead of Mercedes team-mate George Russell, with McLaren's Oscar Piastri third. The result extended his championship lead over Max Verstappen to 111 points. Fernando Alonso, Lance Stroll and Arvid Lindblad all failed to finish.",
           "date": "2026-11-29",
           "round": 22,
           "facts": [
-            "Qualifying Sat 28 Nov, 18:00 UTC",
-            "Andrea Kimi Antonelli leads the championship by 98 points from Max Verstappen"
+            "Andrea Kimi Antonelli won from 2nd on the grid, 31.5 seconds ahead of George Russell",
+            "Fastest lap: Andrea Kimi Antonelli, 1:25.407",
+            "Did not finish: Fernando Alonso, Lance Stroll and Arvid Lindblad",
+            "Andrea Kimi Antonelli's championship lead over Max Verstappen went from 98 to 111 points over the weekend",
+            "Virtual safety car on lap 11",
+            "Dry, 25°C air and 29°C track"
+          ],
+          "podium": [
+            {
+              "position": 1,
+              "name": "Andrea Kimi Antonelli",
+              "team": "Mercedes"
+            },
+            {
+              "position": 2,
+              "name": "George Russell",
+              "team": "Mercedes"
+            },
+            {
+              "position": 3,
+              "name": "Oscar Piastri",
+              "team": "McLaren"
+            }
           ]
         },
         {
@@ -29,7 +50,7 @@
           "channelName": "Formula 2",
           "headline": "Lusail",
           "detail": "Lusail International Circuit, Qatar · Sun 29 Nov",
-          "body": "Round 13 of Formula 2 comes to Lusail on Sunday 29 November. It runs at the Lusail International Circuit as part of the race weekend.",
+          "body": "Formula 2's Lusail round takes place at the Lusail International Circuit on Sun 29 Nov in Qatar.",
           "date": "2026-11-29",
           "round": 13
         },
@@ -38,11 +59,33 @@
           "channelName": "MotoGP",
           "headline": "Grand Prix of Valencia",
           "detail": "Circuit Ricardo Tormo, Spain · Sun 29 Nov",
-          "body": "MotoGP's season reaches its finale at the Circuit Ricardo Tormo in Spain on Sunday 29 November for round 22. Marc Marquez enters it leading Marco Bezzecchi by 33 points.",
+          "body": "Raul Fernandez won by 2.2 seconds over Marc Marquez, with Pedro Acosta third at Valencia. Fernandez also set a new lap record of 1:29.458 in the dry. The result trimmed Marquez's championship lead over Marco Bezzecchi to 40 points.",
           "date": "2026-11-29",
           "round": 22,
           "facts": [
-            "Marc Marquez leads the championship by 33 points from Marco Bezzecchi"
+            "Raul Fernandez won by 2.2 seconds from Marc Marquez",
+            "Did not finish: Iker Lecuona",
+            "Raul Fernandez set a new lap record, 1:29.458",
+            "Dry, 16°C air and 19°C track",
+            "Saturday's sprint was won by Marco Bezzecchi",
+            "Marc Marquez's championship lead over Marco Bezzecchi went from 43 to 40 points this weekend"
+          ],
+          "podium": [
+            {
+              "position": 1,
+              "name": "Raul Fernandez",
+              "team": "SuperFile Trackhouse MotoGP Team"
+            },
+            {
+              "position": 2,
+              "name": "Marc Marquez",
+              "team": "Ducati Lenovo Team"
+            },
+            {
+              "position": 3,
+              "name": "Pedro Acosta",
+              "team": "Red Bull KTM Factory Racing"
+            }
           ]
         }
       ]
@@ -187,34 +230,34 @@
     {
       "channelID": "motogp",
       "channelName": "MotoGP",
-      "headline": "Grand Prix of Portugal",
-      "detail": "Autódromo Internacional do Algarve, Portugal · Sun 22 Nov",
-      "body": "Marco Bezzecchi took the Grand Prix of Portugal by 3.8 seconds from his Aprilia team-mate Jorge Martin, with SuperFile Trackhouse's Raul Fernandez third. He set a new lap record of 1:39.121 in dry conditions on a 25°C track. Diogo Moreira, Alex Marquez, Pedro Acosta and Johann Zarco did not finish, while Marc Marquez's championship lead over Martin shrank from 60 to 43 points.",
-      "date": "2026-11-22",
-      "round": 21,
+      "headline": "Grand Prix of Valencia",
+      "detail": "Circuit Ricardo Tormo, Spain · Sun 29 Nov",
+      "body": "Raul Fernandez took the Valencia Grand Prix from Marc Marquez by 2.2 seconds, with Pedro Acosta third at Circuit Ricardo Tormo. He set a new lap record of 1:29.458 in dry conditions on a warm track. The result trimmed Marc Marquez's championship lead over Marco Bezzecchi from 43 to 40 points.",
+      "date": "2026-11-29",
+      "round": 22,
       "facts": [
-        "Marco Bezzecchi won by 3.8 seconds from Jorge Martin",
-        "Did not finish: Diogo Moreira, Alex Marquez, Pedro Acosta and Johann Zarco",
-        "Marco Bezzecchi set a new lap record, 1:39.121",
-        "Dry, 19°C air and 25°C track",
+        "Raul Fernandez won by 2.2 seconds from Marc Marquez",
+        "Did not finish: Iker Lecuona",
+        "Raul Fernandez set a new lap record, 1:29.458",
+        "Dry, 16°C air and 19°C track",
         "Saturday's sprint was won by Marco Bezzecchi",
-        "Marc Marquez leads the championship by 33 points from Marco Bezzecchi"
+        "Marc Marquez's championship lead over Marco Bezzecchi went from 43 to 40 points this weekend"
       ],
       "podium": [
         {
           "position": 1,
-          "name": "Marco Bezzecchi",
-          "team": "Aprilia Racing"
+          "name": "Raul Fernandez",
+          "team": "SuperFile Trackhouse MotoGP Team"
         },
         {
           "position": 2,
-          "name": "Jorge Martin",
-          "team": "Aprilia Racing"
+          "name": "Marc Marquez",
+          "team": "Ducati Lenovo Team"
         },
         {
           "position": 3,
-          "name": "Raul Fernandez",
-          "team": "SuperFile Trackhouse MotoGP Team"
+          "name": "Pedro Acosta",
+          "team": "Red Bull KTM Factory Racing"
         }
       ],
       "factsVersion": 4,
@@ -223,29 +266,29 @@
     {
       "channelID": "f1",
       "channelName": "Formula 1",
-      "headline": "Las Vegas Grand Prix",
-      "detail": "Las Vegas Strip Street Circuit, USA · Sun 22 Nov",
-      "body": "Max Verstappen won the Las Vegas Grand Prix from pole, 0.6 seconds ahead of Lando Norris, with McLaren team-mate Oscar Piastri climbing from seventeenth to third. A safety car on lap nineteen shaped the race as Fernando Alonso, Arvid Lindblad, Sergio Pérez and Alexander Albon (who did not start) failed to finish. Andrea Kimi Antonelli's championship lead over Verstappen narrowed from 111 to 98 points.",
-      "date": "2026-11-22",
-      "round": 21,
+      "headline": "Qatar Grand Prix",
+      "detail": "Lusail International Circuit, Qatar · Sun 29 Nov",
+      "body": "Andrea Kimi Antonelli won the Qatar Grand Prix from second on the grid, 31.5 seconds ahead of Mercedes teammate George Russell, with Oscar Piastri third at Lusail. He set the fastest lap in dry conditions and made two stops on medium then hard tyres. The victory extended his championship lead over Max Verstappen from 98 to 111 points.",
+      "date": "2026-11-29",
+      "round": 22,
       "facts": [
-        "Max Verstappen won from pole, 0.6 seconds ahead of Lando Norris",
-        "Biggest climbers: Oscar Piastri from 17th to 3rd and Carlos Sainz from 20th to 8th",
-        "Fastest lap: Liam Lawson, 1:35.591",
-        "Did not finish: Fernando Alonso, Arvid Lindblad, Sergio Pérez and Alexander Albon (did not start)",
-        "Andrea Kimi Antonelli's championship lead over Max Verstappen went from 111 to 98 points over the weekend",
-        "Safety car on lap 19"
+        "Andrea Kimi Antonelli won from 2nd on the grid, 31.5 seconds ahead of George Russell",
+        "Fastest lap: Andrea Kimi Antonelli, 1:25.407",
+        "Did not finish: Fernando Alonso, Lance Stroll and Arvid Lindblad",
+        "Andrea Kimi Antonelli's championship lead over Max Verstappen went from 98 to 111 points over the weekend",
+        "Virtual safety car on lap 11",
+        "Dry, 25°C air and 29°C track"
       ],
       "podium": [
         {
           "position": 1,
-          "name": "Max Verstappen",
-          "team": "Red Bull"
+          "name": "Andrea Kimi Antonelli",
+          "team": "Mercedes"
         },
         {
           "position": 2,
-          "name": "Lando Norris",
-          "team": "McLaren"
+          "name": "George Russell",
+          "team": "Mercedes"
         },
         {
           "position": 3,
