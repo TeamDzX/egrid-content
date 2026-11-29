@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-28T16:12:40Z",
+  "generatedAt": "2026-11-29T16:17:41Z",
   "channels": [
     {
       "channelID": "f1",
@@ -451,6 +451,20 @@
       ],
       "externalVideos": [
         {
+          "id": "XgIpc_kWIwo",
+          "title": "Qualifying Highlights | 2026 Qatar Grand Prix",
+          "publishedAt": "2026-11-28T19:52:43Z",
+          "duration": "8:18",
+          "seconds": 498,
+          "thumbnail": "https://i.ytimg.com/vi/XgIpc_kWIwo/maxresdefault.jpg",
+          "source": "FORMULA 1",
+          "blockedRegions": [
+            "BY",
+            "RU"
+          ],
+          "allowedRegions": []
+        },
+        {
           "id": "Vyk_6bNm7lo",
           "title": "Race Highlights | 2026 Las Vegas Grand Prix",
           "publishedAt": "2026-11-22T07:03:23Z",
@@ -569,34 +583,6 @@
           "duration": "8:02",
           "seconds": 482,
           "thumbnail": "https://i.ytimg.com/vi/ohgEehLtucc/maxresdefault.jpg",
-          "source": "FORMULA 1",
-          "blockedRegions": [
-            "BY",
-            "RU"
-          ],
-          "allowedRegions": []
-        },
-        {
-          "id": "ofZbJdPaH3A",
-          "title": "Qualifying Highlights | 2026 Singapore Grand Prix",
-          "publishedAt": "2026-10-10T15:09:19Z",
-          "duration": "8:06",
-          "seconds": 486,
-          "thumbnail": "https://i.ytimg.com/vi/ofZbJdPaH3A/maxresdefault.jpg",
-          "source": "FORMULA 1",
-          "blockedRegions": [
-            "BY",
-            "RU"
-          ],
-          "allowedRegions": []
-        },
-        {
-          "id": "Rf7NEIpm5vI",
-          "title": "Sprint Highlights | 2026 Singapore Grand Prix",
-          "publishedAt": "2026-10-10T11:14:59Z",
-          "duration": "8:01",
-          "seconds": 481,
-          "thumbnail": "https://i.ytimg.com/vi/Rf7NEIpm5vI/maxresdefault.jpg",
           "source": "FORMULA 1",
           "blockedRegions": [
             "BY",
@@ -1503,6 +1489,61 @@
       "sourceURL": "https://www.youtube.com/channel/UC5lTEvtwu6SR3LMSmU9VZ2Q",
       "videos": [
         {
+          "id": "H58Wt_8Ekys",
+          "title": "ALL EYES ON THE ROCKET | Ronnie O'Sullivan vs Jack Lisowski | Leasing Options UK Championship 2026",
+          "publishedAt": "2026-11-29T13:54:20Z",
+          "duration": "8:24",
+          "seconds": 504,
+          "thumbnail": "https://i.ytimg.com/vi/H58Wt_8Ekys/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "KMS3fiSg1Es",
+          "title": "ALL-CHINESE DECIDER! | Chang Bingyu vs Zhou Yuelong | Leasing Options UK Championship 2026",
+          "publishedAt": "2026-11-28T23:49:28Z",
+          "duration": "8:24",
+          "seconds": 504,
+          "thumbnail": "https://i.ytimg.com/vi/KMS3fiSg1Es/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "jKgJDvs7mrw",
+          "title": "MAMMOTH BLACK BALL BATTLE! | Chang Bingyu vs Zhou Yuelong | Leasing Options UK Championship 2026",
+          "publishedAt": "2026-11-28T20:41:32Z",
+          "duration": "8:03",
+          "seconds": 483,
+          "thumbnail": "https://i.ytimg.com/vi/jKgJDvs7mrw/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "xYuh4n5d9mk",
+          "title": "WILLIAMS vs MAGUIRE DECIDER! | Leasing Options UK Championship 2026",
+          "publishedAt": "2026-11-28T19:08:17Z",
+          "duration": "13:31",
+          "seconds": 811,
+          "thumbnail": "https://i.ytimg.com/vi/xYuh4n5d9mk/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "e7fawSAHOFI",
+          "title": "TITLE DEFENCE GETS UNDERWAY! | Mark Selby vs Matthew Selt | Leasing Options UK Championship 2026",
+          "publishedAt": "2026-11-28T18:14:30Z",
+          "duration": "8:06",
+          "seconds": 486,
+          "thumbnail": "https://i.ytimg.com/vi/e7fawSAHOFI/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
           "id": "vhN0EjvbkhY",
           "title": "DRAMA TO THE END! Pang Junxu vs Riley Powell | 2026 Leasing Options UK Championship Qualifiers",
           "publishedAt": "2026-11-24T14:19:48Z",
@@ -1575,61 +1616,6 @@
           "duration": "9:32",
           "seconds": 572,
           "thumbnail": "https://i.ytimg.com/vi/G9fDw-L3-PI/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "oNzngWJPM-k",
-          "title": "RECORD CROWD, BIG QUALITY! | Ronnie O’Sullivan vs Marco Fu | Hong Kong Masters 2022",
-          "publishedAt": "2026-11-13T14:00:10Z",
-          "duration": "2:27:30",
-          "seconds": 8850,
-          "thumbnail": "https://i.ytimg.com/vi/oNzngWJPM-k/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "UBzL5sHqwX0",
-          "title": "ONE OF THE ALL-TIME GREAT FINALS! | John Higgins vs Kyren Wilson | International Championship 2026",
-          "publishedAt": "2026-11-07T14:56:14Z",
-          "duration": "18:52",
-          "seconds": 1132,
-          "thumbnail": "https://i.ytimg.com/vi/UBzL5sHqwX0/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "WlynCyQbdy4",
-          "title": "GRAND MASTER AT WORK! | John Higgins vs Kyren Wilson | International Championship 2026",
-          "publishedAt": "2026-11-07T08:34:23Z",
-          "duration": "11:55",
-          "seconds": 715,
-          "thumbnail": "https://i.ytimg.com/vi/WlynCyQbdy4/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "DmiIWR0RcGc",
-          "title": "STUNNING PERFORMANCE! John Higgins vs Chang Bingyu | International Championship 2026",
-          "publishedAt": "2026-11-06T12:42:30Z",
-          "duration": "15:52",
-          "seconds": 952,
-          "thumbnail": "https://i.ytimg.com/vi/DmiIWR0RcGc/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "QbSS2F6B1y4",
-          "title": "LIFE IN THE OLD DOG YET! | John Higgins vs Chang Bingyu | International Championship 2026",
-          "publishedAt": "2026-11-06T09:25:35Z",
-          "duration": "13:43",
-          "seconds": 823,
-          "thumbnail": "https://i.ytimg.com/vi/QbSS2F6B1y4/maxresdefault.jpg",
           "source": "WST",
           "blockedRegions": [],
           "allowedRegions": []
