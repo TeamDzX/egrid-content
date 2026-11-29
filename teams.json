@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-11-28T16:22:11Z",
+ "generatedAt": "2026-11-29T16:28:43Z",
  "teams": [
   {
    "id": "f1-mercedes",
@@ -29,11 +29,11 @@
     ]
    },
    "review": {
-    "summary": "Mercedes lead the championship with 666 points after 21 rounds, twelve wins and 24 podiums. Andrea Kimi Antonelli tops the drivers' standings ahead of George Russell, their points well apart.",
-    "lastRace": "Antonelli finished fourth from sixth on the grid to claim 12 points, while Russell dropped back from second to ninth for two points.",
+    "summary": "Mercedes lead the championship after 21 rounds with 666 points, twelve wins and 24 podiums. Antonelli tops the drivers' standings on 402 points, ahead of Russell who sits fourth on 264.",
+    "lastRace": "At the Las Vegas Grand Prix, Antonelli finished fourth from sixth on the grid to claim 12 points, while Russell dropped from second to ninth, scoring two.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
     "name": "Las Vegas Grand Prix",
     "round": 21,
@@ -83,11 +83,11 @@
     ]
    },
    "review": {
-    "summary": "Ferrari are second with 517 points after 21 rounds, two wins and 13 podiums. Lewis Hamilton leads the pair ahead of Charles Leclerc, their points close together.",
-    "lastRace": "Hamilton recovered to seventh from eleventh on the grid for six points, while Leclerc finished tenth from tenth for a single point.",
+    "summary": "Ferrari sit second with 517 points after 21 rounds, two wins and thirteen podiums. Hamilton leads their pair on 267 points, ahead of Leclerc who sits sixth on 250.",
+    "lastRace": "At the Las Vegas Grand Prix, Hamilton recovered from eleventh to finish seventh for six points, while Leclerc held tenth for a single point.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
     "name": "Las Vegas Grand Prix",
     "round": 21,
@@ -142,11 +142,11 @@
     ]
    },
    "review": {
-    "summary": "Red Bull are third with 440 points after 21 rounds, four wins and 16 podiums. Max Verstappen leads their drivers well clear of Isack Hadjar and Liam Lawson.",
-    "lastRace": "Verstappen won from the front row for 25 points, while Isack Hadjar faded from fourth to fifteenth without scoring.",
+    "summary": "Red Bull are third with 440 points after 21 rounds — four wins and sixteen podiums. Verstappen is second among the drivers on 304 points, well ahead of Hadjar (122) and Lawson (89).",
+    "lastRace": "At the Las Vegas Grand Prix, Verstappen won from the front-row start to take 25 points, while Hadjar faded from fourth to finish fifteenth without scoring.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
     "name": "Las Vegas Grand Prix",
     "round": 21,
@@ -196,11 +196,11 @@
     ]
    },
    "review": {
-    "summary": "McLaren are fourth with 431 points after 21 rounds, three wins and 10 podiums. Lando Norris leads the pair ahead of Oscar Piastri.",
-    "lastRace": "Norris came second from third on the grid for 18 points, while Piastri climbed from seventeenth to take the podium and 15 points.",
+    "summary": "McLaren are fourth with 431 points across 21 rounds, three wins and ten podiums. Norris leads the pair on 264 points, ahead of Piastri on 167.",
+    "lastRace": "At the Las Vegas Grand Prix, Norris finished second from third on the grid for 18 points, while Piastri climbed from seventeenth to a podium in third, claiming 15.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
     "name": "Las Vegas Grand Prix",
     "round": 21,
@@ -250,11 +250,11 @@
     ]
    },
    "review": {
-    "summary": "RB F1 Team are fifth with 114 points after 21 rounds and no wins or podiums. Arvid Lindblad leads their drivers ahead of Yuki Tsunoda.",
-    "lastRace": "Lindblad retired from fifth on the grid without scoring, while Liam Lawson finished fourteenth from seventh.",
+    "summary": "RB F1 Team are fifth with 114 points after 21 rounds and have yet to win or reach a podium. Lindblad is their strongest driver on 38 points, well clear of Tsunoda on one.",
+    "lastRace": "At the Las Vegas Grand Prix, Lawson finished fourteenth from seventh for no points, while Lindblad retired from fifth on the grid.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
     "name": "Las Vegas Grand Prix",
     "round": 21,
@@ -304,11 +304,11 @@
     ]
    },
    "review": {
-    "summary": "Alpine are sixth with 87 points after 21 rounds and no wins or podiums. Pierre Gasly leads the pair ahead of Franco Colapinto.",
-    "lastRace": "Gasly climbed to fifth from eighth on the grid for ten points, while Colapinto finished sixth from ninth for eight.",
+    "summary": "Alpine are sixth with 87 points over 21 rounds, without a win or podium. Gasly leads the pair on 52 points, ahead of Colapinto on 35.",
+    "lastRace": "At the Las Vegas Grand Prix, Gasly finished fifth from eighth for ten points and Colapinto sixth from ninth for eight.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
     "name": "Las Vegas Grand Prix",
     "round": 21,
@@ -368,11 +368,11 @@
     ]
    },
    "review": {
-    "summary": "Haas are seventh with 31 points after 21 rounds. Oliver Bearman leads the drivers well ahead of Esteban Ocon, Ryo Hirakawa and Rafael Camara.",
-    "lastRace": "Bearman recovered to thirteenth from twenty-second on the grid without scoring, while Rafael Camara finished sixteenth from fifteenth.",
+    "summary": "Haas are seventh with 31 points after 21 rounds and have not won or reached a podium. Bearman leads the team on 23 points, clear of Ocon (7), Hirakawa (1) and Camara (0).",
+    "lastRace": "At the Las Vegas Grand Prix, Bearman recovered from twenty-second to finish thirteenth for no points, while Camara took sixteenth from fifteenth on the grid.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
     "name": "Las Vegas Grand Prix",
     "round": 21,
@@ -422,11 +422,11 @@
     ]
    },
    "review": {
-    "summary": "Audi are eighth with 28 points after 21 rounds. Gabriel Bortoleto and Nico Hülkenberg are level on 14 points each.",
-    "lastRace": "Hülkenberg finished eleventh from twelfth without scoring, while Bortoleto came in twelfth from thirteenth.",
+    "summary": "Audi are eighth with 28 points across 21 rounds and have not won or reached a podium. Bortoleto and Hülkenberg are level on 14 points each.",
+    "lastRace": "At the Las Vegas Grand Prix, Hülkenberg finished eleventh from twelfth and Bortoleto twelfth from thirteenth, neither scoring a point.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
     "name": "Las Vegas Grand Prix",
     "round": 21,
@@ -476,11 +476,11 @@
     ]
    },
    "review": {
-    "summary": "Williams are ninth with 16 points after 21 rounds. Carlos Sainz leads the pair ahead of Alexander Albon.",
-    "lastRace": "Sainz fought back from twentieth to eighth for four points, while Albon did not start from his grid slot.",
+    "summary": "Williams are ninth with 16 points after 21 rounds, without a win or podium. Sainz leads the pair on 11 points, ahead of Albon on 5.",
+    "lastRace": "At the Las Vegas Grand Prix, Sainz climbed from twentieth to finish eighth for four points, while Albon did not start from fourteen on the grid.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
     "name": "Las Vegas Grand Prix",
     "round": 21,
@@ -530,11 +530,11 @@
     ]
    },
    "review": {
-    "summary": "Aston Martin are tenth with 7 points after 21 rounds. Fernando Alonso leads the pair ahead of Lance Stroll.",
-    "lastRace": "Stroll finished seventeenth from twenty-first without scoring, while Alonso retired from eighteenth on the grid.",
+    "summary": "Aston Martin are tenth with just 7 points across 21 rounds and have not won or reached a podium. Alonso lead the team on 7 points, ahead of Stroll on zero.",
+    "lastRace": "At the Las Vegas Grand Prix, Stroll finished seventeenth from twenty-first for no points, while Alonso retired from eighteenth on the grid.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
     "name": "Las Vegas Grand Prix",
     "round": 21,
@@ -584,11 +584,11 @@
     ]
    },
    "review": {
-    "summary": "Cadillac are eleventh with zero points after 21 rounds, having scored nothing through Valtteri Bottas and Sergio Pérez.",
-    "lastRace": "Bottas finished eighteenth from nineteenth without scoring, while Pérez retired from sixteenth on the grid.",
+    "summary": "Cadillac are eleventh with no points after 21 rounds and have not won or reached a podium. Both Bottas and Pérez remain on zero.",
+    "lastRace": "At the Las Vegas Grand Prix, Bottas finished eighteenth from nineteenth, while Pérez retired from sixteenth on the grid, neither scoring a point.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
     "name": "Las Vegas Grand Prix",
     "round": 21,
@@ -621,19 +621,19 @@
    "season": {
     "position": 1,
     "points": null,
-    "rounds": 20,
+    "rounds": 21,
     "wins": 8,
-    "podiums": 16,
+    "podiums": 17,
     "members": [
      {
       "name": "Marc Marquez",
       "position": 1,
-      "points": 439
+      "points": 459
      },
      {
       "name": "Fabio Di Giannantonio",
       "position": 6,
-      "points": 303
+      "points": 310
      },
      {
       "name": "Alex Marquez",
@@ -648,7 +648,7 @@
      {
       "name": "Fermin Aldeguer",
       "position": 11,
-      "points": 139
+      "points": 148
      },
      {
       "name": "Franco Morbidelli",
@@ -668,53 +668,46 @@
     ]
    },
    "review": {
-    "summary": "Ducati are the 1st-ranked manufacturer in MotoGP after 20 rounds, with 8 wins and 16 podiums. Marc Marquez is their best-placed rider, 1st overall.",
-    "lastRace": "At the Grand Prix of Portugal, Fabio Di Giannantonio finished 4th; Fermin Aldeguer finished 6th; Marc Marquez finished 8th; Iker Lecuona finished 10th; Franco Morbidelli finished 15th; Alex Marquez did not finish (OUTSTND).",
+    "summary": "Ducati are the 1st-ranked manufacturer in MotoGP after 21 rounds, with 8 wins and 17 podiums. Marc Marquez is their best-placed rider, 1st overall.",
+    "lastRace": "At the Grand Prix of Valencia, Marc Marquez finished 2nd; Fermin Aldeguer finished 7th; Fabio Di Giannantonio finished 9th; Franco Morbidelli finished 16th; Iker Lecuona did not finish (OUTSTND).",
     "writer": "template"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
-    "name": "Grand Prix of Portugal",
-    "round": 20,
-    "date": "2026-11-22",
+    "name": "Grand Prix of Valencia",
+    "round": 21,
+    "date": "2026-11-29",
     "lines": [
      {
-      "name": "Fabio Di Giannantonio",
-      "position": 4,
+      "name": "Marc Marquez",
+      "position": 2,
       "grid": null,
-      "points": 13.0,
+      "points": 20.0,
       "status": "INSTND"
      },
      {
       "name": "Fermin Aldeguer",
-      "position": 6,
+      "position": 7,
       "grid": null,
-      "points": 10.0,
+      "points": 9.0,
       "status": "INSTND"
      },
      {
-      "name": "Marc Marquez",
-      "position": 8,
+      "name": "Fabio Di Giannantonio",
+      "position": 9,
       "grid": null,
-      "points": 8.0,
-      "status": "INSTND"
-     },
-     {
-      "name": "Iker Lecuona",
-      "position": 10,
-      "grid": null,
-      "points": 6.0,
+      "points": 7.0,
       "status": "INSTND"
      },
      {
       "name": "Franco Morbidelli",
-      "position": 15,
+      "position": 16,
       "grid": null,
-      "points": 1.0,
+      "points": 0.0,
       "status": "INSTND"
      },
      {
-      "name": "Alex Marquez",
+      "name": "Iker Lecuona",
       "position": null,
       "grid": null,
       "points": 0.0,
@@ -733,29 +726,29 @@
    "season": {
     "position": 2,
     "points": null,
-    "rounds": 20,
-    "wins": 10,
-    "podiums": 36,
+    "rounds": 21,
+    "wins": 11,
+    "podiums": 37,
     "members": [
      {
       "name": "Marco Bezzecchi",
       "position": 2,
-      "points": 406
+      "points": 419
      },
      {
       "name": "Jorge Martin",
       "position": 3,
-      "points": 405
+      "points": 416
      },
      {
       "name": "Ai Ogura",
       "position": 5,
-      "points": 315
+      "points": 325
      },
      {
       "name": "Raul Fernandez",
       "position": 7,
-      "points": 283
+      "points": 308
      },
      {
       "name": "Lorenzo Savadori",
@@ -765,42 +758,42 @@
     ]
    },
    "review": {
-    "summary": "Aprilia are the 2nd-ranked manufacturer in MotoGP after 20 rounds, with 10 wins and 36 podiums. Marco Bezzecchi is their best-placed rider, 2nd overall.",
-    "lastRace": "At the Grand Prix of Portugal, Marco Bezzecchi finished 1st; Jorge Martin finished 2nd; Raul Fernandez finished 3rd; Ai Ogura finished 5th.",
+    "summary": "Aprilia are the 2nd-ranked manufacturer in MotoGP after 21 rounds, with 11 wins and 37 podiums. Marco Bezzecchi is their best-placed rider, 2nd overall.",
+    "lastRace": "At the Grand Prix of Valencia, Raul Fernandez finished 1st; Marco Bezzecchi finished 4th; Jorge Martin finished 5th; Ai Ogura finished 6th.",
     "writer": "template"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
-    "name": "Grand Prix of Portugal",
-    "round": 20,
-    "date": "2026-11-22",
+    "name": "Grand Prix of Valencia",
+    "round": 21,
+    "date": "2026-11-29",
     "lines": [
      {
-      "name": "Marco Bezzecchi",
+      "name": "Raul Fernandez",
       "position": 1,
       "grid": null,
       "points": 25.0,
       "status": "INSTND"
      },
      {
-      "name": "Jorge Martin",
-      "position": 2,
+      "name": "Marco Bezzecchi",
+      "position": 4,
       "grid": null,
-      "points": 20.0,
+      "points": 13.0,
       "status": "INSTND"
      },
      {
-      "name": "Raul Fernandez",
-      "position": 3,
+      "name": "Jorge Martin",
+      "position": 5,
       "grid": null,
-      "points": 16.0,
+      "points": 11.0,
       "status": "INSTND"
      },
      {
       "name": "Ai Ogura",
-      "position": 5,
+      "position": 6,
       "grid": null,
-      "points": 11.0,
+      "points": 10.0,
       "status": "INSTND"
      }
     ]
@@ -816,19 +809,19 @@
    "season": {
     "position": 3,
     "points": null,
-    "rounds": 20,
+    "rounds": 21,
     "wins": 2,
-    "podiums": 8,
+    "podiums": 9,
     "members": [
      {
       "name": "Pedro Acosta",
       "position": 4,
-      "points": 318
+      "points": 334
      },
      {
       "name": "Enea Bastianini",
       "position": 10,
-      "points": 159
+      "points": 167
      },
      {
       "name": "Brad Binder",
@@ -843,7 +836,7 @@
      {
       "name": "Pol Espargaro",
       "position": 24,
-      "points": 6
+      "points": 11
      },
      {
       "name": "Jonas Folger",
@@ -853,43 +846,43 @@
     ]
    },
    "review": {
-    "summary": "KTM are the 3rd-ranked manufacturer in MotoGP after 20 rounds, with 2 wins and 8 podiums. Pedro Acosta is their best-placed rider, 4th overall.",
-    "lastRace": "At the Grand Prix of Portugal, Brad Binder finished 7th; Enea Bastianini finished 11th; Pol Espargaro finished 16th; Pedro Acosta did not finish (OUTSTND).",
+    "summary": "KTM are the 3rd-ranked manufacturer in MotoGP after 21 rounds, with 2 wins and 9 podiums. Pedro Acosta is their best-placed rider, 4th overall.",
+    "lastRace": "At the Grand Prix of Valencia, Pedro Acosta finished 3rd; Enea Bastianini finished 8th; Pol Espargaro finished 11th; Brad Binder finished 17th.",
     "writer": "template"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
-    "name": "Grand Prix of Portugal",
-    "round": 20,
-    "date": "2026-11-22",
+    "name": "Grand Prix of Valencia",
+    "round": 21,
+    "date": "2026-11-29",
     "lines": [
      {
-      "name": "Brad Binder",
-      "position": 7,
+      "name": "Pedro Acosta",
+      "position": 3,
       "grid": null,
-      "points": 9.0,
+      "points": 16.0,
       "status": "INSTND"
      },
      {
       "name": "Enea Bastianini",
+      "position": 8,
+      "grid": null,
+      "points": 8.0,
+      "status": "INSTND"
+     },
+     {
+      "name": "Pol Espargaro",
       "position": 11,
       "grid": null,
       "points": 5.0,
       "status": "INSTND"
      },
      {
-      "name": "Pol Espargaro",
-      "position": 16,
+      "name": "Brad Binder",
+      "position": 17,
       "grid": null,
       "points": 0.0,
       "status": "INSTND"
-     },
-     {
-      "name": "Pedro Acosta",
-      "position": null,
-      "grid": null,
-      "points": 0.0,
-      "status": "OUTSTND"
      }
     ]
    }
@@ -904,29 +897,29 @@
    "season": {
     "position": 4,
     "points": null,
-    "rounds": 20,
+    "rounds": 21,
     "wins": 0,
     "podiums": 0,
     "members": [
      {
       "name": "Luca Marini",
       "position": 13,
-      "points": 124
+      "points": 125
      },
      {
       "name": "Diogo Moreira",
       "position": 15,
-      "points": 78
+      "points": 82
      },
      {
       "name": "Johann Zarco",
       "position": 17,
-      "points": 63
+      "points": 66
      },
      {
       "name": "Joan Mir",
-      "position": 19,
-      "points": 33
+      "position": 18,
+      "points": 39
      },
      {
       "name": "Somkiat Chantra",
@@ -956,43 +949,43 @@
     ]
    },
    "review": {
-    "summary": "Honda are the 4th-ranked manufacturer in MotoGP after 20 rounds. Luca Marini is their best-placed rider, 13th overall.",
-    "lastRace": "At the Grand Prix of Portugal, Luca Marini finished 9th; Jake Dixon finished 17th; Diogo Moreira did not finish (OUTSTND); Johann Zarco did not finish (NOTFINISHFIRST).",
+    "summary": "Honda are the 4th-ranked manufacturer in MotoGP after 21 rounds. Luca Marini is their best-placed rider, 13th overall.",
+    "lastRace": "At the Grand Prix of Valencia, Joan Mir finished 10th; Diogo Moreira finished 12th; Johann Zarco finished 13th; Luca Marini finished 15th.",
     "writer": "template"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
-    "name": "Grand Prix of Portugal",
-    "round": 20,
-    "date": "2026-11-22",
+    "name": "Grand Prix of Valencia",
+    "round": 21,
+    "date": "2026-11-29",
     "lines": [
      {
-      "name": "Luca Marini",
-      "position": 9,
+      "name": "Joan Mir",
+      "position": 10,
       "grid": null,
-      "points": 7.0,
-      "status": "INSTND"
-     },
-     {
-      "name": "Jake Dixon",
-      "position": 17,
-      "grid": null,
-      "points": 0.0,
+      "points": 6.0,
       "status": "INSTND"
      },
      {
       "name": "Diogo Moreira",
-      "position": null,
+      "position": 12,
       "grid": null,
-      "points": 0.0,
-      "status": "OUTSTND"
+      "points": 4.0,
+      "status": "INSTND"
      },
      {
       "name": "Johann Zarco",
-      "position": null,
+      "position": 13,
       "grid": null,
-      "points": 0.0,
-      "status": "NOTFINISHFIRST"
+      "points": 3.0,
+      "status": "INSTND"
+     },
+     {
+      "name": "Luca Marini",
+      "position": 15,
+      "grid": null,
+      "points": 1.0,
+      "status": "INSTND"
      }
     ]
    }
@@ -1007,18 +1000,18 @@
    "season": {
     "position": 5,
     "points": null,
-    "rounds": 20,
+    "rounds": 21,
     "wins": 0,
     "podiums": 0,
     "members": [
      {
       "name": "Fabio Quartararo",
       "position": 14,
-      "points": 85
+      "points": 87
      },
      {
       "name": "Jack Miller",
-      "position": 18,
+      "position": 19,
       "points": 34
      },
      {
@@ -1039,40 +1032,40 @@
     ]
    },
    "review": {
-    "summary": "Yamaha are the 5th-ranked manufacturer in MotoGP after 20 rounds. Fabio Quartararo is their best-placed rider, 14th overall.",
-    "lastRace": "At the Grand Prix of Portugal, Fabio Quartararo finished 12th; Jack Miller finished 13th; Alex Rins finished 14th; Augusto Fernandez finished 18th.",
+    "summary": "Yamaha are the 5th-ranked manufacturer in MotoGP after 21 rounds. Fabio Quartararo is their best-placed rider, 14th overall.",
+    "lastRace": "At the Grand Prix of Valencia, Fabio Quartararo finished 14th; Alex Rins finished 18th; Augusto Fernandez finished 19th; Jack Miller finished 20th.",
     "writer": "template"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
-    "name": "Grand Prix of Portugal",
-    "round": 20,
-    "date": "2026-11-22",
+    "name": "Grand Prix of Valencia",
+    "round": 21,
+    "date": "2026-11-29",
     "lines": [
      {
       "name": "Fabio Quartararo",
-      "position": 12,
-      "grid": null,
-      "points": 4.0,
-      "status": "INSTND"
-     },
-     {
-      "name": "Jack Miller",
-      "position": 13,
-      "grid": null,
-      "points": 3.0,
-      "status": "INSTND"
-     },
-     {
-      "name": "Alex Rins",
       "position": 14,
       "grid": null,
       "points": 2.0,
       "status": "INSTND"
      },
      {
-      "name": "Augusto Fernandez",
+      "name": "Alex Rins",
       "position": 18,
+      "grid": null,
+      "points": 0.0,
+      "status": "INSTND"
+     },
+     {
+      "name": "Augusto Fernandez",
+      "position": 19,
+      "grid": null,
+      "points": 0.0,
+      "status": "INSTND"
+     },
+     {
+      "name": "Jack Miller",
+      "position": 20,
       "grid": null,
       "points": 0.0,
       "status": "INSTND"
@@ -1107,11 +1100,11 @@
     ]
    },
    "review": {
-    "summary": "Jaguar TCS Racing lead the championship with 288 points, a comfortable margin over second. Mitch Evans is their strongest card in third on 160 points, while António Félix Da Costa sits sixth on 128. The pair split cleanly, Evans taking most of the team's tally, and neither has yet added a win or podium to the board.",
+    "summary": "Jaguar TCS Racing lead the championship on 288 points. Mitch Evans is third on 160 and António Félix Da Costa sixth on 128, so the pair have supplied most of the team's points between them. Neither has taken a win or podium this season.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "id": "formulae-porsche-formula-e-team",
@@ -1140,11 +1133,11 @@
     ]
    },
    "review": {
-    "summary": "Porsche sit second with 271 points, 17 behind Jaguar. Pascal Wehrlein is their anchor at the front of the field, holding the top slot on 169, while Nico Müller gathers 102 from ninth. Their advantage rests almost entirely on one driver, and there are no wins or podiums recorded yet.",
+    "summary": "Porsche sit second with 271 points. Pascal Wehrlein leads every driver on 169 points yet his team trails, while Nico Müller is ninth on 102.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "id": "formulae-mahindra-racing",
@@ -1173,11 +1166,11 @@
     ]
    },
    "review": {
-    "summary": "Mahindra hold third with 252 points, well clear of fourth. Edoardo Mortara leads the pair fifth on 137, with Nyck De Vries close behind in seventh on 115. Their points are spread more evenly across both drivers than most around them, though neither has yet reached a win or podium.",
+    "summary": "Mahindra are third with 252 points. Edoardo Mortara is fifth on 137 and Nyck De Vries seventh on 115, so the pair have kept the team well clear of those below. Both remain without a win or podium.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "id": "formulae-andretti-formula-e",
@@ -1206,11 +1199,11 @@
     ]
    },
    "review": {
-    "summary": "Andretti sit fourth with 229 points. Jake Dennis is their standout at second on 164, well clear of teammate Felipe Drugovich in fourteenth on just 65. The team's total leans heavily on one driver, and there are no wins or podiums to add yet.",
+    "summary": "Andretti are fourth on 229 points. Jake Dennis is second on 164, carrying most of the team's tally, while Felipe Drugovich sits fourteenth on 65. That leaves a wide gap between the two drivers.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "id": "formulae-citroën-racing",
@@ -1239,11 +1232,11 @@
     ]
    },
    "review": {
-    "summary": "Citroën hold fifth with 182 points. Nick Cassidy leads the pair eighth on 114, while Jean-Éric Vergne sits twelfth on 68. Cassidy accounts for well over half the tally, and neither driver has yet added a win or podium to the account.",
+    "summary": "Citroën are fifth with 182 points. Nick Cassidy is eighth on 114 and Jean-Éric Vergne twelfth on 68, so Cassidy has supplied the larger share of their points. Neither driver has reached a win or podium.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "id": "formulae-nissan-formula-e-team",
@@ -1272,11 +1265,11 @@
     ]
    },
    "review": {
-    "summary": "Nissan are sixth with 157 points. Oliver Rowland carries most of the burden fourth on 137, leaving Norman Nato just 20 from nineteenth. The gap between them is stark, and no wins or podiums have been recorded yet.",
+    "summary": "Nissan are sixth on 157 points. Oliver Rowland is fourth on 137, doing much of the work for the team, while Norman Nato is nineteenth with just 20. The two drivers are very far apart in form.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "id": "formulae-envision-racing",
@@ -1305,11 +1298,11 @@
     ]
    },
    "review": {
-    "summary": "Envision are seventh with 152 points. Sébastien Buemi leads the pair tenth on 97, while Joel Eriksson sits sixteenth on 55. The split is uneven but both still contribute regularly, and neither has yet reached a win or podium.",
+    "summary": "Envision are seventh with 152 points. Sébastien Buemi is tenth on 97 and Joel Eriksson sixteenth on 55, so Buemi holds a comfortable lead over his teammate within the team.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "id": "formulae-cupra-kiro",
@@ -1338,11 +1331,11 @@
     ]
    },
    "review": {
-    "summary": "Cupra Kiro are eighth with 128 points. Josep Maria Martí edges ahead of teammate Dan Ticktum, sixth on 66 against sixteenth on 62 — the closest pairing in this part of the field by a fraction. Neither has yet added a win or podium.",
+    "summary": "Cupra Kiro are eighth on 128 points. Josep Maria Martí is thirteenth on 66 and Dan Ticktum fifteenth on 62, so the two drivers are tightly matched throughout the season.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "id": "formulae-ds-penske",
@@ -1371,11 +1364,11 @@
     ]
    },
    "review": {
-    "summary": "DS Penske are ninth with 91 points. Taylor Barnard leads the pair eleventh on 68, while Maximilian Günther sits eighteenth on just 23. The two are well apart, and there are no wins or podiums recorded yet.",
+    "summary": "DS Penske are ninth with 91 points. Taylor Barnard is eleventh on 68 and Maximilian Günther eighteenth on 23, so Barnard has carried the team's points largely on his own.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "id": "formulae-lola-yamaha-abt-formula-e-team",
@@ -1404,11 +1397,11 @@
     ]
    },
    "review": {
-    "summary": "Lola Yamaha ABT sit last with 35 points. Lucas Di Grassi keeps them in touch of the mid-table at seventeenth on 32, while Zane Maloney is bottom of the field on just 3. Neither has yet added a win or podium.",
+    "summary": "Lola Yamaha ABT are tenth and last with 35 points. Lucas Di Grassi is seventeenth on 32, doing almost all the work, while Zane Maloney is twentieth with just 3.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   }
  ],
  "drivers": [
@@ -1427,10 +1420,10 @@
     "podiums": 16
    },
    "review": {
-    "summary": "Leads the championship on 402 points from 21 rounds, nine wins and 16 podiums. He holds a margin over teammate George Russell, who sits further back with 264 points and three wins. At Las Vegas he started sixth and finished fourth to take 12 points.",
+    "summary": "He leads the championship with 402 points from 21 rounds after nine wins and sixteen podiums, holding a clear advantage over team-mate George Russell on 264. His most recent race was the Las Vegas Grand Prix, finishing fourth from sixth on the grid for 12 points.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
     "name": "Las Vegas Grand Prix",
     "position": 4,
@@ -1455,10 +1448,10 @@
     "podiums": 8
    },
    "review": {
-    "summary": "Sits fourth on 264 points from 21 rounds, with three wins and eight podiums. He tastes teammate Andrea Kimi Antonelli by a clear margin in the standings. At Las Vegas he started second but fell to ninth, scoring just two points.",
+    "summary": "Russell is fourth with 264 points from 21 rounds and three wins, holding eight podiums. He trails team-mate Andrea Kimi Antonelli on the standings. His most recent race was the Las Vegas Grand Prix, starting second on the grid yet finishing ninth for two points.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
     "name": "Las Vegas Grand Prix",
     "position": 9,
@@ -1483,10 +1476,10 @@
     "podiums": 7
    },
    "review": {
-    "summary": "Third on 267 points from 21 rounds, one win and seven podiums. He edges out teammate Charles Leclerc in the standings. At Las Vegas he started eleventh and finished seventh to collect six points.",
+    "summary": "Hamilton is third with 267 points from 21 rounds and one win, holding seven podiums. He edges team-mate Charles Leclerc on the standings. His most recent race was the Las Vegas Grand Prix, starting eleventh on the grid and finishing seventh for six points.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
     "name": "Las Vegas Grand Prix",
     "position": 7,
@@ -1511,10 +1504,10 @@
     "podiums": 6
    },
    "review": {
-    "summary": "Sixth on 250 points from 21 rounds, one win and six podiums. He sits behind teammate Lewis Hamilton in the standings. At Las Vegas he started tenth and finished tenth, taking a single point.",
+    "summary": "Leclerc is sixth with 250 points from 21 rounds and one win, holding six podiums. He sits behind team-mate Lewis Hamilton on the standings. His most recent race was the Las Vegas Grand Prix, starting tenth on the grid and finishing tenth for a single point.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
     "name": "Las Vegas Grand Prix",
     "position": 10,
@@ -1539,10 +1532,10 @@
     "podiums": 13
    },
    "review": {
-    "summary": "Max Verstappen is 2nd in the Formula 1 standings on 304 points for Red Bull, with 4 wins and 13 podiums this season. At the Las Vegas Grand Prix they finished 1st from 1st on the grid.",
-    "writer": "template"
+    "summary": "Verstappen is second with 304 points from 21 rounds and four wins, holding thirteen podiums. He sits well clear of team-mates Isack Hadjar and Liam Lawson on the standings. His most recent race was the Las Vegas Grand Prix, winning from pole for 25 points.",
+    "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
     "name": "Las Vegas Grand Prix",
     "position": 1,
@@ -1567,10 +1560,10 @@
     "podiums": 3
    },
    "review": {
-    "summary": "Eighth on 122 points from 21 rounds, no wins but three podiums. He sits well behind teammate Max Verstappen and ahead of Liam Lawson in the standings. At Las Vegas he started fourth but dropped to fifteenth, scoring nothing.",
+    "summary": "Hadjar is eighth with 122 points from 21 rounds and three podiums but no wins. He sits behind team-mate Max Verstappen and ahead of Liam Lawson on the standings. His most recent race was the Las Vegas Grand Prix, starting fourth on the grid yet finishing fifteenth for no points.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
     "name": "Las Vegas Grand Prix",
     "position": 15,
@@ -1595,10 +1588,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Ninth on 89 points from 21 rounds, with no wins and no podiums. He sits behind teammates Max Verstappen and Isack Hadjar in the standings.",
+    "summary": "Lawson is ninth with 89 points from 21 rounds and no wins or podiums this season. He sits behind team-mates Max Verstappen and Isack Hadjar on the standings.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "channelID": "f1",
@@ -1615,10 +1608,10 @@
     "podiums": 7
    },
    "review": {
-    "summary": "Fifth on 264 points from 21 rounds, three wins and seven podiums. At Las Vegas he started third and finished second to take 18 points.",
+    "summary": "Norris is fifth with 264 points from 21 rounds and three wins, holding seven podiums alongside team-mate Oscar Piastri. His most recent race was the Las Vegas Grand Prix, finishing second from third on the grid for 18 points.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
     "name": "Las Vegas Grand Prix",
     "position": 2,
@@ -1643,10 +1636,10 @@
     "podiums": 3
    },
    "review": {
-    "summary": "Piastri stands seventh in the championship with 167 points from 21 rounds, three podiums and no wins. His Las Vegas Grand Prix was a recovery drive, climbing from 17th on the grid to third for 15 points. He races alongside team-mate Lando Norris.",
+    "summary": "Seventh with 167 points after 21 rounds, three podiums and no wins. His results have come through consistent finishes rather than victories. At Las Vegas he recovered from a 17th grid slot to finish third and take 15 points.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
     "name": "Las Vegas Grand Prix",
     "position": 3,
@@ -1671,10 +1664,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Lindblad sits eleventh with 38 points from 21 rounds, no wins and no podiums. He started the Las Vegas Grand Prix fifth but retired without scoring a point. Team-mate Yuki Tsunoda trails far behind at twentieth with just one point.",
+    "summary": "Eleventh with 38 points after 21 rounds, no wins and no podiums. He has outscored teammate Yuki Tsunoda comfortably across the season. At Las Vegas he started fifth but retired without scoring.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
     "name": "Las Vegas Grand Prix",
     "position": null,
@@ -1699,10 +1692,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Tsunoda is twentieth with just one point after 21 rounds, no wins and no podiums. Team-mate Arvid Lindblad leads comfortably at eleventh with 38 points.",
+    "summary": "Twentieth with just one point from 21 rounds, no wins and no podiums. He has trailed teammate Arvid Lindblad throughout the season.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "channelID": "f1",
@@ -1719,10 +1712,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Gasly is tenth with 52 points from 21 rounds, no wins and no podiums. At Las Vegas he finished fifth from eighth on the grid for 10 points, ahead of team-mate Franco Colapinto who took sixth.",
+    "summary": "Tenth with 52 points from 21 rounds, no wins and no podiums. He leads teammate Franco Colapinto in the standings. At Las Vegas he finished fifth from an eighth grid slot, taking 10 points.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
     "name": "Las Vegas Grand Prix",
     "position": 5,
@@ -1747,10 +1740,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Colapinto is twelfth with 35 points after 21 rounds, no wins and no podiums. He finished sixth at Las Vegas from ninth on the grid for 8 points, behind team-mate Pierre Gasly's fifth place.",
+    "summary": "Twelfth with 35 points from 21 rounds, no wins and no podiums. He trails teammate Pierre Gasly by 17 points. At Las Vegas he finished sixth from a ninth grid slot to claim 8 points.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
     "name": "Las Vegas Grand Prix",
     "position": 6,
@@ -1775,10 +1768,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Bearman is thirteenth with 23 points from 21 rounds, no wins and no podiums. At Las Vegas he finished 13th from 22nd on the grid without scoring a point, sitting above team-mates Esteban Ocon, Ryo Hirakawa and Rafael Camara in the standings.",
+    "summary": "Trirteenth with 23 points from 21 rounds, no wins and no podiums. He has been among Haas's leading scorers this season. At Las Vegas he started 22nd and finished 13th without scoring.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
     "name": "Las Vegas Grand Prix",
     "position": 13,
@@ -1803,10 +1796,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Ocon is seventeenth with 7 points after 21 rounds, no wins and no podiums. He sits behind team-mate Oliver Bearman at thirteenth among Haas drivers.",
+    "summary": "Seventeenth with 7 points from 21 rounds, no wins and no podiums. He has trailed teammate Oliver Bearman on the standings this season.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "channelID": "f1",
@@ -1823,10 +1816,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Hirakawa is twenty-first with just one point after 21 rounds, no wins and no podiums. He sits behind team-mates Oliver Bearman at thirteenth and Esteban Ocon at seventeenth among Haas drivers.",
+    "summary": "Twenty-first with just one point from 21 rounds, no wins and no podiums. He has trailed teammates Oliver Bearman and Esteban Ocon on points.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "channelID": "f1",
@@ -1843,10 +1836,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Camara has gone 21 rounds without points, sitting P25 with no wins or podiums. In Las Vegas he started 15th and finished 16th for another scoreless result.",
+    "summary": "Camara has scored no points across 21 rounds, sitting last in the standings with zero wins and no podiums. At the Las Vegas Grand Prix he started from 15th and finished 16th without scoring.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
     "name": "Las Vegas Grand Prix",
     "position": 16,
@@ -1871,10 +1864,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Bortoleto has 14 points from 21 rounds, level on the tally with team-mate Hülkenberg but one place higher at P14. His Las Vegas Grand Prix ended 12th from a 13th-place start for no points.",
+    "summary": "Bortoleto has taken 14 points from 21 rounds with no wins or podiums, sitting 14th in the standings. He is level on points with team-mate Nico Hülkenberg but ahead of him in the order. At Las Vegas he started 13th and finished 12th without scoring.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
     "name": "Las Vegas Grand Prix",
     "position": 12,
@@ -1899,10 +1892,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Hülkenberg sits P15 with 14 points across 21 rounds, level on points but one place behind team-mate Bortoleto. His Las Vegas Grand Prix finished 11th from a 12th-place grid start for no points.",
+    "summary": "Hülkenberg has also scored 14 points from 21 rounds with no wins or podiums, sitting 15th in the standings. He is level on points with team-mate Gabriel Bortoleto but behind him in the order. At Las Vegas he started 12th and finished 11th without scoring.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
     "name": "Las Vegas Grand Prix",
     "position": 11,
@@ -1927,10 +1920,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Sainz sits P16 with 11 points from 21 rounds, ahead of team-mate Albon. His Las Vegas Grand Prix started 20th and ended 8th for four points.",
+    "summary": "Sainz has taken 11 points from 21 rounds with no wins or podiums, sitting 16th in the standings and ahead of team-mate Alexander Albon. At Las Vegas he recovered from a 20th-place grid start to finish 8th and score 4 points.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
     "name": "Las Vegas Grand Prix",
     "position": 8,
@@ -1955,10 +1948,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Albon has 5 points from 21 rounds at P19, behind team-mate Sainz. His Las Vegas Grand Prix ended early: he started 14th but did not start for no points.",
+    "summary": "Albon has scored 5 points from 21 rounds with no wins or podiums, sitting 19th in the standings and behind team-mate Carlos Sainz. At Las Vegas he lined up on a 14th-place grid start but did not start.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
     "name": "Las Vegas Grand Prix",
     "position": null,
@@ -1983,10 +1976,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Alonso sits P18 with 7 points from 21 rounds, ahead of team-mate Stroll. His Las Vegas Grand Prix ended in retirement from a 18th-place grid start for no points.",
+    "summary": "Alonso has taken 7 points from 21 rounds with no wins or podiums, sitting 18th in the standings and ahead of team-mate Lance Stroll. At Las Vegas he started 18th but retired without scoring.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
     "name": "Las Vegas Grand Prix",
     "position": 19,
@@ -2011,10 +2004,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Stroll has no points from 21 rounds at P22, behind team-mate Alonso. His Las Vegas Grand Prix finished 17th from a 21st-place grid start for another scoreless result.",
+    "summary": "Stroll has scored no points across 21 rounds with zero wins and no podiums, sitting 22nd in the standings behind team-mate Fernando Alonso. At Las Vegas he started 21st and finished 17th without scoring.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
     "name": "Las Vegas Grand Prix",
     "position": 17,
@@ -2039,10 +2032,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Bottas has no points from 21 rounds at P23, with no wins or podiums. His Las Vegas Grand Prix finished 18th from a 19th-place grid start for another scoreless result.",
+    "summary": "Bottas has scored no points from 21 rounds with no wins or podiums, sitting 23rd in the standings. At Las Vegas he started 19th and finished 18th without scoring.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
     "name": "Las Vegas Grand Prix",
     "position": 18,
@@ -2067,10 +2060,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Sergio Pérez's season with Cadillac F1 Team has been scoreless across 21 rounds, sitting 24th on the standings with zero wins and no podiums. His most recent race at the Las Vegas Grand Prix ended in retirement from a 16th grid slot, adding no points.",
+    "summary": "Sergio Pérez sits 24th on 0 points from 21 rounds with no wins or podiums for Cadillac F1 Team. His season has yielded nothing so far, and at the Las Vegas Grand Prix he started 16th but retired without scoring a point.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
     "name": "Las Vegas Grand Prix",
     "position": null,
@@ -2089,21 +2082,21 @@
    "team": "Ducati",
    "season": {
     "position": 1,
-    "points": 439,
-    "rounds": 20,
+    "points": 459,
+    "rounds": 21,
     "wins": 7,
-    "podiums": 8
+    "podiums": 9
    },
    "review": {
-    "summary": "Marc Marquez is 1st in the MotoGP standings on 439 points for Ducati, with 7 wins and 8 podiums this season. At the Grand Prix of Portugal they finished 8th.",
+    "summary": "Marc Marquez is 1st in the MotoGP standings on 459 points for Ducati, with 7 wins and 9 podiums this season. At the Grand Prix of Valencia they finished 2nd.",
     "writer": "template"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
-    "name": "Grand Prix of Portugal",
-    "position": 8,
+    "name": "Grand Prix of Valencia",
+    "position": 2,
     "grid": null,
-    "points": 8.0,
+    "points": 20.0,
     "status": "INSTND",
     "driver": "Marc Marquez"
    }
@@ -2117,21 +2110,21 @@
    "team": "Ducati",
    "season": {
     "position": 6,
-    "points": 303,
-    "rounds": 20,
+    "points": 310,
+    "rounds": 21,
     "wins": 0,
     "podiums": 2
    },
    "review": {
-    "summary": "Fabio Di Giannantonio is 6th in the MotoGP standings on 303 points for Ducati, with 0 wins and 2 podiums this season. At the Grand Prix of Portugal they finished 4th.",
+    "summary": "Fabio Di Giannantonio is 6th in the MotoGP standings on 310 points for Ducati, with 0 wins and 2 podiums this season. At the Grand Prix of Valencia they finished 9th.",
     "writer": "template"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
-    "name": "Grand Prix of Portugal",
-    "position": 4,
+    "name": "Grand Prix of Valencia",
+    "position": 9,
     "grid": null,
-    "points": 13.0,
+    "points": 7.0,
     "status": "INSTND",
     "driver": "Fabio Di Giannantonio"
    }
@@ -2146,23 +2139,15 @@
    "season": {
     "position": 8,
     "points": 208,
-    "rounds": 20,
+    "rounds": 21,
     "wins": 1,
     "podiums": 3
    },
    "review": {
-    "summary": "Alex Marquez is 8th in the MotoGP standings on 208 points for Ducati, with 1 win and 3 podiums this season. They did not finish the Grand Prix of Portugal (OUTSTND).",
+    "summary": "Alex Marquez is 8th in the MotoGP standings on 208 points for Ducati, with 1 win and 3 podiums this season.",
     "writer": "template"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
-   "lastRace": {
-    "name": "Grand Prix of Portugal",
-    "position": null,
-    "grid": null,
-    "points": 0.0,
-    "status": "OUTSTND",
-    "driver": "Alex Marquez"
-   }
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "channelID": "motogp",
@@ -2174,7 +2159,7 @@
    "season": {
     "position": 9,
     "points": 173,
-    "rounds": 20,
+    "rounds": 21,
     "wins": 0,
     "podiums": 3
    },
@@ -2182,7 +2167,7 @@
     "summary": "Francesco Bagnaia is 9th in the MotoGP standings on 173 points for Ducati, with 0 wins and 3 podiums this season.",
     "writer": "template"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "channelID": "motogp",
@@ -2193,21 +2178,21 @@
    "team": "Ducati",
    "season": {
     "position": 11,
-    "points": 139,
-    "rounds": 20,
+    "points": 148,
+    "rounds": 21,
     "wins": 0,
     "podiums": 0
    },
    "review": {
-    "summary": "Fermin Aldeguer is 11th in the MotoGP standings on 139 points for Ducati. At the Grand Prix of Portugal they finished 6th.",
+    "summary": "Fermin Aldeguer is 11th in the MotoGP standings on 148 points for Ducati. At the Grand Prix of Valencia they finished 7th.",
     "writer": "template"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
-    "name": "Grand Prix of Portugal",
-    "position": 6,
+    "name": "Grand Prix of Valencia",
+    "position": 7,
     "grid": null,
-    "points": 10.0,
+    "points": 9.0,
     "status": "INSTND",
     "driver": "Fermin Aldeguer"
    }
@@ -2222,20 +2207,20 @@
    "season": {
     "position": 16,
     "points": 71,
-    "rounds": 20,
+    "rounds": 21,
     "wins": 0,
     "podiums": 0
    },
    "review": {
-    "summary": "Franco Morbidelli is 16th in the MotoGP standings on 71 points for Ducati. At the Grand Prix of Portugal they finished 15th.",
+    "summary": "Franco Morbidelli is 16th in the MotoGP standings on 71 points for Ducati. At the Grand Prix of Valencia they finished 16th.",
     "writer": "template"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
-    "name": "Grand Prix of Portugal",
-    "position": 15,
+    "name": "Grand Prix of Valencia",
+    "position": 16,
     "grid": null,
-    "points": 1.0,
+    "points": 0.0,
     "status": "INSTND",
     "driver": "Franco Morbidelli"
    }
@@ -2250,21 +2235,21 @@
    "season": {
     "position": 21,
     "points": 25,
-    "rounds": 20,
+    "rounds": 21,
     "wins": 0,
     "podiums": 0
    },
    "review": {
-    "summary": "Iker Lecuona is 21st in the MotoGP standings on 25 points for Ducati. At the Grand Prix of Portugal they finished 10th.",
+    "summary": "Iker Lecuona is 21st in the MotoGP standings on 25 points for Ducati. They did not finish the Grand Prix of Valencia (OUTSTND).",
     "writer": "template"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
-    "name": "Grand Prix of Portugal",
-    "position": 10,
+    "name": "Grand Prix of Valencia",
+    "position": null,
     "grid": null,
-    "points": 6.0,
-    "status": "INSTND",
+    "points": 0.0,
+    "status": "OUTSTND",
     "driver": "Iker Lecuona"
    }
   },
@@ -2278,7 +2263,7 @@
    "season": {
     "position": 32,
     "points": 0,
-    "rounds": 20,
+    "rounds": 21,
     "wins": 0,
     "podiums": 0
    },
@@ -2286,7 +2271,7 @@
     "summary": "Michele Pirro is 32nd in the MotoGP standings on 0 points for Ducati.",
     "writer": "template"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "channelID": "motogp",
@@ -2297,21 +2282,21 @@
    "team": "Aprilia",
    "season": {
     "position": 2,
-    "points": 406,
-    "rounds": 20,
+    "points": 419,
+    "rounds": 21,
     "wins": 7,
     "podiums": 13
    },
    "review": {
-    "summary": "Marco Bezzecchi is 2nd in the MotoGP standings on 406 points for Aprilia, with 7 wins and 13 podiums this season. At the Grand Prix of Portugal they finished 1st.",
+    "summary": "Marco Bezzecchi is 2nd in the MotoGP standings on 419 points for Aprilia, with 7 wins and 13 podiums this season. At the Grand Prix of Valencia they finished 4th.",
     "writer": "template"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
-    "name": "Grand Prix of Portugal",
-    "position": 1,
+    "name": "Grand Prix of Valencia",
+    "position": 4,
     "grid": null,
-    "points": 25.0,
+    "points": 13.0,
     "status": "INSTND",
     "driver": "Marco Bezzecchi"
    }
@@ -2325,21 +2310,21 @@
    "team": "Aprilia",
    "season": {
     "position": 3,
-    "points": 405,
-    "rounds": 20,
+    "points": 416,
+    "rounds": 21,
     "wins": 1,
     "podiums": 11
    },
    "review": {
-    "summary": "Jorge Martin is 3rd in the MotoGP standings on 405 points for Aprilia, with 1 win and 11 podiums this season. At the Grand Prix of Portugal they finished 2nd.",
+    "summary": "Jorge Martin is 3rd in the MotoGP standings on 416 points for Aprilia, with 1 win and 11 podiums this season. At the Grand Prix of Valencia they finished 5th.",
     "writer": "template"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
-    "name": "Grand Prix of Portugal",
-    "position": 2,
+    "name": "Grand Prix of Valencia",
+    "position": 5,
     "grid": null,
-    "points": 20.0,
+    "points": 11.0,
     "status": "INSTND",
     "driver": "Jorge Martin"
    }
@@ -2353,21 +2338,21 @@
    "team": "Aprilia",
    "season": {
     "position": 5,
-    "points": 315,
-    "rounds": 20,
+    "points": 325,
+    "rounds": 21,
     "wins": 1,
     "podiums": 4
    },
    "review": {
-    "summary": "Ai Ogura is 5th in the MotoGP standings on 315 points for Aprilia, with 1 win and 4 podiums this season. At the Grand Prix of Portugal they finished 5th.",
+    "summary": "Ai Ogura is 5th in the MotoGP standings on 325 points for Aprilia, with 1 win and 4 podiums this season. At the Grand Prix of Valencia they finished 6th.",
     "writer": "template"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
-    "name": "Grand Prix of Portugal",
-    "position": 5,
+    "name": "Grand Prix of Valencia",
+    "position": 6,
     "grid": null,
-    "points": 11.0,
+    "points": 10.0,
     "status": "INSTND",
     "driver": "Ai Ogura"
    }
@@ -2381,21 +2366,21 @@
    "team": "Aprilia",
    "season": {
     "position": 7,
-    "points": 283,
-    "rounds": 20,
-    "wins": 1,
-    "podiums": 8
+    "points": 308,
+    "rounds": 21,
+    "wins": 2,
+    "podiums": 9
    },
    "review": {
-    "summary": "Raul Fernandez is 7th in the MotoGP standings on 283 points for Aprilia, with 1 win and 8 podiums this season. At the Grand Prix of Portugal they finished 3rd.",
+    "summary": "Raul Fernandez is 7th in the MotoGP standings on 308 points for Aprilia, with 2 wins and 9 podiums this season. At the Grand Prix of Valencia they finished 1st.",
     "writer": "template"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
-    "name": "Grand Prix of Portugal",
-    "position": 3,
+    "name": "Grand Prix of Valencia",
+    "position": 1,
     "grid": null,
-    "points": 16.0,
+    "points": 25.0,
     "status": "INSTND",
     "driver": "Raul Fernandez"
    }
@@ -2410,7 +2395,7 @@
    "season": {
     "position": 31,
     "points": 0,
-    "rounds": 20,
+    "rounds": 21,
     "wins": 0,
     "podiums": 0
    },
@@ -2418,7 +2403,7 @@
     "summary": "Lorenzo Savadori is 31st in the MotoGP standings on 0 points for Aprilia.",
     "writer": "template"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "channelID": "motogp",
@@ -2429,22 +2414,22 @@
    "team": "KTM",
    "season": {
     "position": 4,
-    "points": 318,
-    "rounds": 20,
+    "points": 334,
+    "rounds": 21,
     "wins": 2,
-    "podiums": 8
+    "podiums": 9
    },
    "review": {
-    "summary": "Pedro Acosta is 4th in the MotoGP standings on 318 points for KTM, with 2 wins and 8 podiums this season. They did not finish the Grand Prix of Portugal (OUTSTND).",
+    "summary": "Pedro Acosta is 4th in the MotoGP standings on 334 points for KTM, with 2 wins and 9 podiums this season. At the Grand Prix of Valencia they finished 3rd.",
     "writer": "template"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
-    "name": "Grand Prix of Portugal",
-    "position": null,
+    "name": "Grand Prix of Valencia",
+    "position": 3,
     "grid": null,
-    "points": 0.0,
-    "status": "OUTSTND",
+    "points": 16.0,
+    "status": "INSTND",
     "driver": "Pedro Acosta"
    }
   },
@@ -2457,21 +2442,21 @@
    "team": "KTM",
    "season": {
     "position": 10,
-    "points": 159,
-    "rounds": 20,
+    "points": 167,
+    "rounds": 21,
     "wins": 0,
     "podiums": 0
    },
    "review": {
-    "summary": "Enea Bastianini is 10th in the MotoGP standings on 159 points for KTM. At the Grand Prix of Portugal they finished 11th.",
+    "summary": "Enea Bastianini is 10th in the MotoGP standings on 167 points for KTM. At the Grand Prix of Valencia they finished 8th.",
     "writer": "template"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
-    "name": "Grand Prix of Portugal",
-    "position": 11,
+    "name": "Grand Prix of Valencia",
+    "position": 8,
     "grid": null,
-    "points": 5.0,
+    "points": 8.0,
     "status": "INSTND",
     "driver": "Enea Bastianini"
    }
@@ -2486,20 +2471,20 @@
    "season": {
     "position": 12,
     "points": 129,
-    "rounds": 20,
+    "rounds": 21,
     "wins": 0,
     "podiums": 0
    },
    "review": {
-    "summary": "Brad Binder is 12th in the MotoGP standings on 129 points for KTM. At the Grand Prix of Portugal they finished 7th.",
+    "summary": "Brad Binder is 12th in the MotoGP standings on 129 points for KTM. At the Grand Prix of Valencia they finished 17th.",
     "writer": "template"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
-    "name": "Grand Prix of Portugal",
-    "position": 7,
+    "name": "Grand Prix of Valencia",
+    "position": 17,
     "grid": null,
-    "points": 9.0,
+    "points": 0.0,
     "status": "INSTND",
     "driver": "Brad Binder"
    }
@@ -2514,7 +2499,7 @@
    "season": {
     "position": 23,
     "points": 17,
-    "rounds": 20,
+    "rounds": 21,
     "wins": 0,
     "podiums": 0
    },
@@ -2522,7 +2507,7 @@
     "summary": "Maverick Viñales is 23rd in the MotoGP standings on 17 points for KTM.",
     "writer": "template"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "channelID": "motogp",
@@ -2533,21 +2518,21 @@
    "team": "KTM",
    "season": {
     "position": 24,
-    "points": 6,
-    "rounds": 20,
+    "points": 11,
+    "rounds": 21,
     "wins": 0,
     "podiums": 0
    },
    "review": {
-    "summary": "Pol Espargaro is 24th in the MotoGP standings on 6 points for KTM. At the Grand Prix of Portugal they finished 16th.",
+    "summary": "Pol Espargaro is 24th in the MotoGP standings on 11 points for KTM. At the Grand Prix of Valencia they finished 11th.",
     "writer": "template"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
-    "name": "Grand Prix of Portugal",
-    "position": 16,
+    "name": "Grand Prix of Valencia",
+    "position": 11,
     "grid": null,
-    "points": 0.0,
+    "points": 5.0,
     "status": "INSTND",
     "driver": "Pol Espargaro"
    }
@@ -2562,7 +2547,7 @@
    "season": {
     "position": 30,
     "points": 0,
-    "rounds": 20,
+    "rounds": 21,
     "wins": 0,
     "podiums": 0
    },
@@ -2570,7 +2555,7 @@
     "summary": "Jonas Folger is 30th in the MotoGP standings on 0 points for KTM.",
     "writer": "template"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "channelID": "motogp",
@@ -2581,21 +2566,21 @@
    "team": "Honda",
    "season": {
     "position": 13,
-    "points": 124,
-    "rounds": 20,
+    "points": 125,
+    "rounds": 21,
     "wins": 0,
     "podiums": 0
    },
    "review": {
-    "summary": "Luca Marini is 13th in the MotoGP standings on 124 points for Honda. At the Grand Prix of Portugal they finished 9th.",
+    "summary": "Luca Marini is 13th in the MotoGP standings on 125 points for Honda. At the Grand Prix of Valencia they finished 15th.",
     "writer": "template"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
-    "name": "Grand Prix of Portugal",
-    "position": 9,
+    "name": "Grand Prix of Valencia",
+    "position": 15,
     "grid": null,
-    "points": 7.0,
+    "points": 1.0,
     "status": "INSTND",
     "driver": "Luca Marini"
    }
@@ -2609,22 +2594,22 @@
    "team": "Honda",
    "season": {
     "position": 15,
-    "points": 78,
-    "rounds": 20,
+    "points": 82,
+    "rounds": 21,
     "wins": 0,
     "podiums": 0
    },
    "review": {
-    "summary": "Diogo Moreira is 15th in the MotoGP standings on 78 points for Honda. They did not finish the Grand Prix of Portugal (OUTSTND).",
+    "summary": "Diogo Moreira is 15th in the MotoGP standings on 82 points for Honda. At the Grand Prix of Valencia they finished 12th.",
     "writer": "template"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
-    "name": "Grand Prix of Portugal",
-    "position": null,
+    "name": "Grand Prix of Valencia",
+    "position": 12,
     "grid": null,
-    "points": 0.0,
-    "status": "OUTSTND",
+    "points": 4.0,
+    "status": "INSTND",
     "driver": "Diogo Moreira"
    }
   },
@@ -2637,22 +2622,22 @@
    "team": "Honda",
    "season": {
     "position": 17,
-    "points": 63,
-    "rounds": 20,
+    "points": 66,
+    "rounds": 21,
     "wins": 0,
     "podiums": 0
    },
    "review": {
-    "summary": "Johann Zarco is 17th in the MotoGP standings on 63 points for Honda. They did not finish the Grand Prix of Portugal (NOTFINISHFIRST).",
+    "summary": "Johann Zarco is 17th in the MotoGP standings on 66 points for Honda. At the Grand Prix of Valencia they finished 13th.",
     "writer": "template"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
-    "name": "Grand Prix of Portugal",
-    "position": null,
+    "name": "Grand Prix of Valencia",
+    "position": 13,
     "grid": null,
-    "points": 0.0,
-    "status": "NOTFINISHFIRST",
+    "points": 3.0,
+    "status": "INSTND",
     "driver": "Johann Zarco"
    }
   },
@@ -2664,17 +2649,25 @@
    ],
    "team": "Honda",
    "season": {
-    "position": 19,
-    "points": 33,
-    "rounds": 20,
+    "position": 18,
+    "points": 39,
+    "rounds": 21,
     "wins": 0,
     "podiums": 0
    },
    "review": {
-    "summary": "Joan Mir is 19th in the MotoGP standings on 33 points for Honda.",
+    "summary": "Joan Mir is 18th in the MotoGP standings on 39 points for Honda. At the Grand Prix of Valencia they finished 10th.",
     "writer": "template"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z",
+   "lastRace": {
+    "name": "Grand Prix of Valencia",
+    "position": 10,
+    "grid": null,
+    "points": 6.0,
+    "status": "INSTND",
+    "driver": "Joan Mir"
+   }
   },
   {
    "channelID": "motogp",
@@ -2686,7 +2679,7 @@
    "season": {
     "position": 26,
     "points": 3,
-    "rounds": 20,
+    "rounds": 21,
     "wins": 0,
     "podiums": 0
    },
@@ -2694,7 +2687,7 @@
     "summary": "Somkiat Chantra is 26th in the MotoGP standings on 3 points for Honda.",
     "writer": "template"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "channelID": "motogp",
@@ -2706,7 +2699,7 @@
    "season": {
     "position": 27,
     "points": 3,
-    "rounds": 20,
+    "rounds": 21,
     "wins": 0,
     "podiums": 0
    },
@@ -2714,7 +2707,7 @@
     "summary": "Takaaki Nakagami is 27th in the MotoGP standings on 3 points for Honda.",
     "writer": "template"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "channelID": "motogp",
@@ -2726,23 +2719,15 @@
    "season": {
     "position": 28,
     "points": 2,
-    "rounds": 20,
+    "rounds": 21,
     "wins": 0,
     "podiums": 0
    },
    "review": {
-    "summary": "Jake Dixon is 28th in the MotoGP standings on 2 points for Honda. At the Grand Prix of Portugal they finished 17th.",
+    "summary": "Jake Dixon is 28th in the MotoGP standings on 2 points for Honda.",
     "writer": "template"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
-   "lastRace": {
-    "name": "Grand Prix of Portugal",
-    "position": 17,
-    "grid": null,
-    "points": 0.0,
-    "status": "INSTND",
-    "driver": "Jake Dixon"
-   }
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "channelID": "motogp",
@@ -2754,7 +2739,7 @@
    "season": {
     "position": 29,
     "points": 0,
-    "rounds": 20,
+    "rounds": 21,
     "wins": 0,
     "podiums": 0
    },
@@ -2762,7 +2747,7 @@
     "summary": "Cal Crutchlow is 29th in the MotoGP standings on 0 points for Honda.",
     "writer": "template"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "channelID": "motogp",
@@ -2774,7 +2759,7 @@
    "season": {
     "position": 33,
     "points": 0,
-    "rounds": 20,
+    "rounds": 21,
     "wins": 0,
     "podiums": 0
    },
@@ -2782,7 +2767,7 @@
     "summary": "Aleix Espargaro is 33rd in the MotoGP standings on 0 points for Honda.",
     "writer": "template"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "channelID": "motogp",
@@ -2793,21 +2778,21 @@
    "team": "Yamaha",
    "season": {
     "position": 14,
-    "points": 85,
-    "rounds": 20,
+    "points": 87,
+    "rounds": 21,
     "wins": 0,
     "podiums": 0
    },
    "review": {
-    "summary": "Fabio Quartararo is 14th in the MotoGP standings on 85 points for Yamaha. At the Grand Prix of Portugal they finished 12th.",
+    "summary": "Fabio Quartararo is 14th in the MotoGP standings on 87 points for Yamaha. At the Grand Prix of Valencia they finished 14th.",
     "writer": "template"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
-    "name": "Grand Prix of Portugal",
-    "position": 12,
+    "name": "Grand Prix of Valencia",
+    "position": 14,
     "grid": null,
-    "points": 4.0,
+    "points": 2.0,
     "status": "INSTND",
     "driver": "Fabio Quartararo"
    }
@@ -2820,22 +2805,22 @@
    ],
    "team": "Yamaha",
    "season": {
-    "position": 18,
+    "position": 19,
     "points": 34,
-    "rounds": 20,
+    "rounds": 21,
     "wins": 0,
     "podiums": 0
    },
    "review": {
-    "summary": "Jack Miller is 18th in the MotoGP standings on 34 points for Yamaha. At the Grand Prix of Portugal they finished 13th.",
+    "summary": "Jack Miller is 19th in the MotoGP standings on 34 points for Yamaha. At the Grand Prix of Valencia they finished 20th.",
     "writer": "template"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
-    "name": "Grand Prix of Portugal",
-    "position": 13,
+    "name": "Grand Prix of Valencia",
+    "position": 20,
     "grid": null,
-    "points": 3.0,
+    "points": 0.0,
     "status": "INSTND",
     "driver": "Jack Miller"
    }
@@ -2850,20 +2835,20 @@
    "season": {
     "position": 20,
     "points": 31,
-    "rounds": 20,
+    "rounds": 21,
     "wins": 0,
     "podiums": 0
    },
    "review": {
-    "summary": "Alex Rins is 20th in the MotoGP standings on 31 points for Yamaha. At the Grand Prix of Portugal they finished 14th.",
+    "summary": "Alex Rins is 20th in the MotoGP standings on 31 points for Yamaha. At the Grand Prix of Valencia they finished 18th.",
     "writer": "template"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
-    "name": "Grand Prix of Portugal",
-    "position": 14,
+    "name": "Grand Prix of Valencia",
+    "position": 18,
     "grid": null,
-    "points": 2.0,
+    "points": 0.0,
     "status": "INSTND",
     "driver": "Alex Rins"
    }
@@ -2878,7 +2863,7 @@
    "season": {
     "position": 22,
     "points": 18,
-    "rounds": 20,
+    "rounds": 21,
     "wins": 0,
     "podiums": 0
    },
@@ -2886,7 +2871,7 @@
     "summary": "Toprak Razgatlioglu is 22nd in the MotoGP standings on 18 points for Yamaha.",
     "writer": "template"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "channelID": "motogp",
@@ -2898,18 +2883,18 @@
    "season": {
     "position": 25,
     "points": 6,
-    "rounds": 20,
+    "rounds": 21,
     "wins": 0,
     "podiums": 0
    },
    "review": {
-    "summary": "Augusto Fernandez is 25th in the MotoGP standings on 6 points for Yamaha. At the Grand Prix of Portugal they finished 18th.",
+    "summary": "Augusto Fernandez is 25th in the MotoGP standings on 6 points for Yamaha. At the Grand Prix of Valencia they finished 19th.",
     "writer": "template"
    },
-   "publishedAt": "2026-11-28T16:22:11Z",
+   "publishedAt": "2026-11-29T16:28:43Z",
    "lastRace": {
-    "name": "Grand Prix of Portugal",
-    "position": 18,
+    "name": "Grand Prix of Valencia",
+    "position": 19,
     "grid": null,
     "points": 0.0,
     "status": "INSTND",
@@ -2931,10 +2916,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Third in the Formula E championship on 160 points with no wins or podiums yet. He holds a comfortable lead over teammate António Félix Da Costa, ahead by 32 points as the standings take shape.",
+    "summary": "Mitch Evans is third in the Formula E championship on 160 points, a winless and podium-less season so far. He holds a 32-point lead over Jaguar TCS Racing team-mate António Félix Da Costa, who sits sixth on 128.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "channelID": "formulae",
@@ -2951,10 +2936,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Sixth in the Formula E standings on 128 points and without a win or podium so far. He trails team-mate Mitch Evans by 32 points, some way behind but still part of Jaguar TCS Racing's charge.",
+    "summary": "António Félix Da Costa is sixth in the standings with 128 points and no wins or podiums yet. He trails team-mate Mitch Evans, who leads Jaguar TCS Racing's charge from third on 160 points.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "channelID": "formulae",
@@ -2971,10 +2956,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Top of the Formula E standings on 169 points with no wins or podiums yet. He leads a strong Porsche pair, ahead of team-mate Nico Müller by 67 points as he heads the drivers' championship.",
+    "summary": "Pascal Wehrlein tops the Formula E standings on 169 points, though his season so far has brought no wins or podiums. He holds a comfortable lead over Porsche team-mate Nico Müller, who is ninth on 102.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "channelID": "formulae",
@@ -2991,10 +2976,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Ninth in the Formula E standings on 102 points, with no win or podium so far. He sits well behind team-mate Pascal Wehrlein, trailing by 67 points and some distance off the leaders of the field.",
+    "summary": "Nico Müller is ninth in the championship with 102 points and no wins or podiums. He trails his Porsche Formula E Team team-mate Pascal Wehrlein comfortably; Wehrlein leads the standings on 169 points.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "channelID": "formulae",
@@ -3011,10 +2996,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Fifth in the Formula E standings on 137 points and without a win or podium so far. He holds an edge over team-mate Nyck De Vries, ahead by 22 points within Mahindra Racing's pairing.",
+    "summary": "Edoardo Mortara sits fifth in the standings with 137 points and no wins or podiums so far. He edges out team-mate Nyck De Vries, who is seventh on 115, for Mahindra Racing's leading driver.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "channelID": "formulae",
@@ -3031,10 +3016,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Seventh in the Formula E standings on 115 points, with no win or podium yet. He trails team-mate Edoardo Mortara by 22 points and sits just outside the top five of a crowded field.",
+    "summary": "Nyck De Vries is seventh in the Formula E championship with 115 points and no wins or podiums. He trails team-mate Edoardo Mortara, who leads Mahindra Racing from fifth on 137 points.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "channelID": "formulae",
@@ -3051,10 +3036,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Jake Dennis is 2nd in the Formula E standings on 164 points for Andretti Formula E.",
-    "writer": "template"
+    "summary": "Jake Dennis is second in the standings on 164 points, a winless, podium-less season so far. He holds a wide lead over Andretti team-mate Felipe Drugovich, who is fourteenth on 65.",
+    "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "channelID": "formulae",
@@ -3071,10 +3056,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Fourteenth in the Formula E standings on 65 points, with no win or podium so far. He trails team-mate Jake Dennis by a wide margin of 99 points and is some distance off the leaders.",
+    "summary": "Felipe Drugovich is fourteenth in the championship with 65 points and no wins or podiums. He trails Andretti team-mate Jake Dennis by a considerable margin; Dennis sits second on 164 points.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "channelID": "formulae",
@@ -3091,10 +3076,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Nick Cassidy sits eighth in the standings with 114 points and no wins or podiums this season. He leads team-mate Jean-Éric Vergne comfortably within Citroën Racing, holding a 46-point advantage over his teammate.",
+    "summary": "In the drivers' championship Cassidy sits eighth on 114 points from a winless season, with no podiums to his name. He holds a comfortable lead over Citroën Racing teammate Jean-Éric Vergne, who trails in twelfth on 68 points, giving him a clear number-one role for the French outfit.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "channelID": "formulae",
@@ -3111,10 +3096,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Jean-Éric Vergne is twelfth in the championship with 68 points and no wins or podiums. He trails team-mate Nick Cassidy by 46 points for Citroën Racing, still without a result of note.",
+    "summary": "Vergne is twelfth in the standings with 68 points and no wins or podiums this season. He sits well behind Citroën Racing teammate Nick Cassidy, who leads the pair on 114 points, so he has been second driver for most of the campaign.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "channelID": "formulae",
@@ -3131,10 +3116,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Oliver Rowland leads the Nissan Formula E Team, fourth in the standings with 137 points and no wins or podiums so far. He holds a comfortable 117-point advantage over team-mate Norman Nato.",
+    "summary": "Rowland is fourth in the championship with 137 points and no wins or podiums. He comfortably leads Nissan Formula E Team teammate Norman Nato, who sits nineteenth on just 20 points, making him the clear lead driver for the squad so far this season.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "channelID": "formulae",
@@ -3151,10 +3136,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Norman Nato sits nineteenth in the championship with just 20 points and no wins or podiums. He is well adrift of team-mate Oliver Rowland, trailing by 117 points for Nissan Formula E Team.",
+    "summary": "Nato is nineteenth in the standings with 20 points and no wins or podiums. He trails Nissan Formula E Team teammate Oliver Rowland by a wide margin — Rowland sits fourth on 137 points — so he has been the squad's second driver this season.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "channelID": "formulae",
@@ -3171,10 +3156,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Sébastien Buemi is tenth in the standings with 97 points and no wins or podiums this season. He leads team-mate Joel Eriksson within Envision Racing, holding a 42-point advantage over his teammate.",
+    "summary": "Buemi is tenth in the championship with 97 points and no wins or podiums. He leads Envision Racing teammate Joel Eriksson, who sits sixteenth on 55 points, giving him a clear number-one role for the team despite a winless campaign.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "channelID": "formulae",
@@ -3191,10 +3176,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Joel Eriksson sits sixteenth in the championship with 55 points and no wins or podiums. He trails team-mate Sébastien Buemi by 42 points for Envision Racing, still without a result of note.",
+    "summary": "Eriksson is sixteenth in the standings with 55 points and no wins or podiums. He trails Envision Racing teammate Sébastien Buemi, who leads the pair on 97 points, so he has served as the squad's second driver this season.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "channelID": "formulae",
@@ -3211,10 +3196,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Josep Maria Martí is thirteenth in the standings with 66 points and no wins or podiums. He edges team-mate Dan Ticktum within Cupra Kiro, holding a narrow four-point advantage over his teammate.",
+    "summary": "Martí is thirteenth in the championship with 66 points and no wins or podiums. He holds a narrow edge over Cupra Kiro teammate Dan Ticktum, who sits fifteenth on 62 points, so the two have been closely matched all season.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "channelID": "formulae",
@@ -3231,10 +3216,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Dan Ticktum sits fifteenth in the championship with 62 points and no wins or podiums. He trails team-mate Josep Maria Martí by four points for Cupra Kiro, chasing his first result of note.",
+    "summary": "Ticktum is fifteenth in the standings with 62 points and no wins or podiums. He trails Cupra Kiro teammate Josep Maria Martí by a small margin — Martí sits thirteenth on 66 points — so the pair have been closely matched this season.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "channelID": "formulae",
@@ -3251,10 +3236,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Barnard sits eleventh in the standings with 68 points across the rounds so far. He has yet to win or reach a podium. His DS Penske teammate Maximilian Günther trails behind him on 23 points, leaving Barnard comfortably ahead of his team-mate.",
+    "summary": "Eleventh on 68 points with DS Penske in Formula E, with no wins and no podiums so far this season. Team-mate Maximilian Günther sits well behind on 23 points, so Barnard leads the pairing comfortably and has been the more consistent scorer for the squad.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "channelID": "formulae",
@@ -3271,10 +3256,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Günther is eighteenth in the standings with 23 points and no wins or podiums this season. His DS Penske teammate Taylor Barnard leads the pair on 68 points, so Günther sits well clear of his team-mate down the order.",
+    "summary": "Eighteenth on 23 points at DS Penske in Formula E, with no wins and no podiums. Team-mate Taylor Barnard is clear up the order on 68 points, so Günther has struggled to match his teammate and remains a distant second within the squad.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "channelID": "formulae",
@@ -3291,10 +3276,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Di Grassi is seventeenth in the standings with 32 points and no wins or podiums. His Lola Yamaha ABT team-mate Zane Maloney sits below him on just 3 points, so Di Grassi holds a comfortable margin over his teammate.",
+    "summary": "Seventeenth on 32 points for the Lola Yamaha ABT Formula E Team in Formula E, with no wins and no podiums. Team-mate Zane Maloney trails far behind on just 3 points, so Di Grassi is the stronger of the two and has shouldered most of the team's scoring.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "channelID": "formulae",
@@ -3311,10 +3296,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Maloney is twentieth in the standings with only 3 points and no wins or podiums this season. His team-mate Lucas Di Grassi leads the Lola Yamaha ABT pair on 32 points, leaving Maloney well adrift of his teammate.",
+    "summary": "Twentieth on just 3 points for the Lola Yamaha ABT Formula E Team in Formula E, with no wins and no podiums. Team-mate Lucas Di Grassi is far ahead on 32 points, so Maloney has had a difficult season and contributed little to the team's tally.",
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   }
  ],
  "races": [
@@ -3342,47 +3327,47 @@
    ],
    "classified": 19,
    "review": {
-    "summary": "Max Verstappen (Red Bull) won from the front row, ahead of Lando Norris (McLaren) and team-mate Oscar Piastri (McLaren) on the podium. The classification shows strong recoveries: Piastri climbed from seventeenth to third, Carlos Sainz from twentieth to eighth, and Oliver Bearman from twenty-second to thirteenth. Russell dropped back from second to ninth.",
+    "summary": "Max Verstappen won the Las Vegas Grand Prix for Red Bull after starting on the front row, in 1:27:39.624. Lando Norris was plus 0.639 behind for second, with team-mate Oscar Piastri third at plus 1.529 — having climbed from seventeenth on the grid to claim a podium.",
     "highlights": [
-     "Oscar Piastri climbed from seventeenth on the grid to third, the biggest gain of the race.",
-     "Liam Lawson took the fastest lap while finishing fourteenth.",
-     "Fernando Alonso retired from eighteenth on the grid without completing the race."
+     "Oscar Piastri climbed from seventeenth on the grid to finish third, the biggest recovery of the race.",
+     "Carlos Sainz recovered from twentieth to finish eighth for Williams, taking four points.",
+     "Liam Lawson set the fastest lap of the race while finishing fourteenth."
     ],
     "writer": "own server"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   },
   {
    "channelID": "motogp",
-   "name": "Grand Prix of Portugal",
-   "round": 20,
-   "date": "2026-11-22",
+   "name": "Grand Prix of Valencia",
+   "round": 21,
+   "date": "2026-11-29",
    "podium": [
     {
      "position": 1,
-     "name": "Marco Bezzecchi",
-     "team": "Aprilia Racing"
+     "name": "Raul Fernandez",
+     "team": "SuperFile Trackhouse MotoGP Team"
     },
     {
      "position": 2,
-     "name": "Jorge Martin",
-     "team": "Aprilia Racing"
+     "name": "Marc Marquez",
+     "team": "Ducati Lenovo Team"
     },
     {
      "position": 3,
-     "name": "Raul Fernandez",
-     "team": "SuperFile Trackhouse MotoGP Team"
+     "name": "Pedro Acosta",
+     "team": "Red Bull KTM Factory Racing"
     }
    ],
-   "classified": 18,
+   "classified": 20,
    "review": {
-    "summary": "Marco Bezzecchi won the Grand Prix of Portugal for Aprilia Racing, ahead of Jorge Martin (Aprilia Racing) and Raul Fernandez (SuperFile Trackhouse MotoGP Team).",
+    "summary": "Raul Fernandez won the Grand Prix of Valencia for SuperFile Trackhouse MotoGP Team, ahead of Marc Marquez (Ducati Lenovo Team) and Pedro Acosta (Red Bull KTM Factory Racing).",
     "highlights": [
-     "Did not finish: Diogo Moreira, Alex Marquez, Pedro Acosta, Johann Zarco."
+     "Did not finish: Iker Lecuona."
     ],
     "writer": "template"
    },
-   "publishedAt": "2026-11-28T16:22:11Z"
+   "publishedAt": "2026-11-29T16:28:43Z"
   }
  ]
 }
