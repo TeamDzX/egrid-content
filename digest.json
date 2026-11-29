@@ -1,7 +1,52 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T02:46:08Z",
+  "generatedAt": "2026-11-29T01:23:20Z",
   "editions": [
+    {
+      "id": "2026-11-29-preview",
+      "kind": "preview",
+      "title": "This weekend on E-Grid",
+      "dateRange": "27–30 November",
+      "intro": "This week closes the season with three rounds across Sunday 29 November: Formula 1 and F2 meet at Lusail for the Qatar Grand Prix, while MotoGP finishes its campaign in Valencia.",
+      "publishedAt": "2026-11-29T01:23:20Z",
+      "expiresAt": "2026-12-04T01:23:20Z",
+      "items": [
+        {
+          "channelID": "f1",
+          "channelName": "Formula 1",
+          "headline": "Qatar Grand Prix",
+          "detail": "Lusail International Circuit, Qatar · Sun 29 Nov",
+          "body": "Round 22 of Formula 1 runs at the Lusail International Circuit on Sunday 29 November, with the race starting at 16:00 UTC. Qualifying takes place the day before at 18:00 UTC, and Andrea Kimi Antonelli heads into it leading Max Verstappen by 98 points in the championship.",
+          "date": "2026-11-29",
+          "round": 22,
+          "facts": [
+            "Qualifying Sat 28 Nov, 18:00 UTC",
+            "Andrea Kimi Antonelli leads the championship by 98 points from Max Verstappen"
+          ]
+        },
+        {
+          "channelID": "f2",
+          "channelName": "Formula 2",
+          "headline": "Lusail",
+          "detail": "Lusail International Circuit, Qatar · Sun 29 Nov",
+          "body": "Round 13 of Formula 2 comes to Lusail on Sunday 29 November. It runs at the Lusail International Circuit as part of the race weekend.",
+          "date": "2026-11-29",
+          "round": 13
+        },
+        {
+          "channelID": "motogp",
+          "channelName": "MotoGP",
+          "headline": "Grand Prix of Valencia",
+          "detail": "Circuit Ricardo Tormo, Spain · Sun 29 Nov",
+          "body": "MotoGP's season reaches its finale at the Circuit Ricardo Tormo in Spain on Sunday 29 November for round 22. Marc Marquez enters it leading Marco Bezzecchi by 33 points.",
+          "date": "2026-11-29",
+          "round": 22,
+          "facts": [
+            "Marc Marquez leads the championship by 33 points from Marco Bezzecchi"
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-11-28-preview",
       "kind": "preview",
@@ -136,51 +181,6 @@
           ]
         }
       ]
-    },
-    {
-      "id": "2026-11-25-preview",
-      "kind": "preview",
-      "title": "This weekend on E-Grid",
-      "dateRange": "25–30 November",
-      "intro": "This weekend offers three rounds across Formula 1, Formula 2 and MotoGP, all on Sunday 29 November. Formula 1 reaches Lusail for the Qatar Grand Prix, joined by Formula 2, while MotoGP heads to Valencia.",
-      "publishedAt": "2026-11-25T04:20:57Z",
-      "expiresAt": "2026-11-30T04:20:57Z",
-      "items": [
-        {
-          "channelID": "f1",
-          "channelName": "Formula 1",
-          "headline": "Qatar Grand Prix",
-          "detail": "Lusail International Circuit, Qatar · Sun 29 Nov",
-          "body": "Formula 1 arrives at Lusail for the Qatar Grand Prix on Sunday 29 November, with the race starting at 16:00 UTC and qualifying on Saturday 28 November at 18:00 UTC. Andrea Kimi Antonelli leads the championship by 98 points over Max Verstappen.",
-          "date": "2026-11-29",
-          "round": 22,
-          "facts": [
-            "Qualifying Sat 28 Nov, 18:00 UTC",
-            "Andrea Kimi Antonelli leads the championship by 98 points from Max Verstappen"
-          ]
-        },
-        {
-          "channelID": "f2",
-          "channelName": "Formula 2",
-          "headline": "Lusail",
-          "detail": "Lusail International Circuit, Qatar · Sun 29 Nov",
-          "body": "Round 13 of the Formula 2 season.",
-          "date": "2026-11-29",
-          "round": 13
-        },
-        {
-          "channelID": "motogp",
-          "channelName": "MotoGP",
-          "headline": "Grand Prix of Valencia",
-          "detail": "Circuit Ricardo Tormo, Spain · Sun 29 Nov",
-          "body": "MotoGP heads to the Circuit Ricardo Tormo in Spain for its round on Sunday 29 November. Marc Marquez leads the championship by 43 points over Jorge Martin.",
-          "date": "2026-11-29",
-          "round": 22,
-          "facts": [
-            "Marc Marquez leads the championship by 43 points from Jorge Martin"
-          ]
-        }
-      ]
     }
   ],
   "lastRaces": [
@@ -198,7 +198,7 @@
         "Marco Bezzecchi set a new lap record, 1:39.121",
         "Dry, 19°C air and 25°C track",
         "Saturday's sprint was won by Marco Bezzecchi",
-        "Marc Marquez leads the championship by 43 points from Jorge Martin"
+        "Marc Marquez leads the championship by 33 points from Marco Bezzecchi"
       ],
       "podium": [
         {
