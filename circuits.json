@@ -5,6 +5,7 @@
     {
       "id": "silverstone",
       "name": "Silverstone Circuit",
+      "latitude": 52.0786, "longitude": -1.0169,
       "location": "Silverstone, Northamptonshire, United Kingdom",
       "country": "United Kingdom",
       "matchKeys": ["silverstone", "british grand prix", "great britain"],
@@ -35,6 +36,7 @@
     {
       "id": "zandvoort",
       "name": "Circuit Zandvoort",
+      "latitude": 52.3888, "longitude": 4.5409,
       "location": "Zandvoort, North Holland, Netherlands",
       "country": "Netherlands",
       "matchKeys": ["zandvoort", "dutch grand prix"],
@@ -59,6 +61,7 @@
     {
       "id": "monza",
       "name": "Autodromo Nazionale Monza",
+      "latitude": 45.6156, "longitude": 9.2811,
       "location": "Monza, Lombardy, Italy",
       "country": "Italy",
       "matchKeys": ["monza", "italian grand prix"],
@@ -85,6 +88,7 @@
     {
       "id": "spa",
       "name": "Circuit de Spa-Francorchamps",
+      "latitude": 50.4372, "longitude": 5.9714,
       "location": "Stavelot, Wallonia, Belgium",
       "country": "Belgium",
       "matchKeys": ["spa francorchamps", "francorchamps", "belgian grand prix", "belgium"],
@@ -109,6 +113,7 @@
     {
       "id": "lemans",
       "name": "Circuit de la Sarthe",
+      "latitude": 47.95, "longitude": 0.224,
       "location": "Le Mans, Pays de la Loire, France",
       "country": "France",
       "matchKeys": ["le mans", "sarthe", "24 hours of le mans"],
@@ -134,6 +139,7 @@
     {
       "id": "albert-park",
       "name": "Albert Park Circuit",
+      "latitude": -37.8497, "longitude": 144.968,
       "matchKeys": ["albert park"],
       "image": {
         "url": "images/circuits/albert-park.jpg",
@@ -146,6 +152,7 @@
     {
       "id": "assen",
       "name": "TT Circuit Assen",
+      "latitude": 52.9617, "longitude": 6.5236,
       "matchKeys": ["assen"],
       "image": {
         "url": "images/circuits/assen.jpg",
@@ -158,6 +165,7 @@
     {
       "id": "bahrain",
       "name": "Bahrain International Circuit",
+      "latitude": 26.0325, "longitude": 50.5106,
       "matchKeys": ["bahrain international circuit", "sakhir"],
       "image": {
         "url": "images/circuits/bahrain.jpg",
@@ -170,6 +178,7 @@
     {
       "id": "baku",
       "name": "Baku City Circuit",
+      "latitude": 40.3725, "longitude": 49.8533,
       "matchKeys": ["baku"],
       "image": {
         "url": "images/circuits/baku.jpg",
@@ -182,6 +191,7 @@
     {
       "id": "balaton-park",
       "name": "Balaton Park Circuit",
+      "latitude": 47.03, "longitude": 18.18,
       "matchKeys": ["balaton"],
       "image": {
         "url": "images/circuits/balaton-park.jpg",
@@ -194,6 +204,7 @@
     {
       "id": "barcelona",
       "name": "Circuit de Barcelona-Catalunya",
+      "latitude": 41.57, "longitude": 2.2611,
       "matchKeys": ["barcelona-catalunya", "circuit de barcelona"],
       "image": {
         "url": "images/circuits/barcelona.jpg",
@@ -206,6 +217,7 @@
     {
       "id": "berlin-tempelhof",
       "name": "Tempelhof Airport Street Circuit",
+      "latitude": 52.473, "longitude": 13.4039,
       "matchKeys": ["berlin"],
       "image": {
         "url": "images/circuits/berlin-tempelhof.jpg",
@@ -218,6 +230,7 @@
     {
       "id": "brainerd",
       "name": "Brainerd International Raceway",
+      "latitude": 46.418, "longitude": -94.277,
       "matchKeys": ["brainerd"],
       "image": {
         "url": "images/circuits/brainerd.jpg",
@@ -230,6 +243,7 @@
     {
       "id": "bristol",
       "name": "Bristol Motor Speedway",
+      "latitude": 36.5157, "longitude": -82.257,
       "matchKeys": ["bristol motor speedway"],
       "image": {
         "url": "images/circuits/bristol.jpg",
@@ -242,6 +256,7 @@
     {
       "id": "brno",
       "name": "Automotodrom Brno",
+      "latitude": 49.2033, "longitude": 16.4444,
       "matchKeys": ["brno"],
       "image": {
         "url": "images/circuits/brno.jpg",
@@ -254,6 +269,7 @@
     {
       "id": "buriram",
       "name": "Chang International Circuit",
+      "latitude": 14.9581, "longitude": 103.085,
       "matchKeys": ["chang international circuit", "buriram"],
       "image": {
         "url": "images/circuits/buriram.jpg",
@@ -266,6 +282,7 @@
     {
       "id": "charlotte",
       "name": "Charlotte Motor Speedway",
+      "latitude": 35.352, "longitude": -80.6828,
       "matchKeys": ["charlotte motor speedway"],
       "image": {
         "url": "images/circuits/charlotte.jpg",
@@ -278,6 +295,7 @@
     {
       "id": "cota",
       "name": "Circuit of the Americas",
+      "latitude": 30.1328, "longitude": -97.6411,
       "matchKeys": ["circuit of the americas"],
       "image": {
         "url": "images/circuits/cota.jpg",
@@ -290,6 +308,7 @@
     {
       "id": "darlington",
       "name": "Darlington Raceway",
+      "latitude": 34.2954, "longitude": -79.9055,
       "matchKeys": ["darlington"],
       "image": {
         "url": "images/circuits/darlington.jpg",
@@ -301,6 +320,7 @@
     {
       "id": "daytona",
       "name": "Daytona International Speedway",
+      "latitude": 29.1852, "longitude": -81.0705,
       "matchKeys": ["daytona"],
       "image": {
         "url": "images/circuits/daytona.jpg",
@@ -313,6 +333,7 @@
     {
       "id": "fuji",
       "name": "Fuji Speedway",
+      "latitude": 35.3717, "longitude": 138.9275,
       "matchKeys": ["fuji"],
       "image": {
         "url": "images/circuits/fuji.jpg",
@@ -325,6 +346,7 @@
     {
       "id": "gilles-villeneuve",
       "name": "Circuit Gilles Villeneuve",
+      "latitude": 45.5, "longitude": -73.5228,
       "matchKeys": ["gilles villeneuve"],
       "image": {
         "url": "images/circuits/gilles-villeneuve.jpg",
@@ -337,6 +359,7 @@
     {
       "id": "goiania",
       "name": "Autódromo Internacional de Goiânia",
+      "latitude": -16.7179, "longitude": -49.1964,
       "matchKeys": ["goiania"],
       "image": {
         "url": "images/circuits/goiania.jpg",
@@ -349,6 +372,7 @@
     {
       "id": "hermanos-rodriguez",
       "name": "Autódromo Hermanos Rodríguez",
+      "latitude": 19.4042, "longitude": -99.0907,
       "matchKeys": ["hermanos rodriguez", "mexico city"],
       "image": {
         "url": "images/circuits/hermanos-rodriguez.jpg",
@@ -361,6 +385,7 @@
     {
       "id": "homestead",
       "name": "Homestead-Miami Speedway",
+      "latitude": 25.4517, "longitude": -80.4086,
       "matchKeys": ["homestead"],
       "image": {
         "url": "images/circuits/homestead.jpg",
@@ -372,6 +397,7 @@
     {
       "id": "hungaroring",
       "name": "Hungaroring",
+      "latitude": 47.5789, "longitude": 19.2486,
       "matchKeys": ["hungaroring"],
       "image": {
         "url": "images/circuits/hungaroring.jpg",
@@ -384,6 +410,7 @@
     {
       "id": "imola",
       "name": "Autodromo Enzo e Dino Ferrari",
+      "latitude": 44.3439, "longitude": 11.7167,
       "matchKeys": ["imola", "enzo e dino ferrari"],
       "image": {
         "url": "images/circuits/imola.jpg",
@@ -396,6 +423,7 @@
     {
       "id": "indianapolis-ms",
       "name": "Indianapolis Motor Speedway",
+      "latitude": 39.795, "longitude": -86.2347,
       "matchKeys": ["indianapolis motor speedway"],
       "image": {
         "url": "images/circuits/indianapolis-ms.jpg",
@@ -408,6 +436,7 @@
     {
       "id": "indy-raceway-park",
       "name": "Lucas Oil Indianapolis Raceway Park",
+      "latitude": 39.8128, "longitude": -86.3417,
       "matchKeys": ["indianapolis raceway park", "lucas oil indianapolis"],
       "image": {
         "url": "images/circuits/indy-raceway-park.jpg",
@@ -420,6 +449,7 @@
     {
       "id": "interlagos",
       "name": "Autódromo José Carlos Pace",
+      "latitude": -23.7036, "longitude": -46.6997,
       "matchKeys": ["interlagos", "jose carlos pace"],
       "image": {
         "url": "images/circuits/interlagos.jpg",
@@ -432,6 +462,7 @@
     {
       "id": "iowa-speedway",
       "name": "Iowa Speedway",
+      "latitude": 41.6772, "longitude": -93.0136,
       "matchKeys": ["iowa speedway"],
       "image": {
         "url": "images/circuits/iowa-speedway.jpg",
@@ -444,6 +475,7 @@
     {
       "id": "jerez",
       "name": "Circuito de Jerez — Ángel Nieto",
+      "latitude": 36.7083, "longitude": -6.0342,
       "matchKeys": ["jerez"],
       "image": {
         "url": "images/circuits/jerez.jpg",
@@ -456,6 +488,7 @@
     {
       "id": "kansas",
       "name": "Kansas Speedway",
+      "latitude": 39.1157, "longitude": -94.8311,
       "matchKeys": ["kansas speedway"],
       "image": {
         "url": "images/circuits/kansas.jpg",
@@ -468,6 +501,7 @@
     {
       "id": "laguna-seca",
       "name": "WeatherTech Raceway Laguna Seca",
+      "latitude": 36.5844, "longitude": -121.7533,
       "matchKeys": ["laguna seca"],
       "image": {
         "url": "images/circuits/laguna-seca.jpg",
@@ -479,6 +513,7 @@
     {
       "id": "las-vegas-speedway",
       "name": "Las Vegas Motor Speedway",
+      "latitude": 36.2719, "longitude": -115.0106,
       "matchKeys": ["las vegas motor speedway"],
       "image": {
         "url": "images/circuits/las-vegas-speedway.jpg",
@@ -490,6 +525,7 @@
     {
       "id": "las-vegas-strip",
       "name": "Las Vegas Strip Circuit",
+      "latitude": 36.1147, "longitude": -115.1728,
       "matchKeys": ["las vegas strip"],
       "image": {
         "url": "images/circuits/las-vegas-strip.jpg",
@@ -502,6 +538,7 @@
     {
       "id": "le-mans-bugatti",
       "name": "Bugatti Circuit, Le Mans",
+      "latitude": 47.9561, "longitude": 0.2075,
       "matchKeys": ["le mans"],
       "channelIDs": ["motogp"],
       "image": {
@@ -515,6 +552,7 @@
     {
       "id": "london-excel",
       "name": "ExCeL London Circuit",
+      "latitude": 51.508, "longitude": 0.0295,
       "matchKeys": ["london"],
       "image": {
         "url": "images/circuits/london-excel.jpg",
@@ -527,6 +565,7 @@
     {
       "id": "losail",
       "name": "Lusail International Circuit",
+      "latitude": 25.49, "longitude": 51.4542,
       "matchKeys": ["losail", "lusail"],
       "image": {
         "url": "images/circuits/lusail-grandstand.jpg",
@@ -539,6 +578,7 @@
     {
       "id": "magny-cours",
       "name": "Circuit de Nevers Magny-Cours",
+      "latitude": 46.8642, "longitude": 3.1636,
       "matchKeys": ["magny cours"],
       "image": {
         "url": "images/circuits/magny-cours.jpg",
@@ -551,6 +591,7 @@
     {
       "id": "mandalika",
       "name": "Pertamina Mandalika Circuit",
+      "latitude": -8.8967, "longitude": 116.3036,
       "matchKeys": ["mandalika"],
       "image": {
         "url": "images/circuits/mandalika.jpg",
@@ -563,6 +604,7 @@
     {
       "id": "marina-bay",
       "name": "Marina Bay Street Circuit",
+      "latitude": 1.2914, "longitude": 103.864,
       "matchKeys": ["marina bay", "singapore grand prix"],
       "image": {
         "url": "images/circuits/marina-bay.jpg",
@@ -575,6 +617,7 @@
     {
       "id": "martinsville",
       "name": "Martinsville Speedway",
+      "latitude": 36.6342, "longitude": -79.8519,
       "matchKeys": ["martinsville"],
       "image": {
         "url": "images/circuits/martinsville.jpg",
@@ -587,6 +630,7 @@
     {
       "id": "miami",
       "name": "Miami International Autodrome",
+      "latitude": 25.9581, "longitude": -80.2389,
       "matchKeys": ["miami international autodrome"],
       "image": {
         "url": "images/circuits/miami.jpg",
@@ -599,6 +643,7 @@
     {
       "id": "milwaukee-mile",
       "name": "Milwaukee Mile",
+      "latitude": 43.0197, "longitude": -88.0125,
       "matchKeys": ["milwaukee mile"],
       "image": {
         "url": "images/circuits/milwaukee-mile.jpg",
@@ -611,6 +656,7 @@
     {
       "id": "misano",
       "name": "Misano World Circuit Marco Simoncelli",
+      "latitude": 43.9614, "longitude": 12.6833,
       "matchKeys": ["misano"],
       "image": {
         "url": "images/circuits/misano.jpg",
@@ -623,6 +669,7 @@
     {
       "id": "monaco",
       "name": "Circuit de Monaco",
+      "latitude": 43.7347, "longitude": 7.4206,
       "matchKeys": ["circuit de monaco", "monaco grand prix", "monaco e-prix"],
       "image": {
         "url": "images/circuits/monaco.jpg",
@@ -635,6 +682,7 @@
     {
       "id": "motorland-aragon",
       "name": "MotorLand Aragón",
+      "latitude": 41.0781, "longitude": -0.2069,
       "matchKeys": ["motorland", "aragon"],
       "image": {
         "url": "images/circuits/motorland-aragon.jpg",
@@ -647,6 +695,7 @@
     {
       "id": "mugello",
       "name": "Mugello Circuit",
+      "latitude": 43.9975, "longitude": 11.3719,
       "matchKeys": ["mugello"],
       "image": {
         "url": "images/circuits/mugello.jpg",
@@ -659,6 +708,7 @@
     {
       "id": "navarra",
       "name": "Circuito de Navarra",
+      "latitude": 42.5592, "longitude": -2.1678,
       "matchKeys": ["navarra"],
       "image": {
         "url": "images/circuits/navarra.jpg",
@@ -671,6 +721,7 @@
     {
       "id": "new-hampshire",
       "name": "New Hampshire Motor Speedway",
+      "latitude": 43.3628, "longitude": -71.4606,
       "matchKeys": ["new hampshire motor speedway"],
       "image": {
         "url": "images/circuits/new-hampshire.jpg",
@@ -683,6 +734,7 @@
     {
       "id": "nogaro",
       "name": "Circuit Paul Armagnac",
+      "latitude": 43.77, "longitude": -0.0367,
       "matchKeys": ["nogaro", "paul armagnac"],
       "image": {
         "url": "images/circuits/nogaro.jpg",
@@ -695,6 +747,7 @@
     {
       "id": "paul-ricard",
       "name": "Circuit Paul Ricard",
+      "latitude": 43.2506, "longitude": 5.7917,
       "matchKeys": ["paul ricard"],
       "image": {
         "url": "images/circuits/paul-ricard.jpg",
@@ -707,6 +760,7 @@
     {
       "id": "phillip-island",
       "name": "Phillip Island Grand Prix Circuit",
+      "latitude": -38.5025, "longitude": 145.2311,
       "matchKeys": ["phillip island"],
       "image": {
         "url": "images/circuits/phillip-island.jpg",
@@ -719,6 +773,7 @@
     {
       "id": "phoenix",
       "name": "Phoenix Raceway",
+      "latitude": 33.3747, "longitude": -112.3111,
       "matchKeys": ["phoenix raceway"],
       "image": {
         "url": "images/circuits/phoenix.jpg",
@@ -730,6 +785,7 @@
     {
       "id": "pomona",
       "name": "In-N-Out Burger Pomona Dragstrip",
+      "latitude": 34.0889, "longitude": -117.7681,
       "matchKeys": ["pomona"],
       "image": {
         "url": "images/circuits/pomona.jpg",
@@ -742,6 +798,7 @@
     {
       "id": "portimao",
       "name": "Autódromo Internacional do Algarve",
+      "latitude": 37.2306, "longitude": -8.6267,
       "matchKeys": ["algarve", "portimao"],
       "image": {
         "url": "images/circuits/portimao.jpg",
@@ -754,6 +811,7 @@
     {
       "id": "portland",
       "name": "Portland International Raceway",
+      "latitude": 45.595, "longitude": -122.6939,
       "matchKeys": ["portland international raceway"],
       "image": {
         "url": "images/circuits/portland.jpg",
@@ -766,6 +824,7 @@
     {
       "id": "red-bull-ring",
       "name": "Red Bull Ring",
+      "latitude": 47.2197, "longitude": 14.7647,
       "matchKeys": ["red bull ring"],
       "image": {
         "url": "images/circuits/red-bull-ring.jpg",
@@ -778,6 +837,7 @@
     {
       "id": "ricardo-tormo",
       "name": "Circuit Ricardo Tormo",
+      "latitude": 39.4867, "longitude": -0.6306,
       "matchKeys": ["ricardo tormo"],
       "image": {
         "url": "images/circuits/ricardo-tormo.jpg",
@@ -790,6 +850,7 @@
     {
       "id": "richmond",
       "name": "Richmond Raceway",
+      "latitude": 37.5925, "longitude": -77.4194,
       "matchKeys": ["richmond raceway"],
       "image": {
         "url": "images/circuits/richmond.jpg",
@@ -802,6 +863,7 @@
     {
       "id": "road-america",
       "name": "Road America",
+      "latitude": 43.7978, "longitude": -87.9894,
       "matchKeys": ["road america"],
       "image": {
         "url": "images/circuits/road-america.jpg",
@@ -814,6 +876,7 @@
     {
       "id": "road-atlanta",
       "name": "Michelin Raceway Road Atlanta",
+      "latitude": 34.1453, "longitude": -83.8136,
       "matchKeys": ["road atlanta"],
       "image": {
         "url": "images/circuits/road-atlanta.jpg",
@@ -826,6 +889,7 @@
     {
       "id": "rockingham-dragway",
       "name": "Rockingham Dragway",
+      "latitude": 34.975, "longitude": -79.61,
       "matchKeys": ["rockingham dragway"],
       "image": {
         "url": "images/circuits/rockingham-dragway.jpg",
@@ -838,6 +902,7 @@
     {
       "id": "sachsenring",
       "name": "Sachsenring",
+      "latitude": 50.7917, "longitude": 12.6889,
       "matchKeys": ["sachsenring"],
       "image": {
         "url": "images/circuits/sachsenring.jpg",
@@ -850,6 +915,7 @@
     {
       "id": "sepang",
       "name": "Sepang International Circuit",
+      "latitude": 2.7608, "longitude": 101.7381,
       "matchKeys": ["sepang"],
       "image": {
         "url": "images/circuits/sepang.jpg",
@@ -862,6 +928,7 @@
     {
       "id": "shanghai",
       "name": "Shanghai International Circuit",
+      "latitude": 31.3389, "longitude": 121.2197,
       "matchKeys": ["shanghai"],
       "image": {
         "url": "images/circuits/shanghai.jpg",
@@ -874,6 +941,7 @@
     {
       "id": "suzuka",
       "name": "Suzuka International Racing Course",
+      "latitude": 34.8431, "longitude": 136.5408,
       "matchKeys": ["suzuka"],
       "image": {
         "url": "images/circuits/suzuka.jpg",
@@ -886,6 +954,7 @@
     {
       "id": "talladega",
       "name": "Talladega Superspeedway",
+      "latitude": 33.5669, "longitude": -86.0656,
       "matchKeys": ["talladega"],
       "image": {
         "url": "images/circuits/talladega.jpg",
@@ -897,6 +966,7 @@
     {
       "id": "texas-motorplex",
       "name": "Texas Motorplex",
+      "latitude": 32.3236, "longitude": -96.6942,
       "matchKeys": ["texas motorplex"],
       "image": {
         "url": "images/circuits/texas-motorplex.jpg",
@@ -909,6 +979,7 @@
     {
       "id": "tokyo-eprix",
       "name": "Tokyo Street Circuit",
+      "latitude": 35.6264, "longitude": 139.7849,
       "matchKeys": ["tokyo"],
       "image": {
         "url": "images/circuits/tokyo-eprix.jpg",
@@ -921,6 +992,7 @@
     {
       "id": "vir",
       "name": "Virginia International Raceway",
+      "latitude": 36.565, "longitude": -79.206,
       "matchKeys": ["virginia international raceway"],
       "image": {
         "url": "images/circuits/vir.jpg",
@@ -932,6 +1004,7 @@
     {
       "id": "wwt-raceway",
       "name": "World Wide Technology Raceway",
+      "latitude": 38.6503, "longitude": -90.1356,
       "matchKeys": ["world wide technology raceway"],
       "image": {
         "url": "images/circuits/wwt-raceway.jpg",
@@ -943,6 +1016,7 @@
     {
       "id": "yas-marina",
       "name": "Yas Marina Circuit",
+      "latitude": 24.4672, "longitude": 54.6031,
       "matchKeys": ["yas marina"],
       "image": {
         "url": "images/circuits/yas-marina.jpg",
@@ -955,6 +1029,7 @@
     {
       "id": "wrc-monte-carlo",
       "name": "Rallye Automobile Monte Carlo",
+      "latitude": 44.5594, "longitude": 6.0786,
       "location": "Gap, Provence-Alpes-Côte d'Azur, France",
       "country": "France",
       "matchKeys": ["monte carlo"],
@@ -974,6 +1049,7 @@
     {
       "id": "wrc-sweden",
       "name": "Rally Sweden",
+      "latitude": 63.8258, "longitude": 20.263,
       "location": "Umeå, Västerbotten County, Sweden",
       "country": "Sweden",
       "matchKeys": ["sweden", "umea"],
@@ -993,6 +1069,7 @@
     {
       "id": "wrc-kenya",
       "name": "Safari Rally Kenya",
+      "latitude": -0.7167, "longitude": 36.4333,
       "location": "Nairobi, Nakuru County, Kenya",
       "country": "Kenya",
       "matchKeys": ["safari", "kenya"],
@@ -1012,6 +1089,7 @@
     {
       "id": "wrc-croatia",
       "name": "Croatia Rally",
+      "latitude": 45.3271, "longitude": 14.4422,
       "location": "Rijeka, Primorje-Gorski Kotar County, Croatia",
       "country": "Croatia",
       "matchKeys": ["croatia", "rijeka"],
@@ -1031,6 +1109,7 @@
     {
       "id": "wrc-canarias",
       "name": "Rally Islas Canarias",
+      "latitude": 28.1235, "longitude": -15.4363,
       "location": "Las Palmas, Gran Canaria, Spain",
       "country": "Spain",
       "matchKeys": ["canarias", "canary", "gran canaria", "las palmas"],
@@ -1050,6 +1129,7 @@
     {
       "id": "wrc-portugal",
       "name": "Rally de Portugal",
+      "latitude": 41.1844, "longitude": -8.6963,
       "location": "Matosinhos, Porto, Portugal",
       "country": "Portugal",
       "matchKeys": ["portugal", "matosinhos"],
@@ -1069,6 +1149,7 @@
     {
       "id": "wrc-japan",
       "name": "Rally Japan",
+      "latitude": 35.0833, "longitude": 137.1567,
       "location": "Toyota, Aichi, Japan",
       "country": "Japan",
       "matchKeys": ["japan", "aichi"],
@@ -1081,6 +1162,7 @@
     {
       "id": "wrc-greece",
       "name": "Acropolis Rally Greece",
+      "latitude": 37.975, "longitude": 22.9767,
       "location": "Loutraki, Corinthia, Greece",
       "country": "Greece",
       "matchKeys": ["acropolis", "greece", "loutraki"],
@@ -1100,6 +1182,7 @@
     {
       "id": "wrc-estonia",
       "name": "Rally Estonia",
+      "latitude": 58.378, "longitude": 26.729,
       "location": "Tartu, Estonia",
       "country": "Estonia",
       "matchKeys": ["estonia", "tartu"],
@@ -1119,6 +1202,7 @@
     {
       "id": "wrc-finland",
       "name": "Rally Finland",
+      "latitude": 62.2415, "longitude": 25.7209,
       "location": "Jyväskylä, Central Finland, Finland",
       "country": "Finland",
       "matchKeys": ["finland", "jyvaskyla"],
@@ -1138,6 +1222,7 @@
     {
       "id": "wrc-paraguay",
       "name": "Rally del Paraguay",
+      "latitude": -27.3306, "longitude": -55.8667,
       "location": "Encarnación, Itapúa, Paraguay",
       "country": "Paraguay",
       "matchKeys": ["paraguay", "encarnacion"],
@@ -1150,6 +1235,7 @@
     {
       "id": "wrc-chile",
       "name": "Rally Chile",
+      "latitude": -36.827, "longitude": -73.0498,
       "location": "Concepción, Biobío, Chile",
       "country": "Chile",
       "matchKeys": ["chile", "concepcion"],
@@ -1169,6 +1255,7 @@
     {
       "id": "wrc-sardegna",
       "name": "Rally Italia Sardegna",
+      "latitude": 40.558, "longitude": 8.319,
       "location": "Alghero, Sardinia, Italy",
       "country": "Italy",
       "matchKeys": ["sardegna", "sardinia", "italia", "alghero"],
@@ -1188,6 +1275,7 @@
     {
       "id": "wrc-saudi",
       "name": "Rally Saudi Arabia",
+      "latitude": 21.4858, "longitude": 39.1925,
       "location": "Jeddah, Mecca Province, Saudi Arabia",
       "country": "Saudi Arabia",
       "matchKeys": ["saudi", "jeddah"],
