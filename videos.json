@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-29T16:17:41Z",
+  "generatedAt": "2026-11-30T20:16:51Z",
   "channels": [
     {
       "channelID": "f1",
@@ -8,6 +8,17 @@
       "source": "the F1 teams and the FIA",
       "sourceURL": null,
       "videos": [
+        {
+          "id": "JcTygLZL7wA",
+          "title": "Level On Points! Talking Bull Debriefs The Qatar GP",
+          "publishedAt": "2026-11-30T13:15:47Z",
+          "duration": "17:35",
+          "seconds": 1055,
+          "thumbnail": "https://i.ytimg.com/vi/JcTygLZL7wA/maxresdefault.jpg",
+          "source": "Red Bull Racing",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
         {
           "id": "xnkVfYBEr-A",
           "title": "How To Execute The Perfect Las Vegas GP Weekend!",
@@ -262,17 +273,6 @@
           "allowedRegions": []
         },
         {
-          "id": "dOlz1lUIxmA",
-          "title": "James Vowles Answers Your São Paulo Grand Prix Fan Questions!",
-          "publishedAt": "2026-11-12T17:00:07Z",
-          "duration": "7:51",
-          "seconds": 471,
-          "thumbnail": "https://i.ytimg.com/vi/dOlz1lUIxmA/maxresdefault.jpg",
-          "source": "Atlassian Williams F1 Team",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
           "id": "beOb7hd5YVI",
           "title": "Valvoline The Originals: Miami with Jessica Hawkins",
           "publishedAt": "2026-11-12T16:57:04Z",
@@ -372,17 +372,6 @@
           "allowedRegions": []
         },
         {
-          "id": "reoypzXY754",
-          "title": "Liam Lawson & Arvid Lindblad Play Guitar!",
-          "publishedAt": "2026-10-29T09:00:01Z",
-          "duration": "9:52",
-          "seconds": 592,
-          "thumbnail": "https://i.ytimg.com/vi/reoypzXY754/maxresdefault.jpg",
-          "source": "Visa Cash App RB F1 Team",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
           "id": "Th9BdOCYZpE",
           "title": "Under The Lights In Marina Bay | Cadillac Formula 1® Team",
           "publishedAt": "2026-10-15T17:54:13Z",
@@ -427,6 +416,17 @@
           "allowedRegions": []
         },
         {
+          "id": "Sdk1lPxI9pU",
+          "title": "The Madring Debut | Cadillac Formula 1® Team",
+          "publishedAt": "2026-09-17T20:36:14Z",
+          "duration": "7:07",
+          "seconds": 427,
+          "thumbnail": "https://i.ytimg.com/vi/Sdk1lPxI9pU/maxresdefault.jpg",
+          "source": "Cadillac Formula 1 Team",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
           "id": "4aFCIR7Qajc",
           "title": "We Spent the Day with Franco Colapinto at an F1 Filming Day | Powered by Eni",
           "publishedAt": "2026-05-17T11:30:39Z",
@@ -450,6 +450,20 @@
         }
       ],
       "externalVideos": [
+        {
+          "id": "G_FfByX4QBI",
+          "title": "Race Highlights | 2026 Qatar Grand Prix",
+          "publishedAt": "2026-11-29T18:38:49Z",
+          "duration": "8:10",
+          "seconds": 490,
+          "thumbnail": "https://i.ytimg.com/vi/G_FfByX4QBI/maxresdefault.jpg",
+          "source": "FORMULA 1",
+          "blockedRegions": [
+            "BY",
+            "RU"
+          ],
+          "allowedRegions": []
+        },
         {
           "id": "XgIpc_kWIwo",
           "title": "Qualifying Highlights | 2026 Qatar Grand Prix",
@@ -569,20 +583,6 @@
           "duration": "8:01",
           "seconds": 481,
           "thumbnail": "https://i.ytimg.com/vi/EQ74or790IM/maxresdefault.jpg",
-          "source": "FORMULA 1",
-          "blockedRegions": [
-            "BY",
-            "RU"
-          ],
-          "allowedRegions": []
-        },
-        {
-          "id": "ohgEehLtucc",
-          "title": "Race Highlights | 2026 Singapore Grand Prix",
-          "publishedAt": "2026-10-11T14:22:34Z",
-          "duration": "8:02",
-          "seconds": 482,
-          "thumbnail": "https://i.ytimg.com/vi/ohgEehLtucc/maxresdefault.jpg",
           "source": "FORMULA 1",
           "blockedRegions": [
             "BY",
@@ -1173,11 +1173,11 @@
         },
         {
           "id": "F97gBfVpeuo",
-          "title": "The Final Lap: A Lifetime of Memories | Aprilia Racing at Phillip Island",
+          "title": "Aprilia Racing | Phillip Island: The Final Lap, a Lifetime of Memories",
           "publishedAt": "2026-11-18T13:40:07Z",
           "duration": "5:50",
           "seconds": 350,
-          "thumbnail": "https://i.ytimg.com/vi/F97gBfVpeuo/maxresdefault.jpg",
+          "thumbnail": "https://i.ytimg.com/vi/F97gBfVpeuo/sddefault.jpg",
           "source": "Aprilia Official",
           "blockedRegions": [],
           "allowedRegions": []
@@ -1489,6 +1489,61 @@
       "sourceURL": "https://www.youtube.com/channel/UC5lTEvtwu6SR3LMSmU9VZ2Q",
       "videos": [
         {
+          "id": "sfvoLRj4ROc",
+          "title": "WHO CAN HOLD THEIR NERVE? Ali Carter vs Ding Junhui | 2026 Leasing Options UK Championship",
+          "publishedAt": "2026-11-30T17:21:48Z",
+          "duration": "18:14",
+          "seconds": 1094,
+          "thumbnail": "https://i.ytimg.com/vi/sfvoLRj4ROc/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "Sl3F75yLQnY",
+          "title": "FIRST FRAME DRAMA ! Ali Carter vs Ding Junhui | 2026 Leasing Options UK Championship",
+          "publishedAt": "2026-11-30T13:59:57Z",
+          "duration": "11:51",
+          "seconds": 711,
+          "thumbnail": "https://i.ytimg.com/vi/Sl3F75yLQnY/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "TNAbfJfmgD8",
+          "title": "NERVES OF STEEL! Chris Wakelin vs Joe O'Connor | Leasing Options UK Championship 2026",
+          "publishedAt": "2026-11-30T00:22:09Z",
+          "duration": "11:50",
+          "seconds": 710,
+          "thumbnail": "https://i.ytimg.com/vi/TNAbfJfmgD8/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "jT_0ilo4TJo",
+          "title": "TRUMP'S \"POOL TABLE\" BREAK | Judd Trump vs Hossein Vafaei | Leasing Options UK Championship 2026",
+          "publishedAt": "2026-11-29T22:19:24Z",
+          "duration": "10:15",
+          "seconds": 615,
+          "thumbnail": "https://i.ytimg.com/vi/jT_0ilo4TJo/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "hbiu-bQCLys",
+          "title": "VINTAGE RONNIE! | O'Sullivan Back To His Best vs Lisowski! | Leasing Options UK Championship 2026",
+          "publishedAt": "2026-11-29T16:38:26Z",
+          "duration": "8:01",
+          "seconds": 481,
+          "thumbnail": "https://i.ytimg.com/vi/hbiu-bQCLys/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
           "id": "H58Wt_8Ekys",
           "title": "ALL EYES ON THE ROCKET | Ronnie O'Sullivan vs Jack Lisowski | Leasing Options UK Championship 2026",
           "publishedAt": "2026-11-29T13:54:20Z",
@@ -1561,61 +1616,6 @@
           "duration": "9:08",
           "seconds": 548,
           "thumbnail": "https://i.ytimg.com/vi/oK67Yol1vrc/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "UUZ4QDOvTWw",
-          "title": "HE'S GOOD! 20-year-old Artemijs Zizins SHINES vs Elliot Slessor | UK Championship Qualifiers",
-          "publishedAt": "2026-11-23T23:36:12Z",
-          "duration": "9:34",
-          "seconds": 574,
-          "thumbnail": "https://i.ytimg.com/vi/UUZ4QDOvTWw/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "LyMkpbhe-Gw",
-          "title": "ROLLERCOASTER FRAME ! Jimmy White vs Ben Mertens | Leasing Options UK Championship Qualifiers",
-          "publishedAt": "2026-11-23T17:16:51Z",
-          "duration": "7:31",
-          "seconds": 451,
-          "thumbnail": "https://i.ytimg.com/vi/LyMkpbhe-Gw/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "cDJdK2Yb68Y",
-          "title": "WHIRLWIND KEEPS BLOWING | Jimmy White vs Brian Ochoiski | UK Championship Qualifiers 2026",
-          "publishedAt": "2026-11-22T13:19:21Z",
-          "duration": "11:30",
-          "seconds": 690,
-          "thumbnail": "https://i.ytimg.com/vi/cDJdK2Yb68Y/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "x0iRT8jHT3M",
-          "title": "12-TIME WORLD CHAMP vs TEEN PROSPECT | Reanne Evans vs Daniel Boyes | UK Championship 2026 Quals",
-          "publishedAt": "2026-11-22T00:52:58Z",
-          "duration": "9:08",
-          "seconds": 548,
-          "thumbnail": "https://i.ytimg.com/vi/x0iRT8jHT3M/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "G9fDw-L3-PI",
-          "title": "43 YEAR GAP DECIDER! | Jimmy White vs Iulian Boiko | Machineseeker German Masters 2026 Qualifying",
-          "publishedAt": "2026-11-16T23:13:19Z",
-          "duration": "9:32",
-          "seconds": 572,
-          "thumbnail": "https://i.ytimg.com/vi/G9fDw-L3-PI/maxresdefault.jpg",
           "source": "WST",
           "blockedRegions": [],
           "allowedRegions": []
