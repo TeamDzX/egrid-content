@@ -1,7 +1,95 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T19:23:32Z",
+  "generatedAt": "2026-11-30T01:59:34Z",
   "editions": [
+    {
+      "id": "2026-11-30-recap",
+      "kind": "recap",
+      "title": "Last week on E-Grid",
+      "dateRange": "23–29 November",
+      "intro": "The final round of the season brings three championships to a closing weekend: Formula 1, Formula 2 and MotoGP all conclude their campaigns on Sunday 29 November.",
+      "publishedAt": "2026-11-30T01:59:34Z",
+      "expiresAt": "2026-12-04T01:59:34Z",
+      "items": [
+        {
+          "channelID": "f1",
+          "channelName": "Formula 1",
+          "headline": "Qatar Grand Prix",
+          "detail": "Lusail International Circuit, Qatar · Sun 29 Nov",
+          "body": "Andrea Kimi Antonelli took the Qatar Grand Prix from second on the grid, finishing 31.5 seconds clear of Mercedes teammate George Russell, with McLaren's Oscar Piastri third. A virtual safety car came out on lap 11, and Fernando Alonso, Lance Stroll and Arvid Lindblad all retired before the flag. Antonelli also took fastest lap, extending his championship lead over Max Verstappen from 98 to 111 points.",
+          "date": "2026-11-29",
+          "round": 22,
+          "facts": [
+            "Andrea Kimi Antonelli won from 2nd on the grid, 31.5 seconds ahead of George Russell",
+            "Fastest lap: Andrea Kimi Antonelli, 1:25.407",
+            "Did not finish: Fernando Alonso, Lance Stroll and Arvid Lindblad",
+            "Andrea Kimi Antonelli's championship lead over Max Verstappen went from 98 to 111 points over the weekend",
+            "Virtual safety car on lap 11",
+            "Dry, 25°C air and 29°C track"
+          ],
+          "podium": [
+            {
+              "position": 1,
+              "name": "Andrea Kimi Antonelli",
+              "team": "Mercedes"
+            },
+            {
+              "position": 2,
+              "name": "George Russell",
+              "team": "Mercedes"
+            },
+            {
+              "position": 3,
+              "name": "Oscar Piastri",
+              "team": "McLaren"
+            }
+          ]
+        },
+        {
+          "channelID": "f2",
+          "channelName": "Formula 2",
+          "headline": "Lusail",
+          "detail": "Lusail International Circuit, Qatar · Sun 29 Nov",
+          "body": "Round 13 of the Formula 2 season ran at Lusail International Circuit, Qatar. Results for this series are not in E-Grid's feeds yet.",
+          "date": "2026-11-29",
+          "round": 13
+        },
+        {
+          "channelID": "motogp",
+          "channelName": "MotoGP",
+          "headline": "Grand Prix of Valencia",
+          "detail": "Circuit Ricardo Tormo, Spain · Sun 29 Nov",
+          "body": "Raul Fernandez claimed the Valencia Grand Prix by 2.2 seconds over Marc Marquez, with Pedro Acosta third after a race that also saw Iker Lecuona retire. Fernandez set a new lap record of 1:29.458 on the dry circuit, while Saturday's sprint had been won by Marco Bezzecchi. The result leaves Fernandez's championship lead over Bezzecchi at 40 points.",
+          "date": "2026-11-29",
+          "round": 22,
+          "facts": [
+            "Raul Fernandez won by 2.2 seconds from Marc Marquez",
+            "Did not finish: Iker Lecuona",
+            "Raul Fernandez set a new lap record, 1:29.458",
+            "Dry, 16°C air and 19°C track",
+            "Saturday's sprint was won by Marco Bezzecchi",
+            "Marc Marquez's championship lead over Marco Bezzecchi went from 43 to 40 points this weekend"
+          ],
+          "podium": [
+            {
+              "position": 1,
+              "name": "Raul Fernandez",
+              "team": "SuperFile Trackhouse MotoGP Team"
+            },
+            {
+              "position": 2,
+              "name": "Marc Marquez",
+              "team": "Ducati Lenovo Team"
+            },
+            {
+              "position": 3,
+              "name": "Pedro Acosta",
+              "team": "Red Bull KTM Factory Racing"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-11-29-preview",
       "kind": "preview",
@@ -179,51 +267,6 @@
           ]
         }
       ]
-    },
-    {
-      "id": "2026-11-26-preview",
-      "kind": "preview",
-      "title": "This weekend on E-Grid",
-      "dateRange": "26–30 November",
-      "intro": "This week brings three rounds across the season's closing days, all on Sunday 29 November. Formula 1 heads to Lusail for round 22 with the title already in the balance, F2 follows at the same circuit, and MotoGP closes its campaign at Valencia.",
-      "publishedAt": "2026-11-26T08:34:00Z",
-      "expiresAt": "2026-12-01T08:34:00Z",
-      "items": [
-        {
-          "channelID": "f1",
-          "channelName": "Formula 1",
-          "headline": "Qatar Grand Prix",
-          "detail": "Lusail International Circuit, Qatar · Sun 29 Nov",
-          "body": "Round 22 of the Formula 1 season runs on Sunday 29 November at the Lusail International Circuit in Qatar, with qualifying on Saturday 28 Nov from 18:00 UTC and the race starting at 16:00 UTC. Andrea Kimi Antonelli leads the championship by 98 points over Max Verstappen.",
-          "date": "2026-11-29",
-          "round": 22,
-          "facts": [
-            "Qualifying Sat 28 Nov, 18:00 UTC",
-            "Andrea Kimi Antonelli leads the championship by 98 points from Max Verstappen"
-          ]
-        },
-        {
-          "channelID": "f2",
-          "channelName": "Formula 2",
-          "headline": "Lusail",
-          "detail": "Lusail International Circuit, Qatar · Sun 29 Nov",
-          "body": "Round 13 of the Formula 2 season.",
-          "date": "2026-11-29",
-          "round": 13
-        },
-        {
-          "channelID": "motogp",
-          "channelName": "MotoGP",
-          "headline": "Grand Prix of Valencia",
-          "detail": "Circuit Ricardo Tormo, Spain · Sun 29 Nov",
-          "body": "MotoGP's twenty-second round runs on Sunday 29 November at the Circuit Ricardo Tormo in Spain for the Grand Prix of Valencia. Marc Marquez leads the championship by 43 points over Jorge Martin heading into the final race.",
-          "date": "2026-11-29",
-          "round": 22,
-          "facts": [
-            "Marc Marquez leads the championship by 43 points from Jorge Martin"
-          ]
-        }
-      ]
     }
   ],
   "lastRaces": [
@@ -260,6 +303,17 @@
           "team": "Red Bull KTM Factory Racing"
         }
       ],
+      "factsVersion": 4,
+      "writer": "own server"
+    },
+    {
+      "channelID": "f2",
+      "channelName": "Formula 2",
+      "headline": "Lusail",
+      "detail": "Lusail International Circuit, Qatar · Sun 29 Nov",
+      "body": "Formula 2 reached the end of its calendar with a race meeting at the Lusail International Circuit in Qatar on Sunday 29 November, the thirteenth and final round. The grid lined up for one last season's work around this Gulf venue before the year's running was done.",
+      "date": "2026-11-29",
+      "round": 13,
       "factsVersion": 4,
       "writer": "own server"
     },
@@ -386,17 +440,6 @@
       "body": "IMSA's SportsCar Championship reaches its finale with the Motul Petit Le Mans at Michelin Raceway Road Atlanta on Saturday 3 October. The endurance marathon has long stood as the series' crowning event, capping another demanding season of sports car racing.",
       "date": "2026-10-03",
       "round": 11,
-      "factsVersion": 4,
-      "writer": "own server"
-    },
-    {
-      "channelID": "f2",
-      "channelName": "Formula 2",
-      "headline": "Baku",
-      "detail": "Baku City Circuit, Azerbaijan · Sun 27 Sep",
-      "body": "Formula 2 brought its sprint and feature races to the Baku City Circuit in Azerbaijan on Sunday 27 September. The narrow street track threading the old city's walls offered another tight, technical test for the feeder series.",
-      "date": "2026-09-27",
-      "round": 12,
       "factsVersion": 4,
       "writer": "own server"
     },
