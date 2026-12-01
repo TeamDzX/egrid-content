@@ -1,7 +1,61 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T01:59:34Z",
+  "generatedAt": "2026-12-01T02:31:06Z",
   "editions": [
+    {
+      "id": "2026-12-01-recap",
+      "kind": "recap",
+      "title": "Last week on E-Grid",
+      "dateRange": "24–30 November",
+      "intro": "Sunday at Lusail brought round 22 of the Formula 1 world championship, a dry race that reshaped the title chase. The same circuit also hosted Formula 2, keeping the action going as both championships reach their closing stages.",
+      "publishedAt": "2026-12-01T02:31:06Z",
+      "expiresAt": "2026-12-05T02:31:06Z",
+      "items": [
+        {
+          "channelID": "f1",
+          "channelName": "Formula 1",
+          "headline": "Qatar Grand Prix",
+          "detail": "Lusail International Circuit, Qatar · Sun 29 Nov",
+          "body": "Andrea Kimi Antonelli took the checkered flag at Lusail from second on the grid, finishing 31.5 seconds ahead of Mercedes teammate George Russell, who completed a one-two with Oscar Piastri. Winning in dry conditions at a 29°C track, he set the fastest lap and ran two stops on mediums then hard tyres. A virtual safety car was deployed on lap 11, while Fernando Alonso, Lance Stroll and Arvid Lindblad all failed to finish. Antonelli's championship lead over Max Verstappen grew from 98 to 111 points.",
+          "date": "2026-11-29",
+          "round": 22,
+          "facts": [
+            "Andrea Kimi Antonelli won from 2nd on the grid, 31.5 seconds ahead of George Russell",
+            "Fastest lap: Andrea Kimi Antonelli, 1:25.407",
+            "Did not finish: Fernando Alonso, Lance Stroll and Arvid Lindblad",
+            "Andrea Kimi Antonelli's championship lead over Max Verstappen went from 98 to 111 points over the weekend",
+            "Virtual safety car on lap 11",
+            "Dry, 25°C air and 29°C track"
+          ],
+          "podium": [
+            {
+              "position": 1,
+              "name": "Andrea Kimi Antonelli",
+              "team": "Mercedes"
+            },
+            {
+              "position": 2,
+              "name": "George Russell",
+              "team": "Mercedes"
+            },
+            {
+              "position": 3,
+              "name": "Oscar Piastri",
+              "team": "McLaren"
+            }
+          ]
+        },
+        {
+          "channelID": "f2",
+          "channelName": "Formula 2",
+          "headline": "Lusail",
+          "detail": "Lusail International Circuit, Qatar · Sun 29 Nov",
+          "body": "Round 13 of the Formula 2 season ran at Lusail International Circuit, Qatar. Results for this series are not in E-Grid's feeds yet.",
+          "date": "2026-11-29",
+          "round": 13
+        }
+      ]
+    },
     {
       "id": "2026-11-30-recap",
       "kind": "recap",
@@ -222,90 +276,9 @@
           ]
         }
       ]
-    },
-    {
-      "id": "2026-11-27-preview",
-      "kind": "preview",
-      "title": "This weekend on E-Grid",
-      "dateRange": "27–30 November",
-      "intro": "Three rounds this weekend, all staged on Sunday 29 November. Formula 1 heads to Lusail for the Qatar Grand Prix, F2 follows beside it at the same circuit, and MotoGP races in Valencia. Two of them carry title fights.",
-      "publishedAt": "2026-11-27T02:16:27Z",
-      "expiresAt": "2026-12-02T02:16:27Z",
-      "items": [
-        {
-          "channelID": "f1",
-          "channelName": "Formula 1",
-          "headline": "Qatar Grand Prix",
-          "detail": "Lusail International Circuit, Qatar · Sun 29 Nov",
-          "body": "Formula 1 heads to the Lusail International Circuit in Qatar for its round 22 on Sunday 29 November, with the race starting at 16:00 UTC. Qualifying takes place the day before at 18:00 UTC. Andrea Kimi Antonelli holds a 98-point lead over Max Verstappen in the championship.",
-          "date": "2026-11-29",
-          "round": 22,
-          "facts": [
-            "Qualifying Sat 28 Nov, 18:00 UTC",
-            "Andrea Kimi Antonelli leads the championship by 98 points from Max Verstappen"
-          ]
-        },
-        {
-          "channelID": "f2",
-          "channelName": "Formula 2",
-          "headline": "Lusail",
-          "detail": "Lusail International Circuit, Qatar · Sun 29 Nov",
-          "body": "Round 13 of the Formula 2 season.",
-          "date": "2026-11-29",
-          "round": 13
-        },
-        {
-          "channelID": "motogp",
-          "channelName": "MotoGP",
-          "headline": "Grand Prix of Valencia",
-          "detail": "Circuit Ricardo Tormo, Spain · Sun 29 Nov",
-          "body": "MotoGP reaches round 22 at the Circuit Ricardo Tormo in Valencia, Spain, on Sunday 29 November. Marc Marquez holds a 43-point lead over Jorge Martin heading into the race.",
-          "date": "2026-11-29",
-          "round": 22,
-          "facts": [
-            "Marc Marquez leads the championship by 43 points from Jorge Martin"
-          ]
-        }
-      ]
     }
   ],
   "lastRaces": [
-    {
-      "channelID": "motogp",
-      "channelName": "MotoGP",
-      "headline": "Grand Prix of Valencia",
-      "detail": "Circuit Ricardo Tormo, Spain · Sun 29 Nov",
-      "body": "Raul Fernandez took the Valencia Grand Prix from Marc Marquez by 2.2 seconds, with Pedro Acosta third at Circuit Ricardo Tormo. He set a new lap record of 1:29.458 in dry conditions on a warm track. The result trimmed Marc Marquez's championship lead over Marco Bezzecchi from 43 to 40 points.",
-      "date": "2026-11-29",
-      "round": 22,
-      "facts": [
-        "Raul Fernandez won by 2.2 seconds from Marc Marquez",
-        "Did not finish: Iker Lecuona",
-        "Raul Fernandez set a new lap record, 1:29.458",
-        "Dry, 16°C air and 19°C track",
-        "Saturday's sprint was won by Marco Bezzecchi",
-        "Marc Marquez's championship lead over Marco Bezzecchi went from 43 to 40 points this weekend"
-      ],
-      "podium": [
-        {
-          "position": 1,
-          "name": "Raul Fernandez",
-          "team": "SuperFile Trackhouse MotoGP Team"
-        },
-        {
-          "position": 2,
-          "name": "Marc Marquez",
-          "team": "Ducati Lenovo Team"
-        },
-        {
-          "position": 3,
-          "name": "Pedro Acosta",
-          "team": "Red Bull KTM Factory Racing"
-        }
-      ],
-      "factsVersion": 4,
-      "writer": "own server"
-    },
     {
       "channelID": "f2",
       "channelName": "Formula 2",
