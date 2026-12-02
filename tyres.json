@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-11-01T15:01:32Z",
+ "generatedAt": "2026-12-02T05:43:06Z",
  "_comment": "Tyre supplier per series, for the race page. Written by tyres/build_tyres.py.",
  "suppliers": [
   {
@@ -8,7 +8,7 @@
    "season": 2026,
    "name": "Pirelli",
    "product": "P Zero",
-   "summary": "Formula One cars run on specialised racing tyres supplied exclusively by Pirelli, an Italian manufacturer. The company has been the sole supplier since 2011, when it won a three-year contract; the deal is currently set to last through the 2027 season.\n\nEach weekend Pirelli nominates three dry compounds from its C1 (hardest) to C5 (softest), naming them hard, medium and soft with white, yellow and red sidewalls respectively. Two treaded wet-weather tyres are supplied at every Grand Prix too, green for intermediate and blue for full wet. Drivers must use at least two dry compounds during a race.",
+   "summary": "Formula One's tyres are supplied exclusively by Pirelli, an Italian manufacturer. The deal has run since 2011 and is set to last through the 2028 season.\n\nFor each event, Pirelli nominates three of its five compounds. The hardest is called the hard tyre with a white sidewall, the softest is the soft with a red sidewall, and the middle option is the medium, marked in yellow. Drivers must use at least two of these dry compounds during a race unless weather forces wet or intermediate tyres.",
    "facts": [
     {
      "label": "Sole supplier since",
@@ -68,7 +68,7 @@
    "channelID": "motogp",
    "season": 2026,
    "name": "Michelin",
-   "summary": "Michelin has been MotoGP's official tyre supplier since 2016, returning after Bridgestone withdrew at the end of 2015. It had previously left the series at the end of 2008 when it did not enter a bid for the single-provider rule introduced in 2009.\n\nOn race day, viewers see riders choose compounds based on bike feel during practice and warm-up laps plus predicted weather. Softer compounds give more grip but wear faster; harder ones last longer. If rain falls, riders pit to swap to fully treaded wet tyres under the flag-to-flag rule.",
+   "summary": "Michelin is MotoGP's official tyre supplier, having returned to the series for the 2016 season after Bridgestone withdrew at the end of 2015. The French manufacturer had previously left once a single-tyre rule was introduced, missing out on the 2009 bid and ending its participation at the close of 2008.\n\nOn race day, riders choose their tyres from bike feel during practice, qualifying and warm-up laps, balancing grip against longevity. Softer compounds give more traction but wear faster, while harder ones tend to last the whole race. If rain falls, a white flag lets riders pit to swap for wet-weather bikes fitted with full-tread tyres under the flag-to-flag rule.",
    "facts": [
     {
      "label": "Sole supplier since",
@@ -99,7 +99,7 @@
    "channelID": "nascar",
    "season": 2026,
    "name": "Goodyear",
-   "summary": "Goodyear supplies the tyres for NASCAR stock car racing, having done so since 1954. It has been the sole supplier since 1975 apart from short intervals, and in 1997 became the exclusive tyre provider for the three national series, which include the Cup Series.\n\nOn race day, viewers may notice how rubber compounds are used in tyre construction and how stagger - tyres of different circumference at different positions - affects handling. These settings are set by NASCAR and Goodyear engineers and cannot be adjusted by individual teams. Changing weather can also influence a car's handling, and rain forces oval races to stop immediately.",
+   "summary": "Goodyear supplies the tyres for the NASCAR Cup Series. It has provided tyres for NASCAR stock car racing since 1954, becoming the sole supplier in 1975 apart from short intervals, and in 1997 it became the exclusive tyre provider for the three national series including the Cup.\n\nOn race day you may hear about tyre stagger, where rear tyres differ in circumference to suit left turns, along with the rubber compounds used in construction. These settings are set by NASCAR and Goodyear engineers and cannot be changed by individual teams. In wet conditions a car's handling shifts, and rain tyres exist for Cup road races.",
    "facts": [
     {
      "label": "Supplier since",
@@ -131,7 +131,7 @@
    "season": 2026,
    "name": "Firestone",
    "product": "Firehawk",
-   "summary": "Firestone supplies the tyres for IndyCar, having provided them from the 1996 season before becoming the sole supplier in 2000. Goodyear had supplied several teams between 1996 and 1999 before withdrawing their support, and Firestone will remain the only tyre maker until the 2030 season.\n\nOn race day the compounds differ by mounting position, with unique primary and alternative specifications for dry road and street events alongside specially designed full-rain tyres. There are no intermediate rain tyres, so only dry or all-rain options are available.",
+   "summary": "Firestone is the tyre supplier for IndyCar. It has supplied tyres since the 1996 season and has been the sole supplier since 2000, after Goodyear withdrew following the 1999 season.\n\nOn race day the compounds are bespoke and unique to each mounting position on the car. For road and street events teams choose from primary and alternative specifications for dry conditions plus full-rain tyres, with no intermediate rain tyres available due to cost. On ovals a single specification is used based on track configuration and speed, using stagger where the right rear tyre is slightly larger than the left.",
    "facts": [
     {
      "label": "Supplier since",
