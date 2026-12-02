@@ -1,7 +1,40 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T02:31:06Z",
+  "generatedAt": "2026-12-02T17:33:07Z",
   "editions": [
+    {
+      "id": "2026-12-02-preview",
+      "kind": "preview",
+      "title": "This weekend on E-Grid",
+      "dateRange": "2–7 December",
+      "intro": "Two rounds close the season at the Yas Marina Circuit this weekend. Formula 1 runs round 23 on Sunday, with Andrea Kimi Antonelli leading the championship by 111 points over Max Verstappen, and Formula 2 takes its final race of the campaign.",
+      "publishedAt": "2026-12-02T17:33:07Z",
+      "expiresAt": "2026-12-07T17:33:07Z",
+      "items": [
+        {
+          "channelID": "f1",
+          "channelName": "Formula 1",
+          "headline": "Abu Dhabi Grand Prix",
+          "detail": "Yas Marina Circuit, UAE · Sun 6 Dec",
+          "body": "Formula 1's season finale is round 23 at the Yas Marina Circuit on Sun 6 Dec, starting at 13:00 UTC. Qualifying runs on Sat 5 Dec at 14:00 UTC, and Andrea Kimi Antonelli leads Max Verstappen by 111 points for the title.",
+          "date": "2026-12-06",
+          "round": 23,
+          "facts": [
+            "Qualifying Sat 5 Dec, 14:00 UTC",
+            "Andrea Kimi Antonelli leads the championship by 111 points from Max Verstappen"
+          ]
+        },
+        {
+          "channelID": "f2",
+          "channelName": "Formula 2",
+          "headline": "Abu Dhabi",
+          "detail": "Yas Marina Circuit, UAE · Sun 6 Dec",
+          "body": "Round 14 of the Formula 2 season.",
+          "date": "2026-12-06",
+          "round": 14
+        }
+      ]
+    },
     {
       "id": "2026-12-01-recap",
       "kind": "recap",
@@ -228,51 +261,6 @@
               "name": "Pedro Acosta",
               "team": "Red Bull KTM Factory Racing"
             }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2026-11-28-preview",
-      "kind": "preview",
-      "title": "This weekend on E-Grid",
-      "dateRange": "27–30 November",
-      "intro": "Three finales on the weekend ahead: Formula 1 closes its season at Lusail with round 22, F2 runs beside it as round 13, and MotoGP ends its campaign at Valencia's Ricardo Tormo. Here is what to watch across each.",
-      "publishedAt": "2026-11-28T02:46:08Z",
-      "expiresAt": "2026-12-03T02:46:08Z",
-      "items": [
-        {
-          "channelID": "f1",
-          "channelName": "Formula 1",
-          "headline": "Qatar Grand Prix",
-          "detail": "Lusail International Circuit, Qatar · Sun 29 Nov",
-          "body": "Round 22 of the Formula 1 season runs at the Lusail International Circuit on Sunday 29 November, with the race starting at 16:00 UTC and qualifying on Saturday evening at 18:00. Andrea Kimi Antonelli arrives with a commanding 98-point championship lead over Max Verstappen, so the title is already secured as the field heads for its season finale.",
-          "date": "2026-11-29",
-          "round": 22,
-          "facts": [
-            "Qualifying Sat 28 Nov, 18:00 UTC",
-            "Andrea Kimi Antonelli leads the championship by 98 points from Max Verstappen"
-          ]
-        },
-        {
-          "channelID": "f2",
-          "channelName": "Formula 2",
-          "headline": "Lusail",
-          "detail": "Lusail International Circuit, Qatar · Sun 29 Nov",
-          "body": "Formula 2 brings round 13 to the Lusail International Circuit on Sunday 29 November, running alongside its parent championship at the same desert track.",
-          "date": "2026-11-29",
-          "round": 13
-        },
-        {
-          "channelID": "motogp",
-          "channelName": "MotoGP",
-          "headline": "Grand Prix of Valencia",
-          "detail": "Circuit Ricardo Tormo, Spain · Sun 29 Nov",
-          "body": "MotoGP closes its season with round 22 at the Circuit Ricardo Tormo in Valencia on Sunday 29 November. Marc Marquez arrives leading the championship by 43 points over Jorge Martin, giving the finale a clear title storyline as the pair settle things on track.",
-          "date": "2026-11-29",
-          "round": 22,
-          "facts": [
-            "Marc Marquez leads the championship by 43 points from Jorge Martin"
           ]
         }
       ]
