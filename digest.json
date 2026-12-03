@@ -1,7 +1,40 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T17:33:07Z",
+  "generatedAt": "2026-12-03T19:38:15Z",
   "editions": [
+    {
+      "id": "2026-12-03-preview",
+      "kind": "preview",
+      "title": "This weekend on E-Grid",
+      "dateRange": "3–7 December",
+      "intro": "This week brings the final round of the Formula 1 season and the closing race of Formula 2, both at the Yas Marina Circuit in Abu Dhabi on Sunday 6 December.",
+      "publishedAt": "2026-12-03T19:38:15Z",
+      "expiresAt": "2026-12-08T19:38:15Z",
+      "items": [
+        {
+          "channelID": "f1",
+          "channelName": "Formula 1",
+          "headline": "Abu Dhabi Grand Prix",
+          "detail": "Yas Marina Circuit, UAE · Sun 6 Dec",
+          "body": "The season finale runs Sunday 6 December at the Yas Marina Circuit, with a 13:00 UTC start and qualifying on Saturday 5 December at 14:00 UTC. Andrea Kimi Antonelli heads into the round leading the championship by 111 points over Max Verstappen.",
+          "date": "2026-12-06",
+          "round": 23,
+          "facts": [
+            "Qualifying Sat 5 Dec, 14:00 UTC",
+            "Andrea Kimi Antonelli leads the championship by 111 points from Max Verstappen"
+          ]
+        },
+        {
+          "channelID": "f2",
+          "channelName": "Formula 2",
+          "headline": "Abu Dhabi",
+          "detail": "Yas Marina Circuit, UAE · Sun 6 Dec",
+          "body": "Formula 2's final round takes place Sunday 6 December at the Yas Marina Circuit in Abu Dhabi.",
+          "date": "2026-12-06",
+          "round": 14
+        }
+      ]
+    },
     {
       "id": "2026-12-02-preview",
       "kind": "preview",
@@ -147,94 +180,6 @@
           "headline": "Grand Prix of Valencia",
           "detail": "Circuit Ricardo Tormo, Spain · Sun 29 Nov",
           "body": "Raul Fernandez claimed the Valencia Grand Prix by 2.2 seconds over Marc Marquez, with Pedro Acosta third after a race that also saw Iker Lecuona retire. Fernandez set a new lap record of 1:29.458 on the dry circuit, while Saturday's sprint had been won by Marco Bezzecchi. The result leaves Fernandez's championship lead over Bezzecchi at 40 points.",
-          "date": "2026-11-29",
-          "round": 22,
-          "facts": [
-            "Raul Fernandez won by 2.2 seconds from Marc Marquez",
-            "Did not finish: Iker Lecuona",
-            "Raul Fernandez set a new lap record, 1:29.458",
-            "Dry, 16°C air and 19°C track",
-            "Saturday's sprint was won by Marco Bezzecchi",
-            "Marc Marquez's championship lead over Marco Bezzecchi went from 43 to 40 points this weekend"
-          ],
-          "podium": [
-            {
-              "position": 1,
-              "name": "Raul Fernandez",
-              "team": "SuperFile Trackhouse MotoGP Team"
-            },
-            {
-              "position": 2,
-              "name": "Marc Marquez",
-              "team": "Ducati Lenovo Team"
-            },
-            {
-              "position": 3,
-              "name": "Pedro Acosta",
-              "team": "Red Bull KTM Factory Racing"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2026-11-29-preview",
-      "kind": "preview",
-      "title": "Results from the weekend",
-      "dateRange": "27–30 November",
-      "intro": "This weekend spans three rounds across the calendar, with Formula 1 and MotoGP already run at Lusail and Valencia respectively, their results in hand, while Formula 2's Lusail round still awaits.",
-      "publishedAt": "2026-11-29T19:23:32Z",
-      "expiresAt": "2026-12-04T19:23:32Z",
-      "items": [
-        {
-          "channelID": "f1",
-          "channelName": "Formula 1",
-          "headline": "Qatar Grand Prix",
-          "detail": "Lusail International Circuit, Qatar · Sun 29 Nov",
-          "body": "Andrea Kimi Antonelli took his win from second on the grid, finishing 31.5 seconds ahead of Mercedes team-mate George Russell, with McLaren's Oscar Piastri third. The result extended his championship lead over Max Verstappen to 111 points. Fernando Alonso, Lance Stroll and Arvid Lindblad all failed to finish.",
-          "date": "2026-11-29",
-          "round": 22,
-          "facts": [
-            "Andrea Kimi Antonelli won from 2nd on the grid, 31.5 seconds ahead of George Russell",
-            "Fastest lap: Andrea Kimi Antonelli, 1:25.407",
-            "Did not finish: Fernando Alonso, Lance Stroll and Arvid Lindblad",
-            "Andrea Kimi Antonelli's championship lead over Max Verstappen went from 98 to 111 points over the weekend",
-            "Virtual safety car on lap 11",
-            "Dry, 25°C air and 29°C track"
-          ],
-          "podium": [
-            {
-              "position": 1,
-              "name": "Andrea Kimi Antonelli",
-              "team": "Mercedes"
-            },
-            {
-              "position": 2,
-              "name": "George Russell",
-              "team": "Mercedes"
-            },
-            {
-              "position": 3,
-              "name": "Oscar Piastri",
-              "team": "McLaren"
-            }
-          ]
-        },
-        {
-          "channelID": "f2",
-          "channelName": "Formula 2",
-          "headline": "Lusail",
-          "detail": "Lusail International Circuit, Qatar · Sun 29 Nov",
-          "body": "Formula 2's Lusail round takes place at the Lusail International Circuit on Sun 29 Nov in Qatar.",
-          "date": "2026-11-29",
-          "round": 13
-        },
-        {
-          "channelID": "motogp",
-          "channelName": "MotoGP",
-          "headline": "Grand Prix of Valencia",
-          "detail": "Circuit Ricardo Tormo, Spain · Sun 29 Nov",
-          "body": "Raul Fernandez won by 2.2 seconds over Marc Marquez, with Pedro Acosta third at Valencia. Fernandez also set a new lap record of 1:29.458 in the dry. The result trimmed Marquez's championship lead over Marco Bezzecchi to 40 points.",
           "date": "2026-11-29",
           "round": 22,
           "facts": [
