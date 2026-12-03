@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-02T04:31:54Z",
+  "generatedAt": "2026-12-03T09:05:13Z",
   "channels": [
     {
       "channelID": "f1",
@@ -8,6 +8,17 @@
       "source": "the F1 teams and the FIA",
       "sourceURL": null,
       "videos": [
+        {
+          "id": "_nfPhr5ZfrU",
+          "title": "The Penultimate Grand Prix | Cadillac Formula 1® Team",
+          "publishedAt": "2026-12-02T19:38:05Z",
+          "duration": "5:53",
+          "seconds": 353,
+          "thumbnail": "https://i.ytimg.com/vi/_nfPhr5ZfrU/maxresdefault.jpg",
+          "source": "Cadillac Formula 1 Team",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
         {
           "id": "JcTygLZL7wA",
           "title": "Level On Points! Talking Bull Debriefs The Qatar GP",
@@ -412,17 +423,6 @@
           "seconds": 1155,
           "thumbnail": "https://i.ytimg.com/vi/033qwVsOR8A/maxresdefault.jpg",
           "source": "Aston Martin Aramco F1 Team",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "Sdk1lPxI9pU",
-          "title": "The Madring Debut | Cadillac Formula 1® Team",
-          "publishedAt": "2026-09-17T20:36:14Z",
-          "duration": "7:07",
-          "seconds": 427,
-          "thumbnail": "https://i.ytimg.com/vi/Sdk1lPxI9pU/maxresdefault.jpg",
-          "source": "Cadillac Formula 1 Team",
           "blockedRegions": [],
           "allowedRegions": []
         },
@@ -1489,6 +1489,50 @@
       "sourceURL": "https://www.youtube.com/channel/UC5lTEvtwu6SR3LMSmU9VZ2Q",
       "videos": [
         {
+          "id": "WIvc9pmdCKY",
+          "title": "RIVALRY RENEWED! Ronnie O'Sullivan vs Neil Robertson | Leasing Options UK Championship 2026",
+          "publishedAt": "2026-12-02T22:26:03Z",
+          "duration": "12:39",
+          "seconds": 759,
+          "thumbnail": "https://i.ytimg.com/vi/WIvc9pmdCKY/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "IgNV42S3DtE",
+          "title": "BIG EARLY FRAME? Ronnie O'Sullivan vs Neil Robertson | 2026 Leasing Options UK Championship",
+          "publishedAt": "2026-12-02T19:55:51Z",
+          "duration": "13:35",
+          "seconds": 815,
+          "thumbnail": "https://i.ytimg.com/vi/IgNV42S3DtE/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "LScrkge3abM",
+          "title": "HOW MANY TWISTS DO YOU WANT? Mark Williams vs Kyren Wilson | Leasing Options UK Championship 2026",
+          "publishedAt": "2026-12-02T18:19:42Z",
+          "duration": "18:26",
+          "seconds": 1106,
+          "thumbnail": "https://i.ytimg.com/vi/LScrkge3abM/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "EU1vDDS5sXg",
+          "title": "PROSPECT VS LEGEND! | Higgins and Zizins Generational Battle! | Leasing Options UK Championship",
+          "publishedAt": "2026-12-02T10:06:54Z",
+          "duration": "16:28",
+          "seconds": 988,
+          "thumbnail": "https://i.ytimg.com/vi/EU1vDDS5sXg/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
           "id": "ZUgcDnM12rM",
           "title": "SCORING EXHIBITION! Xiao Guodong vs Zhang Anda | Leasing Options UK Championship 2026",
           "publishedAt": "2026-12-02T00:07:24Z",
@@ -1572,50 +1616,6 @@
           "duration": "11:50",
           "seconds": 710,
           "thumbnail": "https://i.ytimg.com/vi/TNAbfJfmgD8/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "jT_0ilo4TJo",
-          "title": "TRUMP'S \"POOL TABLE\" BREAK | Judd Trump vs Hossein Vafaei | Leasing Options UK Championship 2026",
-          "publishedAt": "2026-11-29T22:19:24Z",
-          "duration": "10:15",
-          "seconds": 615,
-          "thumbnail": "https://i.ytimg.com/vi/jT_0ilo4TJo/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "hbiu-bQCLys",
-          "title": "VINTAGE RONNIE! | O'Sullivan Back To His Best vs Lisowski! | Leasing Options UK Championship 2026",
-          "publishedAt": "2026-11-29T16:38:26Z",
-          "duration": "8:01",
-          "seconds": 481,
-          "thumbnail": "https://i.ytimg.com/vi/hbiu-bQCLys/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "H58Wt_8Ekys",
-          "title": "ALL EYES ON THE ROCKET | Ronnie O'Sullivan vs Jack Lisowski | Leasing Options UK Championship 2026",
-          "publishedAt": "2026-11-29T13:54:20Z",
-          "duration": "8:24",
-          "seconds": 504,
-          "thumbnail": "https://i.ytimg.com/vi/H58Wt_8Ekys/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "KMS3fiSg1Es",
-          "title": "ALL-CHINESE DECIDER! | Chang Bingyu vs Zhou Yuelong | Leasing Options UK Championship 2026",
-          "publishedAt": "2026-11-28T23:49:28Z",
-          "duration": "8:24",
-          "seconds": 504,
-          "thumbnail": "https://i.ytimg.com/vi/KMS3fiSg1Es/maxresdefault.jpg",
           "source": "WST",
           "blockedRegions": [],
           "allowedRegions": []
