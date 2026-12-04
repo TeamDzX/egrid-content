@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-03T09:05:13Z",
+  "generatedAt": "2026-12-04T15:59:11Z",
   "channels": [
     {
       "channelID": "f1",
@@ -8,6 +8,39 @@
       "source": "the F1 teams and the FIA",
       "sourceURL": null,
       "videos": [
+        {
+          "id": "bhJGjXogV_8",
+          "title": "Liam and Arvid Play Wavelength!",
+          "publishedAt": "2026-12-03T18:00:28Z",
+          "duration": "7:38",
+          "seconds": 458,
+          "thumbnail": "https://i.ytimg.com/vi/bhJGjXogV_8/maxresdefault.jpg",
+          "source": "Visa Cash App RB F1 Team",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "xX5kFp5zb78",
+          "title": "Who Would Survive in Hunger Games? | Team Torque | S3 E12",
+          "publishedAt": "2026-12-03T16:00:02Z",
+          "duration": "27:29",
+          "seconds": 1649,
+          "thumbnail": "https://i.ytimg.com/vi/xX5kFp5zb78/maxresdefault.jpg",
+          "source": "Atlassian Williams F1 Team",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "0QWajL9LUc0",
+          "title": "How a Passion for Rally Turned a Dream into a Reality",
+          "publishedAt": "2026-12-03T11:00:02Z",
+          "duration": "5:34",
+          "seconds": 334,
+          "thumbnail": "https://i.ytimg.com/vi/0QWajL9LUc0/maxresdefault.jpg",
+          "source": "FIA",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
         {
           "id": "_nfPhr5ZfrU",
           "title": "The Penultimate Grand Prix | Cadillac Formula 1® Team",
@@ -251,17 +284,6 @@
           "allowedRegions": []
         },
         {
-          "id": "FeNfjPMrmrU",
-          "title": "20 Years of GT3: The story of the World's Most Successful Customer Racing Class",
-          "publishedAt": "2026-11-18T14:00:09Z",
-          "duration": "13:17",
-          "seconds": 797,
-          "thumbnail": "https://i.ytimg.com/vi/FeNfjPMrmrU/maxresdefault.jpg",
-          "source": "FIA",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
           "id": "_gDREtg9cJ8",
           "title": "Liam and Arvid Tackle Word Quiz",
           "publishedAt": "2026-11-15T12:00:13Z",
@@ -269,17 +291,6 @@
           "seconds": 432,
           "thumbnail": "https://i.ytimg.com/vi/_gDREtg9cJ8/maxresdefault.jpg",
           "source": "Visa Cash App RB F1 Team",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "yrA3pFP_Ko4",
-          "title": "Would You Take Advice From an F1 Driver?",
-          "publishedAt": "2026-11-14T15:00:31Z",
-          "duration": "12:15",
-          "seconds": 735,
-          "thumbnail": "https://i.ytimg.com/vi/yrA3pFP_Ko4/maxresdefault.jpg",
-          "source": "Atlassian Williams F1 Team",
           "blockedRegions": [],
           "allowedRegions": []
         },
@@ -412,17 +423,6 @@
           "seconds": 385,
           "thumbnail": "https://i.ytimg.com/vi/LFE4oF01Pz8/maxresdefault.jpg",
           "source": "Cadillac Formula 1 Team",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "033qwVsOR8A",
-          "title": "Extraordinary by Design, presented by Velocity Black | Fernando Alonso and Pedro de la Rosa",
-          "publishedAt": "2026-09-18T11:56:04Z",
-          "duration": "19:15",
-          "seconds": 1155,
-          "thumbnail": "https://i.ytimg.com/vi/033qwVsOR8A/maxresdefault.jpg",
-          "source": "Aston Martin Aramco F1 Team",
           "blockedRegions": [],
           "allowedRegions": []
         },
@@ -1150,6 +1150,28 @@
       "sourceURL": null,
       "videos": [
         {
+          "id": "YMaDPA3WeD4",
+          "title": "Marc Márquez | The greatest comeback ever | S26 recap",
+          "publishedAt": "2026-12-04T09:48:08Z",
+          "duration": "7:50",
+          "seconds": 470,
+          "thumbnail": "https://i.ytimg.com/vi/YMaDPA3WeD4/maxresdefault.jpg",
+          "source": "Ducati",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "0g8qGv9btkw",
+          "title": "Marc Márquez | The last dance (in his way) | at #ValenciaGP",
+          "publishedAt": "2026-12-03T14:03:38Z",
+          "duration": "33:21",
+          "seconds": 2001,
+          "thumbnail": "https://i.ytimg.com/vi/0g8qGv9btkw/maxresdefault.jpg",
+          "source": "Ducati",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
           "id": "lDeqFi28np4",
           "title": "Red Bull KTM MotoGP™ 2026 Factory Floor Episode 21 #PORTUGUESEGP | KTM",
           "publishedAt": "2026-11-25T18:05:40Z",
@@ -1436,28 +1458,6 @@
           "allowedRegions": []
         },
         {
-          "id": "J5KJKb6204g",
-          "title": "Marc Márquez & Pecco Bagnaia in the CUP Stack Challenge",
-          "publishedAt": "2026-08-23T11:30:39Z",
-          "duration": "5:09",
-          "seconds": 309,
-          "thumbnail": "https://i.ytimg.com/vi/J5KJKb6204g/maxresdefault.jpg",
-          "source": "Ducati",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "EGPlBls1wJ4",
-          "title": "Red Bull KTM MotoGP™ 2026 Factory Floor Episode 12 #BRITISHGP | KTM",
-          "publishedAt": "2026-08-14T12:58:16Z",
-          "duration": "17:27",
-          "seconds": 1047,
-          "thumbnail": "https://i.ytimg.com/vi/EGPlBls1wJ4/maxresdefault.jpg",
-          "source": "KTM",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
           "id": "t0PcPZJve2E",
           "title": "ITA - Aprilia Racing | 2026 #MotoGP Team Presentation Live Show",
           "publishedAt": "2026-01-19T10:43:18Z",
@@ -1488,6 +1488,72 @@
       "source": "World Snooker Tour",
       "sourceURL": "https://www.youtube.com/channel/UC5lTEvtwu6SR3LMSmU9VZ2Q",
       "videos": [
+        {
+          "id": "VuQWwm8BDnA",
+          "title": "MESMERISING! | Ronnie O'Sullivan vs Judd Trump | Leasing Options UK Championship 2026",
+          "publishedAt": "2026-12-04T14:02:23Z",
+          "duration": "8:19",
+          "seconds": 499,
+          "thumbnail": "https://i.ytimg.com/vi/VuQWwm8BDnA/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "DMMP3VXeywQ",
+          "title": "BRILLIANT DRAMA! John Higgins vs Mark Allen | 2026 Leasing Options UK Championship",
+          "publishedAt": "2026-12-03T23:39:00Z",
+          "duration": "16:34",
+          "seconds": 994,
+          "thumbnail": "https://i.ytimg.com/vi/DMMP3VXeywQ/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "a5QG_zBy2CY",
+          "title": "DAZZLING DISPLAY! | Zhang Anda vs Zhao Xintong | Leasing Options UK Championship 2026",
+          "publishedAt": "2026-12-03T23:04:01Z",
+          "duration": "14:42",
+          "seconds": 882,
+          "thumbnail": "https://i.ytimg.com/vi/a5QG_zBy2CY/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "vosoaXq1Bdg",
+          "title": "WORLD CHAMPION IN ANOTHER DECIDER! | Ding Junhui vs Wu Yize | Leasing Options UK Championship 2026",
+          "publishedAt": "2026-12-03T17:33:39Z",
+          "duration": "9:45",
+          "seconds": 585,
+          "thumbnail": "https://i.ytimg.com/vi/vosoaXq1Bdg/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "sVEeT0jN-bE",
+          "title": "TRUMP ON FIRE! | Judd Trump vs Joe O'Connor | Leasing Options UK Championship 2026",
+          "publishedAt": "2026-12-03T16:38:22Z",
+          "duration": "10:56",
+          "seconds": 656,
+          "thumbnail": "https://i.ytimg.com/vi/sVEeT0jN-bE/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "Bbs2dy_yi50",
+          "title": "THIS COULD BE HUGE! | Massive Twist in Ding vs Wu! | Leasing Options UK Championship 2026",
+          "publishedAt": "2026-12-03T15:19:30Z",
+          "duration": "8:09",
+          "seconds": 489,
+          "thumbnail": "https://i.ytimg.com/vi/Bbs2dy_yi50/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
         {
           "id": "WIvc9pmdCKY",
           "title": "RIVALRY RENEWED! Ronnie O'Sullivan vs Neil Robertson | Leasing Options UK Championship 2026",
@@ -1550,72 +1616,6 @@
           "duration": "10:53",
           "seconds": 653,
           "thumbnail": "https://i.ytimg.com/vi/y-osoBw8Sv4/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "fImBq-aqB0k",
-          "title": "HELLO, PISTOL! | Stunning Century from Mark Allen vs Yuan | Leasing Options UK Championship 2026",
-          "publishedAt": "2026-12-01T14:52:15Z",
-          "duration": "9:30",
-          "seconds": 570,
-          "thumbnail": "https://i.ytimg.com/vi/fImBq-aqB0k/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "6lC9G6vp4Gw",
-          "title": "BIG EARLY MOMENTS! | Zhao Xintong vs Dylan Emery | Leasing Options UK Championship 2026",
-          "publishedAt": "2026-12-01T14:17:41Z",
-          "duration": "9:49",
-          "seconds": 589,
-          "thumbnail": "https://i.ytimg.com/vi/6lC9G6vp4Gw/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "8tWAeBqaPH0",
-          "title": "SPEEDSTERS CLASH! Shaun Murphy vs Thepchaiya Un-Nooh | Leasing Options UK Championship 2026",
-          "publishedAt": "2026-11-30T22:17:13Z",
-          "duration": "8:02",
-          "seconds": 482,
-          "thumbnail": "https://i.ytimg.com/vi/8tWAeBqaPH0/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "sfvoLRj4ROc",
-          "title": "WHO CAN HOLD THEIR NERVE? Ali Carter vs Ding Junhui | 2026 Leasing Options UK Championship",
-          "publishedAt": "2026-11-30T17:21:48Z",
-          "duration": "18:14",
-          "seconds": 1094,
-          "thumbnail": "https://i.ytimg.com/vi/sfvoLRj4ROc/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "Sl3F75yLQnY",
-          "title": "FIRST FRAME DRAMA ! Ali Carter vs Ding Junhui | 2026 Leasing Options UK Championship",
-          "publishedAt": "2026-11-30T13:59:57Z",
-          "duration": "11:51",
-          "seconds": 711,
-          "thumbnail": "https://i.ytimg.com/vi/Sl3F75yLQnY/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "TNAbfJfmgD8",
-          "title": "NERVES OF STEEL! Chris Wakelin vs Joe O'Connor | Leasing Options UK Championship 2026",
-          "publishedAt": "2026-11-30T00:22:09Z",
-          "duration": "11:50",
-          "seconds": 710,
-          "thumbnail": "https://i.ytimg.com/vi/TNAbfJfmgD8/maxresdefault.jpg",
           "source": "WST",
           "blockedRegions": [],
           "allowedRegions": []
