@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-03T09:23:06Z",
+ "generatedAt": "2026-12-04T16:22:06Z",
  "teams": [
   {
    "id": "f1-mercedes",
@@ -29,11 +29,11 @@
     ]
    },
    "review": {
-    "summary": "Mercedes lead the championship with 709 points after 22 rounds, having taken 13 wins and 26 podiums. Antonelli tops the drivers' standings ahead of Russell, and their cars finished one-two in Qatar.",
-    "lastRace": "Antonelli won from second on the grid for his 25 points, and Russell completed a Mercedes one-two from the front row to finish second and claim 18 points.",
-    "writer": "own server"
+    "summary": "Mercedes are 1st in the Formula 1 constructors' standings on 709 points after 22 rounds, with 13 wins and 26 podiums. Andrea Kimi Antonelli is their best-placed driver, 1st overall.",
+    "lastRace": "At the Qatar Grand Prix, Andrea Kimi Antonelli finished 1st from 2nd on the grid; George Russell finished 2nd from 1st on the grid.",
+    "writer": "template"
    },
-   "publishedAt": "2026-12-03T09:23:06Z",
+   "publishedAt": "2026-12-04T16:22:06Z",
    "lastRace": {
     "name": "Qatar Grand Prix",
     "round": 22,
@@ -83,11 +83,11 @@
     ]
    },
    "review": {
-    "summary": "Ferrari sit second with 531 points after 22 rounds and two wins. Hamilton holds a small lead over teammate Leclerc in the drivers' standings, though their gap to Mercedes remains sizeable.",
-    "lastRace": "Hamilton recovered from ninth on the grid to finish sixth for 8 points, while Leclerc dropped back from seventh to take seventh place and 6 points; both finished.",
-    "writer": "own server"
+    "summary": "Ferrari are 2nd in the Formula 1 constructors' standings on 531 points after 22 rounds, with 2 wins and 13 podiums. Lewis Hamilton is their best-placed driver, 4th overall.",
+    "lastRace": "At the Qatar Grand Prix, Lewis Hamilton finished 6th from 9th on the grid; Charles Leclerc finished 7th from 7th on the grid.",
+    "writer": "template"
    },
-   "publishedAt": "2026-12-03T09:23:06Z",
+   "publishedAt": "2026-12-04T16:22:06Z",
    "lastRace": {
     "name": "Qatar Grand Prix",
     "round": 22,
@@ -142,11 +142,11 @@
     ]
    },
    "review": {
-    "summary": "Red Bull are third with 456 points after 22 rounds and four wins. Verstappen leads comfortably over teammates Hadjar and Lawson, who sit well behind him in the drivers' standings.",
-    "lastRace": "Verstappen finished fourth from sixth on the grid to take 12 points, while Hadjar dropped back from fifth to eighth for 4 points; both finished.",
-    "writer": "own server"
+    "summary": "Red Bull are 3rd in the Formula 1 constructors' standings on 456 points after 22 rounds, with 4 wins and 16 podiums. Max Verstappen is their best-placed driver, 2nd overall.",
+    "lastRace": "At the Qatar Grand Prix, Max Verstappen finished 4th from 6th on the grid; Isack Hadjar finished 8th from 5th on the grid.",
+    "writer": "template"
    },
-   "publishedAt": "2026-12-03T09:23:06Z",
+   "publishedAt": "2026-12-04T16:22:06Z",
    "lastRace": {
     "name": "Qatar Grand Prix",
     "round": 22,
@@ -196,11 +196,11 @@
     ]
    },
    "review": {
-    "summary": "McLaren sit fourth on 456 points after 22 rounds with three wins. Norris leads teammate Piastri by a decent margin in the drivers' standings.",
-    "lastRace": "Piastri finished third from fourth on the grid for 15 points, while Norris dropped back from third to fifth and took 10 points; both finished.",
-    "writer": "own server"
+    "summary": "McLaren are 4th in the Formula 1 constructors' standings on 456 points after 22 rounds, with 3 wins and 11 podiums. Lando Norris is their best-placed driver, 5th overall.",
+    "lastRace": "At the Qatar Grand Prix, Oscar Piastri finished 3rd from 4th on the grid; Lando Norris finished 5th from 3rd on the grid.",
+    "writer": "template"
    },
-   "publishedAt": "2026-12-03T09:23:06Z",
+   "publishedAt": "2026-12-04T16:22:06Z",
    "lastRace": {
     "name": "Qatar Grand Prix",
     "round": 22,
@@ -250,11 +250,11 @@
     ]
    },
    "review": {
-    "summary": "RB F1 Team are fifth with 116 points after 22 rounds and no wins or podiums. Lindblad leads teammate Tsunoda by a wide margin in the standings.",
-    "lastRace": "Lawson finished ninth from tenth on the grid to claim 2 points, while Lindblad retired from his eighth-place start without scoring.",
-    "writer": "own server"
+    "summary": "RB F1 Team are 5th in the Formula 1 constructors' standings on 116 points after 22 rounds. Arvid Lindblad is their best-placed driver, 11th overall.",
+    "lastRace": "At the Qatar Grand Prix, Liam Lawson finished 9th from 10th on the grid; Arvid Lindblad did not finish (Retired).",
+    "writer": "template"
    },
-   "publishedAt": "2026-12-03T09:23:06Z",
+   "publishedAt": "2026-12-04T16:22:06Z",
    "lastRace": {
     "name": "Qatar Grand Prix",
     "round": 22,
@@ -304,11 +304,11 @@
     ]
    },
    "review": {
-    "summary": "Alpine are sixth with 87 points after 22 rounds and no wins or podiums. Gasly leads teammate Colapinto in the drivers' standings.",
-    "lastRace": "Colapinto finished thirteenth from fourteenth on the grid and Gasly dropped back from twelfth to fourteenth, with both drivers lapped and no points scored.",
-    "writer": "own server"
+    "summary": "Alpine F1 Team are 6th in the Formula 1 constructors' standings on 87 points after 22 rounds. Pierre Gasly is their best-placed driver, 10th overall.",
+    "lastRace": "At the Qatar Grand Prix, Franco Colapinto finished 13th from 14th on the grid; Pierre Gasly finished 14th from 12th on the grid.",
+    "writer": "template"
    },
-   "publishedAt": "2026-12-03T09:23:06Z",
+   "publishedAt": "2026-12-04T16:22:06Z",
    "lastRace": {
     "name": "Qatar Grand Prix",
     "round": 22,
@@ -368,11 +368,11 @@
     ]
    },
    "review": {
-    "summary": "Haas are seventh with 31 points after 22 rounds and no wins or podiums. Bearman leads the team's standings ahead of Ocon, Hirakawa and Camara.",
-    "lastRace": "Bearman finished eleventh from an eleventh-place start, while Camara climbed from eighteenth to sixteenth; neither scored a point as both were lapped.",
-    "writer": "own server"
+    "summary": "Haas F1 Team are 7th in the Formula 1 constructors' standings on 31 points after 22 rounds. Oliver Bearman is their best-placed driver, 13th overall.",
+    "lastRace": "At the Qatar Grand Prix, Oliver Bearman finished 11th from 11th on the grid; Rafael Camara finished 16th from 18th on the grid.",
+    "writer": "template"
    },
-   "publishedAt": "2026-12-03T09:23:06Z",
+   "publishedAt": "2026-12-04T16:22:06Z",
    "lastRace": {
     "name": "Qatar Grand Prix",
     "round": 22,
@@ -422,11 +422,11 @@
     ]
    },
    "review": {
-    "summary": "Audi are eighth with 29 points after 22 rounds and no wins or podiums. Bortoleto narrowly leads teammate Hülkenberg in the drivers' standings.",
-    "lastRace": "Bortoleto climbed from thirteenth to tenth on the grid to claim his lone point, while Hülkenberg dropped back from fifteenth to twelfth without scoring; both were lapped.",
-    "writer": "own server"
+    "summary": "Audi are 8th in the Formula 1 constructors' standings on 29 points after 22 rounds. Gabriel Bortoleto is their best-placed driver, 14th overall.",
+    "lastRace": "At the Qatar Grand Prix, Gabriel Bortoleto finished 10th from 13th on the grid; Nico Hülkenberg finished 12th from 15th on the grid.",
+    "writer": "template"
    },
-   "publishedAt": "2026-12-03T09:23:06Z",
+   "publishedAt": "2026-12-04T16:22:06Z",
    "lastRace": {
     "name": "Qatar Grand Prix",
     "round": 22,
@@ -476,11 +476,11 @@
     ]
    },
    "review": {
-    "summary": "Williams are ninth with 16 points after 22 rounds and no wins or podiums. Sainz leads teammate Albon in the drivers' standings.",
-    "lastRace": "Sainz finished fifteenth from sixteenth on the grid, while Albon took seventeenth from a seventeenth-place start; neither scored as both were lapped.",
-    "writer": "own server"
+    "summary": "Williams are 9th in the Formula 1 constructors' standings on 16 points after 22 rounds. Carlos Sainz is their best-placed driver, 16th overall.",
+    "lastRace": "At the Qatar Grand Prix, Carlos Sainz finished 15th from 16th on the grid; Alexander Albon finished 17th from 17th on the grid.",
+    "writer": "template"
    },
-   "publishedAt": "2026-12-03T09:23:06Z",
+   "publishedAt": "2026-12-04T16:22:06Z",
    "lastRace": {
     "name": "Qatar Grand Prix",
     "round": 22,
@@ -530,11 +530,11 @@
     ]
    },
    "review": {
-    "summary": "Aston Martin are tenth with just 7 points after 22 rounds and no wins or podiums. Alonso leads teammate Stroll in the standings, holding all of the team's points.",
-    "lastRace": "Both drivers retired — Alonso from nineteenth on the grid and Stroll from twentieth — leaving Aston Martin without any points in Qatar.",
-    "writer": "own server"
+    "summary": "Aston Martin are 10th in the Formula 1 constructors' standings on 7 points after 22 rounds. Fernando Alonso is their best-placed driver, 18th overall.",
+    "lastRace": "At the Qatar Grand Prix, Fernando Alonso did not finish (Retired); Lance Stroll did not finish (Retired).",
+    "writer": "template"
    },
-   "publishedAt": "2026-12-03T09:23:06Z",
+   "publishedAt": "2026-12-04T16:22:06Z",
    "lastRace": {
     "name": "Qatar Grand Prix",
     "round": 22,
@@ -584,11 +584,11 @@
     ]
    },
    "review": {
-    "summary": "Cadillac are eleventh with no points after 22 rounds and have yet to win or reach a podium. Bottas and Pérez sit bottom of the drivers' standings on zero.",
-    "lastRace": "Pérez finished eighteenth from twenty-second on the grid and Bottas took nineteenth from twenty-first, but neither scored as both were lapped.",
-    "writer": "own server"
+    "summary": "Cadillac F1 Team are 11th in the Formula 1 constructors' standings on 0 points after 22 rounds. Valtteri Bottas is their best-placed driver, 23rd overall.",
+    "lastRace": "At the Qatar Grand Prix, Sergio Pérez finished 18th from 22nd on the grid; Valtteri Bottas finished 19th from 21st on the grid.",
+    "writer": "template"
    },
-   "publishedAt": "2026-12-03T09:23:06Z",
+   "publishedAt": "2026-12-04T16:22:06Z",
    "lastRace": {
     "name": "Qatar Grand Prix",
     "round": 22,
@@ -638,11 +638,11 @@
     ]
    },
    "review": {
-    "summary": "Jaguar TCS Racing lead the championship on 288 points, ahead of Porsche, with neither driver having taken a win or podium so far. Mitch Evans sits third among drivers with 160 points and António Félix Da Costa is sixth on 128, giving Jaguar a comfortable pair to support their standing.",
+    "summary": "Jaguar TCS Racing lead the Formula E championship on 288 points, ahead of Porsche. Mitch Evans tops their lineup with 160 in third overall, while António Félix Da Costa holds sixth on 128. Their scoreline is fairly evenly split between the two drivers.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-03T09:23:06Z"
+   "publishedAt": "2026-12-04T16:22:06Z"
   },
   {
    "id": "formulae-porsche-formula-e-team",
@@ -671,11 +671,11 @@
     ]
    },
    "review": {
-    "summary": "Porsche sit second with 271 points behind Jaguar. Pascal Wehrlein leads the drivers' standings on 169 points, while his team-mate Nico Müller trails in ninth with 102, so all of Porsche's advantage rests on one car.",
+    "summary": "Porsche sit second on 271 points, behind leaders Jaguar. Pascal Wehrlein is their strongest runner, first among competitors on 169 and top of the standings, with Nico Müller ninth on 102. Their margin over third-placed Mahindra is narrow at 19.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-03T09:23:06Z"
+   "publishedAt": "2026-12-04T16:22:06Z"
   },
   {
    "id": "formulae-mahindra-racing",
@@ -704,11 +704,11 @@
     ]
    },
    "review": {
-    "summary": "Mahindra Racing are third with 252 points and a balanced pairing. Edoardo Mortara is fifth among drivers on 137 points and Nyck De Vries seventh on 115, so both cars contribute steadily to the standings.",
+    "summary": "Mahindra Racing are third on 252 points, behind the top two. Edoardo Mortara leads them fifth on 137, with Nyck De Vries seventh on 115. Their drivers sit close together in the standings, though both fall short of the leading trio.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-03T09:23:06Z"
+   "publishedAt": "2026-12-04T16:22:06Z"
   },
   {
    "id": "formulae-andretti-formula-e",
@@ -737,11 +737,11 @@
     ]
    },
    "review": {
-    "summary": "Andretti Formula E are fourth with 229 points, but their drivers are split. Jake Dennis is second among drivers on 164 points while Felipe Drugovich sits fourteenth with just 65, leaving Dennis carrying most of the load.",
+    "summary": "Andretti Formula E are fourth on 229 points. Jake Dennis is their lead driver, second among competitors on 164, while Felipe Drugovich sits fourteenth with just 65. The gap between them is large and their points rest almost entirely on Dennis.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-03T09:23:06Z"
+   "publishedAt": "2026-12-04T16:22:06Z"
   },
   {
    "id": "formulae-citroën-racing",
@@ -770,11 +770,11 @@
     ]
    },
    "review": {
-    "summary": "Citroën Racing stand fifth with 182 points. Nick Cassidy is eighth on 114 points and Jean-Éric Vergne twelfth with 68, giving Citroën a clear number one driver to build around in the middle of the field.",
+    "summary": "Citroën Racing are fifth on 182 points. Nick Cassidy leads the pair eighth on 114, with Jean-Éric Vergne twelfth on 68. Cassidy has supplied the bulk of their scoreline, roughly doubling his teammate's contribution.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-03T09:23:06Z"
+   "publishedAt": "2026-12-04T16:22:06Z"
   },
   {
    "id": "formulae-nissan-formula-e-team",
@@ -803,11 +803,11 @@
     ]
    },
    "review": {
-    "summary": "Nissan are sixth with 157 points and a wide gap between their drivers. Oliver Rowland is fourth on 137 points while Norman Nato sits nineteenth with only 20, so Nissan rely heavily on Rowland's results.",
+    "summary": "Nissan Formula E Team are sixth on 157 points. Oliver Rowland is comfortably their best driver, fourth overall on 137, while Norman Nato nineteenth with only 20. Their points have come almost entirely from Rowland.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-03T09:23:06Z"
+   "publishedAt": "2026-12-04T16:22:06Z"
   },
   {
    "id": "formulae-envision-racing",
@@ -836,11 +836,11 @@
     ]
    },
    "review": {
-    "summary": "Envision Racing are seventh with 152 points. Sébastien Buemi is tenth on 97 points and Joel Eriksson sixteenth with 55, a modest spread that keeps them just clear of the back of the field.",
+    "summary": "Envision Racing are seventh on 152 points. Sébastien Buemi tenth on 97 leads their lineup, with Joel Eriksson sixteenth on 55. The two sit reasonably close together relative to the wider field.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-03T09:23:06Z"
+   "publishedAt": "2026-12-04T16:22:06Z"
   },
   {
    "id": "formulae-cupra-kiro",
@@ -869,11 +869,11 @@
     ]
    },
    "review": {
-    "summary": "Cupra Kiro are eighth with 128 points and the closest pairing near the rear. Josep Maria Martí is thirteenth on 66 points and Dan Ticktum fifteenth on 62, so both drivers share the burden evenly.",
+    "summary": "Cupra Kiro are eighth on 128 points. Josep Maria Martí thirteenth on 66 and Dan Ticktum fifteenth on 62 are evenly matched, their scoreline split almost down the middle between the pair.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-03T09:23:06Z"
+   "publishedAt": "2026-12-04T16:22:06Z"
   },
   {
    "id": "formulae-ds-penske",
@@ -902,11 +902,11 @@
     ]
    },
    "review": {
-    "summary": "DS Penske are ninth with 91 points and a large divide between their drivers. Taylor Barnard is eleventh on 68 points while Maximilian Günther sits eighteenth with just 23, leaving Barnard as the clear lead car.",
+    "summary": "DS Penske are ninth on 91 points. Taylor Barnard eleventh on 68 leads, while Maximilian Günther eighteenth with just 23. The gap between them is wide and most of their points have come from Barnard.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-03T09:23:06Z"
+   "publishedAt": "2026-12-04T16:22:06Z"
   },
   {
    "id": "formulae-lola-yamaha-abt-formula-e-team",
@@ -935,11 +935,11 @@
     ]
    },
    "review": {
-    "summary": "Lola Yamaha ABT sit last in tenth with 35 points. Lucas Di Grassi is seventeenth on 32 points and Zane Maloney twentieth with only 3, so almost all of the team's tally comes from one driver.",
+    "summary": "Lola Yamaha ABT Formula E Team sit tenth and last on 35 points. Lucas Di Grassi seventeenth on 32 supply almost everything, while Zane Maloney twentieth on just 3 trail well behind.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-03T09:23:06Z"
+   "publishedAt": "2026-12-04T16:22:06Z"
   }
  ],
  "drivers": [
@@ -958,10 +958,10 @@
     "podiums": 17
    },
    "review": {
-    "summary": "Leading the championship after 22 rounds with 427 points, Antonelli holds a comfortable margin over team-mate George Russell. Ten wins and seventeen podiums from this season reflect consistent front-running form. He closed the Qatar Grand Prix on the winning step, starting from second grid slot and taking 25 points.",
-    "writer": "own server"
+    "summary": "Andrea Kimi Antonelli is 1st in the Formula 1 standings on 427 points for Mercedes, with 10 wins and 17 podiums this season. At the Qatar Grand Prix they finished 1st from 2nd on the grid.",
+    "writer": "template"
    },
-   "publishedAt": "2026-12-03T09:23:06Z",
+   "publishedAt": "2026-12-04T16:22:06Z",
    "lastRace": {
     "name": "Qatar Grand Prix",
     "position": 1,
@@ -986,10 +986,10 @@
     "podiums": 9
    },
    "review": {
-    "summary": "Third in the standings with 282 points across 22 rounds, Russell trails team-mate Antonelli by a clear margin. Three wins and nine podiums mark a solid season. He finished second at the Qatar Grand Prix from the front grid slot, claiming 18 points.",
-    "writer": "own server"
+    "summary": "George Russell is 3rd in the Formula 1 standings on 282 points for Mercedes, with 3 wins and 9 podiums this season. At the Qatar Grand Prix they finished 2nd from 1st on the grid.",
+    "writer": "template"
    },
-   "publishedAt": "2026-12-03T09:23:06Z",
+   "publishedAt": "2026-12-04T16:22:06Z",
    "lastRace": {
     "name": "Qatar Grand Prix",
     "position": 2,
@@ -1014,10 +1014,10 @@
     "podiums": 7
    },
    "review": {
-    "summary": "Fourth after 22 rounds with 275 points and one win, Hamilton sits just ahead of team-mate Leclerc in the standings. Seven podiums show steady pace. At the Qatar Grand Prix he started ninth on the grid and finished sixth for 8 points.",
-    "writer": "own server"
+    "summary": "Lewis Hamilton is 4th in the Formula 1 standings on 275 points for Ferrari, with 1 win and 7 podiums this season. At the Qatar Grand Prix they finished 6th from 9th on the grid.",
+    "writer": "template"
    },
-   "publishedAt": "2026-12-03T09:23:06Z",
+   "publishedAt": "2026-12-04T16:22:06Z",
    "lastRace": {
     "name": "Qatar Grand Prix",
     "position": 6,
@@ -1042,10 +1042,10 @@
     "podiums": 6
    },
    "review": {
-    "summary": "Sixth in the standings with 256 points after 22 rounds, Leclerc sits just behind team-mate Hamilton. One win and six podiums frame a consistent season. He finished seventh at the Qatar Grand Prix from grid slot seven, taking 6 points.",
-    "writer": "own server"
+    "summary": "Charles Leclerc is 6th in the Formula 1 standings on 256 points for Ferrari, with 1 win and 6 podiums this season. At the Qatar Grand Prix they finished 7th from 7th on the grid.",
+    "writer": "template"
    },
-   "publishedAt": "2026-12-03T09:23:06Z",
+   "publishedAt": "2026-12-04T16:22:06Z",
    "lastRace": {
     "name": "Qatar Grand Prix",
     "position": 7,
@@ -1070,10 +1070,10 @@
     "podiums": 13
    },
    "review": {
-    "summary": "Second in the championship with 316 points after 22 rounds, Verstappen sits above both Red Bull team-mates Isack Hadjar and Liam Lawson. Four wins and thirteen podiums mark a strong season; he finished fourth at the Qatar Grand Prix from grid slot six for 12 points.",
-    "writer": "own server"
+    "summary": "Max Verstappen is 2nd in the Formula 1 standings on 316 points for Red Bull, with 4 wins and 13 podiums this season. At the Qatar Grand Prix they finished 4th from 6th on the grid.",
+    "writer": "template"
    },
-   "publishedAt": "2026-12-03T09:23:06Z",
+   "publishedAt": "2026-12-04T16:22:06Z",
    "lastRace": {
     "name": "Qatar Grand Prix",
     "position": 4,
@@ -1098,10 +1098,10 @@
     "podiums": 3
    },
    "review": {
-    "summary": "Eighth in the standings with 126 points after 22 rounds, Hadjar has three podiums but no wins. Within Red Bull he sits behind Verstappen yet above team-mate Lawson. At the Qatar Grand Prix he started fifth on the grid and finished eighth for 4 points.",
-    "writer": "own server"
+    "summary": "Isack Hadjar is 8th in the Formula 1 standings on 126 points for Red Bull, with 0 wins and 3 podiums this season. At the Qatar Grand Prix they finished 8th from 5th on the grid.",
+    "writer": "template"
    },
-   "publishedAt": "2026-12-03T09:23:06Z",
+   "publishedAt": "2026-12-04T16:22:06Z",
    "lastRace": {
     "name": "Qatar Grand Prix",
     "position": 8,
@@ -1126,10 +1126,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Ninth in the standings with 91 points after 22 rounds, Lawson has yet to win or reach a podium within Red Bull. He sits behind team-mates Verstappen and Hadjar. No last race result is supplied for him.",
-    "writer": "own server"
+    "summary": "Liam Lawson is 9th in the Formula 1 standings on 91 points for Red Bull.",
+    "writer": "template"
    },
-   "publishedAt": "2026-12-03T09:23:06Z"
+   "publishedAt": "2026-12-04T16:22:06Z"
   },
   {
    "channelID": "f1",
@@ -1146,10 +1146,10 @@
     "podiums": 7
    },
    "review": {
-    "summary": "Fifth in the standings with 274 points after 22 rounds, Norris has three wins and seven podiums this season. He finished fifth at the Qatar Grand Prix from grid slot three, claiming 10 points, racing alongside team-mate Oscar Piastri.",
-    "writer": "own server"
+    "summary": "Lando Norris is 5th in the Formula 1 standings on 274 points for McLaren, with 3 wins and 7 podiums this season. At the Qatar Grand Prix they finished 5th from 3rd on the grid.",
+    "writer": "template"
    },
-   "publishedAt": "2026-12-03T09:23:06Z",
+   "publishedAt": "2026-12-04T16:22:06Z",
    "lastRace": {
     "name": "Qatar Grand Prix",
     "position": 5,
@@ -1174,10 +1174,10 @@
     "podiums": 4
    },
    "review": {
-    "summary": "Piastri is seventh with 182 points after 22 rounds, four podiums but no wins. He added a third-place finish from fourth on the grid at the Qatar Grand Prix, scoring 15 points alongside team-mate Lando Norris.",
-    "writer": "own server"
+    "summary": "Oscar Piastri is 7th in the Formula 1 standings on 182 points for McLaren, with 0 wins and 4 podiums this season. At the Qatar Grand Prix they finished 3rd from 4th on the grid.",
+    "writer": "template"
    },
-   "publishedAt": "2026-12-03T09:23:06Z",
+   "publishedAt": "2026-12-04T16:22:06Z",
    "lastRace": {
     "name": "Qatar Grand Prix",
     "position": 3,
@@ -1202,10 +1202,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Lindblad is eleventh with 38 points after 22 rounds and no podiums, ahead of team-mate Yuki Tsunoda in the standings. He started eighth at the Qatar Grand Prix but retired without scoring a point.",
-    "writer": "own server"
+    "summary": "Arvid Lindblad is 11th in the Formula 1 standings on 38 points for RB F1 Team. They did not finish the Qatar Grand Prix (Retired).",
+    "writer": "template"
    },
-   "publishedAt": "2026-12-03T09:23:06Z",
+   "publishedAt": "2026-12-04T16:22:06Z",
    "lastRace": {
     "name": "Qatar Grand Prix",
     "position": null,
@@ -1230,10 +1230,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Tsunoda is twentieth with just one point after 22 rounds and no podiums, well behind team-mate Arvid Lindblad who holds eleventh place.",
-    "writer": "own server"
+    "summary": "Yuki Tsunoda is 20th in the Formula 1 standings on 1 points for RB F1 Team.",
+    "writer": "template"
    },
-   "publishedAt": "2026-12-03T09:23:06Z"
+   "publishedAt": "2026-12-04T16:22:06Z"
   },
   {
    "channelID": "f1",
@@ -1250,10 +1250,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Gasly leads team-mate Franco Colapinto with 52 points after 22 rounds and no podiums. He started twelfth at the Qatar Grand Prix but was lapped, finishing fourteenth without scoring.",
-    "writer": "own server"
+    "summary": "Pierre Gasly is 10th in the Formula 1 standings on 52 points for Alpine F1 Team. At the Qatar Grand Prix they finished 14th from 12th on the grid.",
+    "writer": "template"
    },
-   "publishedAt": "2026-12-03T09:23:06Z",
+   "publishedAt": "2026-12-04T16:22:06Z",
    "lastRace": {
     "name": "Qatar Grand Prix",
     "position": 14,
@@ -1278,10 +1278,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Colapinto is twelfth with 35 points after 22 rounds and no podiums, behind team-mate Pierre Gasly. He started fourteenth at the Qatar Grand Prix but was lapped, finishing thirteenth without scoring.",
-    "writer": "own server"
+    "summary": "Franco Colapinto is 12th in the Formula 1 standings on 35 points for Alpine F1 Team. At the Qatar Grand Prix they finished 13th from 14th on the grid.",
+    "writer": "template"
    },
-   "publishedAt": "2026-12-03T09:23:06Z",
+   "publishedAt": "2026-12-04T16:22:06Z",
    "lastRace": {
     "name": "Qatar Grand Prix",
     "position": 13,
@@ -1306,10 +1306,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Bearman is thirteenth with 23 points after 22 rounds and no podiums. He started eleventh at the Qatar Grand Prix but was lapped, finishing eleventh without scoring, sharing a Haas entry with teammates Esteban Ocon, Ryo Hirakawa and Rafael Camara.",
-    "writer": "own server"
+    "summary": "Oliver Bearman is 13th in the Formula 1 standings on 23 points for Haas F1 Team. At the Qatar Grand Prix they finished 11th from 11th on the grid.",
+    "writer": "template"
    },
-   "publishedAt": "2026-12-03T09:23:06Z",
+   "publishedAt": "2026-12-04T16:22:06Z",
    "lastRace": {
     "name": "Qatar Grand Prix",
     "position": 11,
@@ -1334,10 +1334,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Ocon is seventeenth with seven points after 22 rounds and no podiums, behind team-mate Oliver Bearman in the standings. He shares a Haas entry with Ryo Hirakawa and Rafael Camara.",
-    "writer": "own server"
+    "summary": "Esteban Ocon is 17th in the Formula 1 standings on 7 points for Haas F1 Team.",
+    "writer": "template"
    },
-   "publishedAt": "2026-12-03T09:23:06Z"
+   "publishedAt": "2026-12-04T16:22:06Z"
   },
   {
    "channelID": "f1",
@@ -1354,10 +1354,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Hirakawa is twenty-first with just one point after 22 rounds and no podiums, behind team-mates Oliver Bearman and Esteban Ocon in the standings. He shares a Haas entry with Rafael Camara.",
-    "writer": "own server"
+    "summary": "Ryo Hirakawa is 21st in the Formula 1 standings on 1 points for Haas F1 Team.",
+    "writer": "template"
    },
-   "publishedAt": "2026-12-03T09:23:06Z"
+   "publishedAt": "2026-12-04T16:22:06Z"
   },
   {
    "channelID": "f1",
@@ -1374,10 +1374,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Rafael Camara sits last in the standings after 22 rounds with no points, no wins and no podiums. His season has been a pointless one, and he was lapped at the Qatar Grand Prix, finishing 16th from 18th on the grid without scoring.",
-    "writer": "own server"
+    "summary": "Rafael Camara is 25th in the Formula 1 standings on 0 points for Haas F1 Team. At the Qatar Grand Prix they finished 16th from 18th on the grid.",
+    "writer": "template"
    },
-   "publishedAt": "2026-12-03T09:23:06Z",
+   "publishedAt": "2026-12-04T16:22:06Z",
    "lastRace": {
     "name": "Qatar Grand Prix",
     "position": 16,
@@ -1402,10 +1402,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Gabriel Bortoleto is Audi's higher-placed driver after 22 rounds with 15 points and no wins or podiums. He edges out teammate Nico Hülkenberg in the standings and scored a point at the Qatar Grand Prix, finishing 10th from 13th on the grid.",
-    "writer": "own server"
+    "summary": "Gabriel Bortoleto is 14th in the Formula 1 standings on 15 points for Audi. At the Qatar Grand Prix they finished 10th from 13th on the grid.",
+    "writer": "template"
    },
-   "publishedAt": "2026-12-03T09:23:06Z",
+   "publishedAt": "2026-12-04T16:22:06Z",
    "lastRace": {
     "name": "Qatar Grand Prix",
     "position": 10,
@@ -1430,10 +1430,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Nico Hülkenberg sits just behind teammate Gabriel Bortoleto in the standings after 22 rounds with 14 points and no wins or podiums. He was lapped at the Qatar Grand Prix, finishing 12th from 15th on the grid without scoring.",
-    "writer": "own server"
+    "summary": "Nico Hülkenberg is 15th in the Formula 1 standings on 14 points for Audi. At the Qatar Grand Prix they finished 12th from 15th on the grid.",
+    "writer": "template"
    },
-   "publishedAt": "2026-12-03T09:23:06Z",
+   "publishedAt": "2026-12-04T16:22:06Z",
    "lastRace": {
     "name": "Qatar Grand Prix",
     "position": 12,
@@ -1458,10 +1458,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Carlos Sainz leads the Williams pair after 22 rounds with 11 points and no wins or podiums, ahead of teammate Alexander Albon. He was lapped at the Qatar Grand Prix, finishing 15th from 16th on the grid without scoring.",
-    "writer": "own server"
+    "summary": "Carlos Sainz is 16th in the Formula 1 standings on 11 points for Williams. At the Qatar Grand Prix they finished 15th from 16th on the grid.",
+    "writer": "template"
    },
-   "publishedAt": "2026-12-03T09:23:06Z",
+   "publishedAt": "2026-12-04T16:22:06Z",
    "lastRace": {
     "name": "Qatar Grand Prix",
     "position": 15,
@@ -1486,10 +1486,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Alexander Albon sits second in the Williams pair after 22 rounds with 5 points and no wins or podiums, behind teammate Carlos Sainz. He was lapped at the Qatar Grand Prix, finishing 17th from 17th on the grid without scoring.",
-    "writer": "own server"
+    "summary": "Alexander Albon is 19th in the Formula 1 standings on 5 points for Williams. At the Qatar Grand Prix they finished 17th from 17th on the grid.",
+    "writer": "template"
    },
-   "publishedAt": "2026-12-03T09:23:06Z",
+   "publishedAt": "2026-12-04T16:22:06Z",
    "lastRace": {
     "name": "Qatar Grand Prix",
     "position": 17,
@@ -1514,10 +1514,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Fernando Alonso leads the Aston Martin pair after 22 rounds with 7 points and no wins or podiums, ahead of teammate Lance Stroll. He retired from the Qatar Grand Prix, starting 19th on the grid without scoring.",
-    "writer": "own server"
+    "summary": "Fernando Alonso is 18th in the Formula 1 standings on 7 points for Aston Martin. They did not finish the Qatar Grand Prix (Retired).",
+    "writer": "template"
    },
-   "publishedAt": "2026-12-03T09:23:06Z",
+   "publishedAt": "2026-12-04T16:22:06Z",
    "lastRace": {
     "name": "Qatar Grand Prix",
     "position": null,
@@ -1542,10 +1542,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Lance Stroll has yet to score after 22 rounds for Aston Martin, sitting bottom of the pair with zero points and no wins or podiums, behind teammate Fernando Alonso. He retired from the Qatar Grand Prix, starting 20th on the grid.",
-    "writer": "own server"
+    "summary": "Lance Stroll is 22nd in the Formula 1 standings on 0 points for Aston Martin. They did not finish the Qatar Grand Prix (Retired).",
+    "writer": "template"
    },
-   "publishedAt": "2026-12-03T09:23:06Z",
+   "publishedAt": "2026-12-04T16:22:06Z",
    "lastRace": {
     "name": "Qatar Grand Prix",
     "position": null,
@@ -1570,10 +1570,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Valtteri Bottas sits bottom of the Cadillac F1 Team pair after 22 rounds with zero points and no wins or podiums, behind teammate Sergio Pérez. He was lapped at the Qatar Grand Prix, finishing 19th from 21st on the grid.",
-    "writer": "own server"
+    "summary": "Valtteri Bottas is 23rd in the Formula 1 standings on 0 points for Cadillac F1 Team. At the Qatar Grand Prix they finished 19th from 21st on the grid.",
+    "writer": "template"
    },
-   "publishedAt": "2026-12-03T09:23:06Z",
+   "publishedAt": "2026-12-04T16:22:06Z",
    "lastRace": {
     "name": "Qatar Grand Prix",
     "position": 19,
@@ -1598,10 +1598,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Sergio Pérez sits 24th in the championship with zero points from 22 rounds, no wins and no podiums for the Cadillac F1 Team. His most recent race at Qatar ended without scoring — finishing 18th off a 22nd-place grid after being lapped, adding nothing to a tally that has yet to move.",
-    "writer": "own server"
+    "summary": "Sergio Pérez is 24th in the Formula 1 standings on 0 points for Cadillac F1 Team. At the Qatar Grand Prix they finished 18th from 22nd on the grid.",
+    "writer": "template"
    },
-   "publishedAt": "2026-12-03T09:23:06Z",
+   "publishedAt": "2026-12-04T16:22:06Z",
    "lastRace": {
     "name": "Qatar Grand Prix",
     "position": 18,
@@ -1626,10 +1626,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Third in the standings on 160 points, Evans is Jaguar's lead driver this term. He has yet to win or reach a podium, but sits comfortably above team-mate António Félix Da Costa, who trails by 32 points.",
+    "summary": "Third with 160 points, no wins or podiums so far. Evans leads his teammate António Félix Da Costa in the standings and for Jaguar TCS Racing.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-03T09:23:06Z"
+   "publishedAt": "2026-12-04T16:22:06Z"
   },
   {
    "channelID": "formulae",
@@ -1646,10 +1646,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Sitting sixth with 128 points, he is Jaguar's second driver and has no wins or podiums so far. Team-mate Mitch Evans leads the pair by 32 points, a gap that has defined their season together.",
+    "summary": "Sixth with 128 points and no wins or podiums. He beats teammate Mitch Evans in the standings, so the pairing is spread across the upper half.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-03T09:23:06Z"
+   "publishedAt": "2026-12-04T16:22:06Z"
   },
   {
    "channelID": "formulae",
@@ -1666,10 +1666,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Leading the championship on 169 points, he is Porsche's top driver and holds a comfortable margin over team-mate Nico Müller. Still without a win or podium, but his consistency has put him at the head of the field.",
+    "summary": "Top of the standings with 169 points and no wins or podiums yet. Wehrlein holds a clear lead over teammate Nico Müller for Porsche.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-03T09:23:06Z"
+   "publishedAt": "2026-12-04T16:22:06Z"
   },
   {
    "channelID": "formulae",
@@ -1686,10 +1686,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Ninth on 102 points, he is Porsche's second driver and has yet to score a win or podium. Team-mate Pascal Wehrlein heads both cars with 169 points, leading by 67.",
+    "summary": "Ninth with 102 points and no wins or podiums. Müller sits well behind teammate Pascal Wehrlein at the top of the table for Porsche.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-03T09:23:06Z"
+   "publishedAt": "2026-12-04T16:22:06Z"
   },
   {
    "channelID": "formulae",
@@ -1706,10 +1706,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Fifth on 137 points, he is Mahindra's lead driver and has no wins or podiums this term. Team-mate Nyck De Vries sits just behind him in seventh with 115 points.",
+    "summary": "Fifth with 137 points and no wins or podiums so far. Mortara edges out teammate Nyck De Vries for Mahindra.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-03T09:23:06Z"
+   "publishedAt": "2026-12-04T16:22:06Z"
   },
   {
    "channelID": "formulae",
@@ -1726,10 +1726,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Seventh on 115 points, he is Mahindra's second driver and has yet to win or reach a podium. Team-mate Edoardo Mortara leads the pair by 22 points.",
+    "summary": "Seventh with 115 points and no wins or podiums. De Vries beats teammate Edoardo Mortara within Mahindra.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-03T09:23:06Z"
+   "publishedAt": "2026-12-04T16:22:06Z"
   },
   {
    "channelID": "formulae",
@@ -1746,10 +1746,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Second on 164 points, he is Andretti's top driver and holds a firm grip on his role. Still without a win or podium, but team-mate Felipe Drugovich trails well behind in fourteenth with 65 points.",
+    "summary": "Second with 164 points and no wins or podiums yet. Dennis sits just behind the leader for Andretti, well clear of teammate Felipe Drugovich.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-03T09:23:06Z"
+   "publishedAt": "2026-12-04T16:22:06Z"
   },
   {
    "channelID": "formulae",
@@ -1766,10 +1766,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Fourteenth on 65 points, he is Andretti's second driver and has yet to win or reach a podium. Team-mate Jake Dennis heads both cars with 164 points, leading by a wide margin.",
+    "summary": "Fourteenth with 65 points and no wins or podiums. Drugovich sits far behind teammate Jake Dennis for Andretti.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-03T09:23:06Z"
+   "publishedAt": "2026-12-04T16:22:06Z"
   },
   {
    "channelID": "formulae",
@@ -1786,10 +1786,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Nick Cassidy sits eighth in the Formula E standings with 114 points from a winless season so far. He leads team-mate Jean-Éric Vergne comfortably, holding nearly double his points and no podiums between them.",
+    "summary": "Nick Cassidy sits eighth with 114 points and no wins or podiums this season. He leads team-mate Jean-Éric Vergne comfortably, holding a 46-point advantage over the Frenchman as the pair chase further points for Citroën.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-03T09:23:06Z"
+   "publishedAt": "2026-12-04T16:22:06Z"
   },
   {
    "channelID": "formulae",
@@ -1806,10 +1806,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Jean-Éric Vergne is twelfth in the Formula E championship with 68 points and no wins or podiums. He trails team-mate Nick Cassidy, who holds nearly double his tally.",
+    "summary": "Jean-Éric Vergne sits twelfth with 68 points and no wins or podiums. He trails team-mate Nick Cassidy by a considerable 46-point gap as the Citroën pair continue to search for their first results of the season.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-03T09:23:06Z"
+   "publishedAt": "2026-12-04T16:22:06Z"
   },
   {
    "channelID": "formulae",
@@ -1826,10 +1826,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Oliver Rowland is fourth in the Formula E standings with 137 points and no wins or podiums. He leads team-mate Norman Nato clearly, holding well over six times his points.",
+    "summary": "Oliver Rowland is fourth with 137 points and no wins or podiums this season. He leads team-mate Norman Nato by a wide margin, holding a 117-point advantage over the Frenchman for the Nissan Formula E Team.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-03T09:23:06Z"
+   "publishedAt": "2026-12-04T16:22:06Z"
   },
   {
    "channelID": "formulae",
@@ -1846,10 +1846,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Norman Nato sits nineteenth in the Formula E championship with just 20 points and no wins or podiums. He trails team-mate Oliver Rowland by a wide margin, who holds nearly seven times his tally.",
+    "summary": "Norman Nato sits nineteenth with just 20 points and no wins or podiums. He trails team-mate Oliver Rowland by a considerable 117-point gap as the Nissan Formula E Team look to their lead driver for further points.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-03T09:23:06Z"
+   "publishedAt": "2026-12-04T16:22:06Z"
   },
   {
    "channelID": "formulae",
@@ -1866,10 +1866,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Sébastien Buemi is tenth in the Formula E standings with 97 points and no wins or podiums so far. He leads team-mate Joel Eriksson by a comfortable margin.",
+    "summary": "Sébastien Buemi sits tenth with 97 points and no wins or podiums this season. He leads team-mate Joel Eriksson by 42 points as the Envision Racing pair press on without a first result of the campaign.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-03T09:23:06Z"
+   "publishedAt": "2026-12-04T16:22:06Z"
   },
   {
    "channelID": "formulae",
@@ -1886,10 +1886,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Joel Eriksson sits sixteenth in the Formula E championship with 55 points and no wins or podiums. He trails team-mate Sébastien Buemi, who holds nearly double his tally.",
+    "summary": "Joel Eriksson sits sixteenth with 55 points and no wins or podiums. He trails team-mate Sébastien Buemi by 42 points as the Envision Racing duo continue to chase their first results of the season.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-03T09:23:06Z"
+   "publishedAt": "2026-12-04T16:22:06Z"
   },
   {
    "channelID": "formulae",
@@ -1906,10 +1906,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Josep Maria Martí is thirteenth in the Formula E standings with 66 points and no wins or podiums. He leads team-mate Dan Ticktum by a narrow margin.",
+    "summary": "Josep Maria Martí sits thirteenth with 66 points and no wins or podiums this season. He edges team-mate Dan Ticktum by a narrow four-point margin as the Cupra Kiro pair press on for further points.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-03T09:23:06Z"
+   "publishedAt": "2026-12-04T16:22:06Z"
   },
   {
    "channelID": "formulae",
@@ -1926,10 +1926,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Dan Ticktum sits fifteenth in the Formula E championship with 62 points and no wins or podiums. He trails team-mate Josep Maria Martí by a small margin.",
+    "summary": "Dan Ticktum sits fifteenth with 62 points and no wins or podiums. He trails team-mate Josep Maria Martí by four points as the Cupra Kiro duo continue their search for a first result this season.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-03T09:23:06Z"
+   "publishedAt": "2026-12-04T16:22:06Z"
   },
   {
    "channelID": "formulae",
@@ -1946,10 +1946,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Taylor Barnard sits 11th in the standings with 68 points, having yet to take a win or podium. He leads his DS Penske team-mate Maximilian Günther comfortably, holding nearly three times his points total.",
+    "summary": "Taylor Barnard sits 11th in the standings with 68 points and no wins or podiums this season. He holds a comfortable margin over DS Penske team-mate Maximilian Günther, who trails further down.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-03T09:23:06Z"
+   "publishedAt": "2026-12-04T16:22:06Z"
   },
   {
    "channelID": "formulae",
@@ -1966,10 +1966,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Maximilian Günther is 18th on the leaderboard with 23 points and no wins or podiums so far. He trails team-mate Taylor Barnard by a wide margin, his DS Penske teammate holding nearly three times as many points.",
+    "summary": "Maximilian Günther is 18th on the championship page with 23 points and no wins or podiums. He trails his DS Penske team-mate Taylor Barnard by a wide margin, sitting lower in the standings.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-03T09:23:06Z"
+   "publishedAt": "2026-12-04T16:22:06Z"
   },
   {
    "channelID": "formulae",
@@ -1986,10 +1986,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Lucas Di Grassi sits 17th in the standings with 32 points and no wins or podiums. He holds a clear advantage over team-mate Zane Maloney, whose Lola Yamaha ABT seat has yielded just three points.",
+    "summary": "Lucas Di Grassi occupies 17th place with 32 points and no race victories or podiums this season. He leads his Lola Yamaha ABT team-mate Zane Maloney, who sits a little further back on the standings.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-03T09:23:06Z"
+   "publishedAt": "2026-12-04T16:22:06Z"
   },
   {
    "channelID": "formulae",
@@ -2006,10 +2006,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Zane Maloney is 20th in the standings with a solitary 3 points and no wins or podiums. He trails team-mate Lucas Di Grassi heavily, holding less than a tenth of his Lola Yamaha ABT teammate's tally.",
+    "summary": "Zane Maloney is 20th in the standings with just 3 points and no wins or podiums. He sits behind his Lola Yamaha ABT team-mate Lucas Di Grassi, who holds a far stronger tally.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-03T09:23:06Z"
+   "publishedAt": "2026-12-04T16:22:06Z"
   }
  ],
  "races": [
@@ -2037,15 +2037,14 @@
    ],
    "classified": 19,
    "review": {
-    "summary": "Winner Andrea Kimi Antonelli for Mercedes, starting second, beat teammate George Russell who took the front-row pole to finish second; McLaren's Oscar Piastri claimed third from fourth on the grid. Antonelli marked the fastest lap of the race. The classification shows a Mercedes one-two at the front, with Verstappen finishing fourth after starting sixth.",
+    "summary": "Andrea Kimi Antonelli won the Qatar Grand Prix for Mercedes, ahead of George Russell (Mercedes) and Oscar Piastri (McLaren).",
     "highlights": [
-     "Sergio Pérez climbed four places from twenty-second on the grid to finish eighteenth for Cadillac.",
-     "Andrea Kimi Antonelli took the fastest lap of the race as he won for Mercedes.",
-     "Arvid Lindblad retired from his eighth-place start for RB F1 Team without scoring a point."
+     "Fastest lap went to Andrea Kimi Antonelli.",
+     "Did not finish: Fernando Alonso, Lance Stroll, Arvid Lindblad."
     ],
-    "writer": "own server"
+    "writer": "template"
    },
-   "publishedAt": "2026-12-03T09:23:06Z"
+   "publishedAt": "2026-12-04T16:22:06Z"
   }
  ]
 }
