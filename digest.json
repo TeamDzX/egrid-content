@@ -1,7 +1,40 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T10:19:19Z",
+  "generatedAt": "2026-12-05T01:53:41Z",
   "editions": [
+    {
+      "id": "2026-12-05-preview",
+      "kind": "preview",
+      "title": "This weekend on E-Grid",
+      "dateRange": "4–7 December",
+      "intro": "Two series, one destination this week. Formula 1 and Formula 2 converge on the Yas Marina Circuit for Abu Dhabi's season finale — a final round that settles the championship lead and offers every other driver one last chance to shine.",
+      "publishedAt": "2026-12-05T01:53:41Z",
+      "expiresAt": "2026-12-10T01:53:41Z",
+      "items": [
+        {
+          "channelID": "f1",
+          "channelName": "Formula 1",
+          "headline": "Abu Dhabi Grand Prix",
+          "detail": "Yas Marina Circuit, UAE · Sun 6 Dec",
+          "body": "The Abu Dhabi Grand Prix closes the season on Sunday 6 December, with a start at 13:00 UTC. Qualifying precedes it on Saturday at 14:00 UTC. Andrea Kimi Antonelli heads into the round an 111-point championship leader, clear of Max Verstappen.",
+          "date": "2026-12-06",
+          "round": 23,
+          "facts": [
+            "Qualifying Sat 5 Dec, 14:00 UTC",
+            "Andrea Kimi Antonelli leads the championship by 111 points from Max Verstappen"
+          ]
+        },
+        {
+          "channelID": "f2",
+          "channelName": "Formula 2",
+          "headline": "Abu Dhabi",
+          "detail": "Yas Marina Circuit, UAE · Sun 6 Dec",
+          "body": "Formula 2 also races on Sunday 6 December at the same Yas Marina Circuit. The support championship runs alongside its parent series as it too brings the campaign to a close in Abu Dhabi.",
+          "date": "2026-12-06",
+          "round": 14
+        }
+      ]
+    },
     {
       "id": "2026-12-04-preview",
       "kind": "preview",
@@ -100,60 +133,6 @@
           "round": 14
         }
       ]
-    },
-    {
-      "id": "2026-12-01-recap",
-      "kind": "recap",
-      "title": "Last week on E-Grid",
-      "dateRange": "24–30 November",
-      "intro": "Sunday at Lusail brought round 22 of the Formula 1 world championship, a dry race that reshaped the title chase. The same circuit also hosted Formula 2, keeping the action going as both championships reach their closing stages.",
-      "publishedAt": "2026-12-01T02:31:06Z",
-      "expiresAt": "2026-12-05T02:31:06Z",
-      "items": [
-        {
-          "channelID": "f1",
-          "channelName": "Formula 1",
-          "headline": "Qatar Grand Prix",
-          "detail": "Lusail International Circuit, Qatar · Sun 29 Nov",
-          "body": "Andrea Kimi Antonelli took the checkered flag at Lusail from second on the grid, finishing 31.5 seconds ahead of Mercedes teammate George Russell, who completed a one-two with Oscar Piastri. Winning in dry conditions at a 29°C track, he set the fastest lap and ran two stops on mediums then hard tyres. A virtual safety car was deployed on lap 11, while Fernando Alonso, Lance Stroll and Arvid Lindblad all failed to finish. Antonelli's championship lead over Max Verstappen grew from 98 to 111 points.",
-          "date": "2026-11-29",
-          "round": 22,
-          "facts": [
-            "Andrea Kimi Antonelli won from 2nd on the grid, 31.5 seconds ahead of George Russell",
-            "Fastest lap: Andrea Kimi Antonelli, 1:25.407",
-            "Did not finish: Fernando Alonso, Lance Stroll and Arvid Lindblad",
-            "Andrea Kimi Antonelli's championship lead over Max Verstappen went from 98 to 111 points over the weekend",
-            "Virtual safety car on lap 11",
-            "Dry, 25°C air and 29°C track"
-          ],
-          "podium": [
-            {
-              "position": 1,
-              "name": "Andrea Kimi Antonelli",
-              "team": "Mercedes"
-            },
-            {
-              "position": 2,
-              "name": "George Russell",
-              "team": "Mercedes"
-            },
-            {
-              "position": 3,
-              "name": "Oscar Piastri",
-              "team": "McLaren"
-            }
-          ]
-        },
-        {
-          "channelID": "f2",
-          "channelName": "Formula 2",
-          "headline": "Lusail",
-          "detail": "Lusail International Circuit, Qatar · Sun 29 Nov",
-          "body": "Round 13 of the Formula 2 season ran at Lusail International Circuit, Qatar. Results for this series are not in E-Grid's feeds yet.",
-          "date": "2026-11-29",
-          "round": 13
-        }
-      ]
     }
   ],
   "lastRaces": [
@@ -180,7 +159,9 @@
         "Andrea Kimi Antonelli won from 2nd on the grid, 31.5 seconds ahead of George Russell",
         "Fastest lap: Andrea Kimi Antonelli, 1:25.407",
         "Did not finish: Fernando Alonso, Lance Stroll and Arvid Lindblad",
-        "Andrea Kimi Antonelli's championship lead over Max Verstappen went from 98 to 111 points over the weekend"
+        "Andrea Kimi Antonelli's championship lead over Max Verstappen went from 98 to 111 points over the weekend",
+        "Virtual safety car on lap 11",
+        "Dry, 25°C air and 29°C track"
       ],
       "podium": [
         {
