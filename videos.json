@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-04T15:59:11Z",
+  "generatedAt": "2026-12-05T16:24:06Z",
   "channels": [
     {
       "channelID": "f1",
@@ -8,6 +8,39 @@
       "source": "the F1 teams and the FIA",
       "sourceURL": null,
       "videos": [
+        {
+          "id": "rBsZC20LzMY",
+          "title": "The GABICO Challenge | Episode 06: The Final Showdown",
+          "publishedAt": "2026-12-05T12:35:16Z",
+          "duration": "5:35",
+          "seconds": 335,
+          "thumbnail": "https://i.ytimg.com/vi/rBsZC20LzMY/maxresdefault.jpg",
+          "source": "Audi Revolut F1 Team",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "UgE7ycx1XoU",
+          "title": "Grassroots Motor Sport: How to Begin Competing",
+          "publishedAt": "2026-12-05T11:00:37Z",
+          "duration": "6:27",
+          "seconds": 387,
+          "thumbnail": "https://i.ytimg.com/vi/UgE7ycx1XoU/maxresdefault.jpg",
+          "source": "FIA",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "pkUJPB4LdfQ",
+          "title": "James Vowles Answers Your Qatar Grand Prix Fan Questions!",
+          "publishedAt": "2026-12-04T16:00:02Z",
+          "duration": "7:06",
+          "seconds": 426,
+          "thumbnail": "https://i.ytimg.com/vi/pkUJPB4LdfQ/maxresdefault.jpg",
+          "source": "Atlassian Williams F1 Team",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
         {
           "id": "bhJGjXogV_8",
           "title": "Liam and Arvid Play Wavelength!",
@@ -262,28 +295,6 @@
           "allowedRegions": []
         },
         {
-          "id": "yzpa02pm7o8",
-          "title": "Qualifying 1 | LIVE | FIA FR World Cup Macau 2026",
-          "publishedAt": "2026-11-19T09:18:02Z",
-          "duration": "1:17:40",
-          "seconds": 4660,
-          "thumbnail": "https://i.ytimg.com/vi/yzpa02pm7o8/maxresdefault.jpg",
-          "source": "FIA",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "xm0Ma22JS_I",
-          "title": "The Secret Behind Alisha Palmowski's Title Win | Behind The Charge",
-          "publishedAt": "2026-11-18T16:59:57Z",
-          "duration": "19:38",
-          "seconds": 1178,
-          "thumbnail": "https://i.ytimg.com/vi/xm0Ma22JS_I/maxresdefault.jpg",
-          "source": "Red Bull Racing",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
           "id": "_gDREtg9cJ8",
           "title": "Liam and Arvid Tackle Word Quiz",
           "publishedAt": "2026-11-15T12:00:13Z",
@@ -416,17 +427,6 @@
           "allowedRegions": []
         },
         {
-          "id": "LFE4oF01Pz8",
-          "title": "Buckle Up, Baku | Cadillac Formula 1® Team",
-          "publishedAt": "2026-09-30T15:56:20Z",
-          "duration": "6:25",
-          "seconds": 385,
-          "thumbnail": "https://i.ytimg.com/vi/LFE4oF01Pz8/maxresdefault.jpg",
-          "source": "Cadillac Formula 1 Team",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
           "id": "4aFCIR7Qajc",
           "title": "We Spent the Day with Franco Colapinto at an F1 Filming Day | Powered by Eni",
           "publishedAt": "2026-05-17T11:30:39Z",
@@ -450,6 +450,20 @@
         }
       ],
       "externalVideos": [
+        {
+          "id": "slwwnfLeQyM",
+          "title": "Qualifying Highlights | 2026 Abu Dhabi Grand Prix",
+          "publishedAt": "2026-12-05T15:44:26Z",
+          "duration": "8:01",
+          "seconds": 481,
+          "thumbnail": "https://i.ytimg.com/vi/slwwnfLeQyM/maxresdefault.jpg",
+          "source": "FORMULA 1",
+          "blockedRegions": [
+            "BY",
+            "RU"
+          ],
+          "allowedRegions": []
+        },
         {
           "id": "G_FfByX4QBI",
           "title": "Race Highlights | 2026 Qatar Grand Prix",
@@ -1150,6 +1164,17 @@
       "sourceURL": null,
       "videos": [
         {
+          "id": "ymL9QKttbXg",
+          "title": "#ValenciaGP MotoGP - The End is the Beginning - Sashimi Behind The Scenes",
+          "publishedAt": "2026-12-05T07:30:34Z",
+          "duration": "8:21",
+          "seconds": 501,
+          "thumbnail": "https://i.ytimg.com/vi/ymL9QKttbXg/maxresdefault.jpg",
+          "source": "HondaRacingHRC",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
           "id": "YMaDPA3WeD4",
           "title": "Marc Márquez | The greatest comeback ever | S26 recap",
           "publishedAt": "2026-12-04T09:48:08Z",
@@ -1447,17 +1472,6 @@
           "allowedRegions": []
         },
         {
-          "id": "dka6ylllxSY",
-          "title": "Marc Márquez | VAMOSSSSS at #AragonGP – The full ACT",
-          "publishedAt": "2026-09-02T09:30:20Z",
-          "duration": "13:41",
-          "seconds": 821,
-          "thumbnail": "https://i.ytimg.com/vi/dka6ylllxSY/maxresdefault.jpg",
-          "source": "Ducati",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
           "id": "t0PcPZJve2E",
           "title": "ITA - Aprilia Racing | 2026 #MotoGP Team Presentation Live Show",
           "publishedAt": "2026-01-19T10:43:18Z",
@@ -1488,6 +1502,72 @@
       "source": "World Snooker Tour",
       "sourceURL": "https://www.youtube.com/channel/UC5lTEvtwu6SR3LMSmU9VZ2Q",
       "videos": [
+        {
+          "id": "f62vDwFmogg",
+          "title": "FLYING START! | Judd Trump vs Chang Bingyu | Leasing Options UK Championship 2026",
+          "publishedAt": "2026-12-05T14:49:18Z",
+          "duration": "8:25",
+          "seconds": 505,
+          "thumbnail": "https://i.ytimg.com/vi/f62vDwFmogg/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "oPEmmAbYzvQ",
+          "title": "DRAMA IN YORK! Mark Allen vs Zhang Anda | Leasing Options UK Championship 2026",
+          "publishedAt": "2026-12-04T23:56:07Z",
+          "duration": "14:54",
+          "seconds": 894,
+          "thumbnail": "https://i.ytimg.com/vi/oPEmmAbYzvQ/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "k_WNUoYFTSs",
+          "title": "CRUCIBLE RE-MATCH! Wu Yize vs Shaun Murphy | Leasing Options UK Championship 2026",
+          "publishedAt": "2026-12-04T22:19:59Z",
+          "duration": "16:39",
+          "seconds": 999,
+          "thumbnail": "https://i.ytimg.com/vi/k_WNUoYFTSs/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "zDFIS9XEDxA",
+          "title": "BREAK BUILDING MACHINE! | Wu Yize vs Shaun Murphy | Leasing Options UK Championship 2026",
+          "publishedAt": "2026-12-04T20:53:13Z",
+          "duration": "16:37",
+          "seconds": 997,
+          "thumbnail": "https://i.ytimg.com/vi/zDFIS9XEDxA/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "ji-biXyp9kA",
+          "title": "WHAT. A. MATCH. | Ronnie O'Sullivan vs Judd Trump | Leasing Options UK Championship 2026",
+          "publishedAt": "2026-12-04T17:29:25Z",
+          "duration": "13:29",
+          "seconds": 809,
+          "thumbnail": "https://i.ytimg.com/vi/ji-biXyp9kA/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "xoEOAAb4gKY",
+          "title": "WILLO THRASHED BY CHANG! | Mark Williams vs Chang Bingyu | Leasing Options UK Championship 2026",
+          "publishedAt": "2026-12-04T16:22:38Z",
+          "duration": "13:43",
+          "seconds": 823,
+          "thumbnail": "https://i.ytimg.com/vi/xoEOAAb4gKY/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
         {
           "id": "VuQWwm8BDnA",
           "title": "MESMERISING! | Ronnie O'Sullivan vs Judd Trump | Leasing Options UK Championship 2026",
@@ -1550,72 +1630,6 @@
           "duration": "8:09",
           "seconds": 489,
           "thumbnail": "https://i.ytimg.com/vi/Bbs2dy_yi50/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "WIvc9pmdCKY",
-          "title": "RIVALRY RENEWED! Ronnie O'Sullivan vs Neil Robertson | Leasing Options UK Championship 2026",
-          "publishedAt": "2026-12-02T22:26:03Z",
-          "duration": "12:39",
-          "seconds": 759,
-          "thumbnail": "https://i.ytimg.com/vi/WIvc9pmdCKY/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "IgNV42S3DtE",
-          "title": "BIG EARLY FRAME? Ronnie O'Sullivan vs Neil Robertson | 2026 Leasing Options UK Championship",
-          "publishedAt": "2026-12-02T19:55:51Z",
-          "duration": "13:35",
-          "seconds": 815,
-          "thumbnail": "https://i.ytimg.com/vi/IgNV42S3DtE/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "LScrkge3abM",
-          "title": "HOW MANY TWISTS DO YOU WANT? Mark Williams vs Kyren Wilson | Leasing Options UK Championship 2026",
-          "publishedAt": "2026-12-02T18:19:42Z",
-          "duration": "18:26",
-          "seconds": 1106,
-          "thumbnail": "https://i.ytimg.com/vi/LScrkge3abM/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "EU1vDDS5sXg",
-          "title": "PROSPECT VS LEGEND! | Higgins and Zizins Generational Battle! | Leasing Options UK Championship",
-          "publishedAt": "2026-12-02T10:06:54Z",
-          "duration": "16:28",
-          "seconds": 988,
-          "thumbnail": "https://i.ytimg.com/vi/EU1vDDS5sXg/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "ZUgcDnM12rM",
-          "title": "SCORING EXHIBITION! Xiao Guodong vs Zhang Anda | Leasing Options UK Championship 2026",
-          "publishedAt": "2026-12-02T00:07:24Z",
-          "duration": "14:27",
-          "seconds": 867,
-          "thumbnail": "https://i.ytimg.com/vi/ZUgcDnM12rM/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "y-osoBw8Sv4",
-          "title": "EXCELLENT PERFORMANCE! | Mark Allen vs Yuan Sijun | Leasing Options UK Championship 2026",
-          "publishedAt": "2026-12-01T17:26:50Z",
-          "duration": "10:53",
-          "seconds": 653,
-          "thumbnail": "https://i.ytimg.com/vi/y-osoBw8Sv4/maxresdefault.jpg",
           "source": "WST",
           "blockedRegions": [],
           "allowedRegions": []
