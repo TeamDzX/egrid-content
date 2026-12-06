@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-05T16:24:06Z",
+  "generatedAt": "2026-12-06T16:24:42Z",
   "channels": [
     {
       "channelID": "f1",
@@ -148,17 +148,6 @@
           "seconds": 583,
           "thumbnail": "https://i.ytimg.com/vi/zuqPA6-YzVY/maxresdefault.jpg",
           "source": "Audi Revolut F1 Team",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "TWyLqhptWAw",
-          "title": "Unboxed: Las Vegas Marketing Day | McLaren Racing",
-          "publishedAt": "2026-11-23T16:00:39Z",
-          "duration": "10:54",
-          "seconds": 654,
-          "thumbnail": "https://i.ytimg.com/vi/TWyLqhptWAw/maxresdefault.jpg",
-          "source": "McLaren",
           "blockedRegions": [],
           "allowedRegions": []
         },
@@ -317,17 +306,6 @@
           "allowedRegions": []
         },
         {
-          "id": "gYSgSGefdWQ",
-          "title": "Audi(o) | Episode 04 – São Paulo",
-          "publishedAt": "2026-11-12T15:27:47Z",
-          "duration": "10:08",
-          "seconds": 608,
-          "thumbnail": "https://i.ytimg.com/vi/gYSgSGefdWQ/maxresdefault.jpg",
-          "source": "Audi Revolut F1 Team",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
           "id": "kPQNzl-pzCo",
           "title": "Extraordinary by Design, presented by Velocity Black | Jak Crawford and Pedro de la Rosa",
           "publishedAt": "2026-11-12T14:57:14Z",
@@ -427,6 +405,28 @@
           "allowedRegions": []
         },
         {
+          "id": "LFE4oF01Pz8",
+          "title": "Buckle Up, Baku | Cadillac Formula 1® Team",
+          "publishedAt": "2026-09-30T15:56:20Z",
+          "duration": "6:25",
+          "seconds": 385,
+          "thumbnail": "https://i.ytimg.com/vi/LFE4oF01Pz8/maxresdefault.jpg",
+          "source": "Cadillac Formula 1 Team",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "033qwVsOR8A",
+          "title": "Extraordinary by Design, presented by Velocity Black | Fernando Alonso and Pedro de la Rosa",
+          "publishedAt": "2026-09-18T11:56:04Z",
+          "duration": "19:15",
+          "seconds": 1155,
+          "thumbnail": "https://i.ytimg.com/vi/033qwVsOR8A/maxresdefault.jpg",
+          "source": "Aston Martin Aramco F1 Team",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
           "id": "4aFCIR7Qajc",
           "title": "We Spent the Day with Franco Colapinto at an F1 Filming Day | Powered by Eni",
           "publishedAt": "2026-05-17T11:30:39Z",
@@ -450,6 +450,20 @@
         }
       ],
       "externalVideos": [
+        {
+          "id": "gYVEQWkpIMA",
+          "title": "Race Highlights | 2026 Abu Dhabi Grand Prix",
+          "publishedAt": "2026-12-06T15:27:19Z",
+          "duration": "8:12",
+          "seconds": 492,
+          "thumbnail": "https://i.ytimg.com/vi/gYVEQWkpIMA/maxresdefault.jpg",
+          "source": "FORMULA 1",
+          "blockedRegions": [
+            "BY",
+            "RU"
+          ],
+          "allowedRegions": []
+        },
         {
           "id": "slwwnfLeQyM",
           "title": "Qualifying Highlights | 2026 Abu Dhabi Grand Prix",
@@ -1503,6 +1517,39 @@
       "sourceURL": "https://www.youtube.com/channel/UC5lTEvtwu6SR3LMSmU9VZ2Q",
       "videos": [
         {
+          "id": "6vrCi-BUzdM",
+          "title": "SENSATIONAL FINISH! Wu Yize vs Zhang Anda | Leasing Options UK Championship 2026",
+          "publishedAt": "2026-12-05T23:28:16Z",
+          "duration": "9:55",
+          "seconds": 595,
+          "thumbnail": "https://i.ytimg.com/vi/6vrCi-BUzdM/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "0tAb7HKvMMc",
+          "title": "STUNNING OPENER! Wu Yize vs Zhang Anda | Leasing Options UK Championship 2026",
+          "publishedAt": "2026-12-05T19:37:53Z",
+          "duration": "9:33",
+          "seconds": 573,
+          "thumbnail": "https://i.ytimg.com/vi/0tAb7HKvMMc/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "eQPnyP6p3H0",
+          "title": "BOX OFFICE BATTLE! Judd Trump vs Chang Bingyu | LeasingOptions UK Championship 2026",
+          "publishedAt": "2026-12-05T17:29:40Z",
+          "duration": "15:31",
+          "seconds": 931,
+          "thumbnail": "https://i.ytimg.com/vi/eQPnyP6p3H0/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
           "id": "f62vDwFmogg",
           "title": "FLYING START! | Judd Trump vs Chang Bingyu | Leasing Options UK Championship 2026",
           "publishedAt": "2026-12-05T14:49:18Z",
@@ -1597,39 +1644,6 @@
           "duration": "14:42",
           "seconds": 882,
           "thumbnail": "https://i.ytimg.com/vi/a5QG_zBy2CY/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "vosoaXq1Bdg",
-          "title": "WORLD CHAMPION IN ANOTHER DECIDER! | Ding Junhui vs Wu Yize | Leasing Options UK Championship 2026",
-          "publishedAt": "2026-12-03T17:33:39Z",
-          "duration": "9:45",
-          "seconds": 585,
-          "thumbnail": "https://i.ytimg.com/vi/vosoaXq1Bdg/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "sVEeT0jN-bE",
-          "title": "TRUMP ON FIRE! | Judd Trump vs Joe O'Connor | Leasing Options UK Championship 2026",
-          "publishedAt": "2026-12-03T16:38:22Z",
-          "duration": "10:56",
-          "seconds": 656,
-          "thumbnail": "https://i.ytimg.com/vi/sVEeT0jN-bE/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "Bbs2dy_yi50",
-          "title": "THIS COULD BE HUGE! | Massive Twist in Ding vs Wu! | Leasing Options UK Championship 2026",
-          "publishedAt": "2026-12-03T15:19:30Z",
-          "duration": "8:09",
-          "seconds": 489,
-          "thumbnail": "https://i.ytimg.com/vi/Bbs2dy_yi50/maxresdefault.jpg",
           "source": "WST",
           "blockedRegions": [],
           "allowedRegions": []
