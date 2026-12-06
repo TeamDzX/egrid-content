@@ -1,7 +1,40 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T01:53:41Z",
+  "generatedAt": "2026-12-06T01:03:10Z",
   "editions": [
+    {
+      "id": "2026-12-06-preview",
+      "kind": "preview",
+      "title": "This weekend on E-Grid",
+      "dateRange": "4–7 December",
+      "intro": "Two finales come together at the Yas Marina Circuit this week. The Formula 1 season ends with round 23 on Sunday, while Formula 2 brings its own finale — round 14 — on the same day. Andrea Kimi Antonelli carries a commanding lead into the final race.",
+      "publishedAt": "2026-12-06T01:03:10Z",
+      "expiresAt": "2026-12-11T01:03:10Z",
+      "items": [
+        {
+          "channelID": "f1",
+          "channelName": "Formula 1",
+          "headline": "Abu Dhabi Grand Prix",
+          "detail": "Yas Marina Circuit, UAE · Sun 6 Dec",
+          "body": "The season finale runs on Sunday 6 December, with the lights coming out at 13:00 UTC. Qualifying fills Saturday, starting at 14:00 UTC. Everything rests on that afternoon for Andrea Kimi Antonelli, who leads Max Verstappen by 111 points and walks into this final round in control.",
+          "date": "2026-12-06",
+          "round": 23,
+          "facts": [
+            "Qualifying Sat 5 Dec, 14:00 UTC",
+            "Andrea Kimi Antonelli leads the championship by 111 points from Max Verstappen"
+          ]
+        },
+        {
+          "channelID": "f2",
+          "channelName": "Formula 2",
+          "headline": "Abu Dhabi",
+          "detail": "Yas Marina Circuit, UAE · Sun 6 Dec",
+          "body": "Round 14 of the Formula 2 season.",
+          "date": "2026-12-06",
+          "round": 14
+        }
+      ]
+    },
     {
       "id": "2026-12-05-preview",
       "kind": "preview",
@@ -96,39 +129,6 @@
           "headline": "Abu Dhabi",
           "detail": "Yas Marina Circuit, UAE · Sun 6 Dec",
           "body": "Formula 2's final round takes place Sunday 6 December at the Yas Marina Circuit in Abu Dhabi.",
-          "date": "2026-12-06",
-          "round": 14
-        }
-      ]
-    },
-    {
-      "id": "2026-12-02-preview",
-      "kind": "preview",
-      "title": "This weekend on E-Grid",
-      "dateRange": "2–7 December",
-      "intro": "Two rounds close the season at the Yas Marina Circuit this weekend. Formula 1 runs round 23 on Sunday, with Andrea Kimi Antonelli leading the championship by 111 points over Max Verstappen, and Formula 2 takes its final race of the campaign.",
-      "publishedAt": "2026-12-02T17:33:07Z",
-      "expiresAt": "2026-12-07T17:33:07Z",
-      "items": [
-        {
-          "channelID": "f1",
-          "channelName": "Formula 1",
-          "headline": "Abu Dhabi Grand Prix",
-          "detail": "Yas Marina Circuit, UAE · Sun 6 Dec",
-          "body": "Formula 1's season finale is round 23 at the Yas Marina Circuit on Sun 6 Dec, starting at 13:00 UTC. Qualifying runs on Sat 5 Dec at 14:00 UTC, and Andrea Kimi Antonelli leads Max Verstappen by 111 points for the title.",
-          "date": "2026-12-06",
-          "round": 23,
-          "facts": [
-            "Qualifying Sat 5 Dec, 14:00 UTC",
-            "Andrea Kimi Antonelli leads the championship by 111 points from Max Verstappen"
-          ]
-        },
-        {
-          "channelID": "f2",
-          "channelName": "Formula 2",
-          "headline": "Abu Dhabi",
-          "detail": "Yas Marina Circuit, UAE · Sun 6 Dec",
-          "body": "Round 14 of the Formula 2 season.",
           "date": "2026-12-06",
           "round": 14
         }
