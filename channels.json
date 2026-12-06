@@ -57,7 +57,31 @@
         {"round": 20, "name": "São Paulo Grand Prix", "location": "Autódromo José Carlos Pace (Interlagos), Brazil", "date": "2026-11-08", "time": "17:00"},
         {"round": 21, "name": "Las Vegas Grand Prix", "location": "Las Vegas Strip Circuit, United States", "date": "2026-11-22", "time": "04:00"},
         {"round": 22, "name": "Qatar Grand Prix", "location": "Lusail International Circuit, Qatar", "date": "2026-11-29", "time": "16:00"},
-        {"round": 23, "name": "Abu Dhabi Grand Prix", "location": "Yas Marina Circuit, United Arab Emirates", "date": "2026-12-06", "time": "13:00"}
+        {"round": 23, "name": "Abu Dhabi Grand Prix", "location": "Yas Marina Circuit, United Arab Emirates", "date": "2026-12-06", "time": "13:00"},
+        {"round": 1, "name": "Bahrain Grand Prix", "location": "Bahrain International Circuit, Bahrain", "date": "2027-03-14"},
+        {"round": 2, "name": "Saudi Arabian Grand Prix", "location": "Jeddah Corniche Circuit, Saudi Arabia", "date": "2027-03-21"},
+        {"round": 3, "name": "Australian Grand Prix", "location": "Albert Park Circuit, Australia", "date": "2027-04-04"},
+        {"round": 4, "name": "Japanese Grand Prix", "location": "Suzuka Circuit, Japan", "date": "2027-04-11"},
+        {"round": 5, "name": "Chinese Grand Prix", "location": "Shanghai International Circuit, China", "date": "2027-04-18"},
+        {"round": 6, "name": "Miami Grand Prix", "location": "Miami International Autodrome, United States", "date": "2027-05-02"},
+        {"round": 7, "name": "Canadian Grand Prix", "location": "Circuit Gilles Villeneuve, Canada", "date": "2027-05-23"},
+        {"round": 8, "name": "Monaco Grand Prix", "location": "Circuit de Monaco, Monaco", "date": "2027-06-06"},
+        {"round": 9, "name": "Portuguese Grand Prix", "location": "Autódromo Internacional do Algarve, Portugal", "date": "2027-06-20"},
+        {"round": 10, "name": "British Grand Prix", "location": "Silverstone Circuit, United Kingdom", "date": "2027-07-04"},
+        {"round": 11, "name": "Austrian Grand Prix", "location": "Red Bull Ring, Austria", "date": "2027-07-11"},
+        {"round": 12, "name": "Belgian Grand Prix", "location": "Circuit de Spa-Francorchamps, Belgium", "date": "2027-07-25"},
+        {"round": 13, "name": "Hungarian Grand Prix", "location": "Hungaroring, Hungary", "date": "2027-08-01"},
+        {"round": 14, "name": "Italian Grand Prix", "location": "Autodromo Nazionale Monza, Italy", "date": "2027-09-05"},
+        {"round": 15, "name": "Spanish Grand Prix", "location": "Madring, Spain", "date": "2027-09-12"},
+        {"round": 16, "name": "Azerbaijan Grand Prix", "location": "Baku City Circuit, Azerbaijan", "date": "2027-09-26"},
+        {"round": 17, "name": "Turkish Grand Prix", "location": "Istanbul Park, Türkiye", "date": "2027-10-03"},
+        {"round": 18, "name": "Singapore Grand Prix", "location": "Marina Bay Street Circuit, Singapore", "date": "2027-10-10"},
+        {"round": 19, "name": "United States Grand Prix", "location": "Circuit of the Americas, United States", "date": "2027-10-24"},
+        {"round": 20, "name": "Mexico City Grand Prix", "location": "Autódromo Hermanos Rodríguez, Mexico", "date": "2027-10-31"},
+        {"round": 21, "name": "São Paulo Grand Prix", "location": "Autódromo José Carlos Pace (Interlagos), Brazil", "date": "2027-11-07"},
+        {"round": 22, "name": "Las Vegas Grand Prix", "location": "Las Vegas Strip Circuit, United States", "date": "2027-11-20"},
+        {"round": 23, "name": "Qatar Grand Prix", "location": "Lusail International Circuit, Qatar", "date": "2027-12-05"},
+        {"round": 24, "name": "Abu Dhabi Grand Prix", "location": "Yas Marina Circuit, United Arab Emirates", "date": "2027-12-12"}
       ]
     },
     {
@@ -174,6 +198,96 @@
           "name": "Rally Saudi Arabia",
           "location": "Jeddah, Saudi Arabia",
           "date": "2026-11-14"
+        },
+        {
+          "round": 1,
+          "name": "Rallye Automobile Monte Carlo",
+          "location": "Gap, France",
+          "date": "2027-01-24"
+        },
+        {
+          "round": 2,
+          "name": "Rally Sweden",
+          "location": "Umea, Sweden",
+          "date": "2027-02-21"
+        },
+        {
+          "round": 3,
+          "name": "Safari Rally Kenya",
+          "location": "Nairobi, Kenya",
+          "date": "2027-03-21"
+        },
+        {
+          "round": 4,
+          "name": "Croatia Rally",
+          "location": "Rijeka, Croatia",
+          "date": "2027-04-11"
+        },
+        {
+          "round": 5,
+          "name": "Rally Islas Canarias",
+          "location": "Las Palmas, Spain",
+          "date": "2027-05-09"
+        },
+        {
+          "round": 6,
+          "name": "Rally Japan",
+          "location": "Toyota, Aichi, Japan",
+          "date": "2027-06-06"
+        },
+        {
+          "round": 7,
+          "name": "Acropolis Rally Greece",
+          "location": "Loutraki, Greece",
+          "date": "2027-06-27"
+        },
+        {
+          "round": 8,
+          "name": "Rally d'Italia",
+          "location": "Rome, Italy",
+          "date": "2027-07-11"
+        },
+        {
+          "round": 9,
+          "name": "Rally Estonia",
+          "location": "Tartu, Estonia",
+          "date": "2027-07-25"
+        },
+        {
+          "round": 10,
+          "name": "Rally Finland",
+          "location": "Jyvaskyla, Finland",
+          "date": "2027-08-01"
+        },
+        {
+          "round": 11,
+          "name": "Rally US",
+          "location": "Knoxville, Tennessee, USA",
+          "date": "2027-08-29"
+        },
+        {
+          "round": 12,
+          "name": "Rally Scotland",
+          "location": "Aberdeen, United Kingdom",
+          "date": "2027-10-03"
+        },
+        {
+          "round": 13,
+          "name": "Rally del Paraguay",
+          "location": "Encarnacion, Paraguay",
+          "date": "2027-10-24"
+        },
+        {
+          "round": 14,
+          "name": "Rally Chile",
+          "location": "Concepcion, Chile",
+          "date": "2027-11-07"
+        },
+        {
+          "round": 15,
+          "name": "Rally Saudi Arabia",
+          "location": "Jeddah, Saudi Arabia",
+          "date": "2027-11-28"
         }
       ]
     },
@@ -282,6 +396,90 @@
           "name": "Abu Dhabi",
           "location": "Yas Marina Circuit, UAE",
           "date": "2026-12-06"
+        },
+        {
+          "round": 1,
+          "name": "Sakhir",
+          "location": "Bahrain International Circuit, Bahrain",
+          "date": "2027-03-14"
+        },
+        {
+          "round": 2,
+          "name": "Jeddah",
+          "location": "Jeddah Corniche Circuit, Saudi Arabia",
+          "date": "2027-03-21"
+        },
+        {
+          "round": 3,
+          "name": "Melbourne",
+          "location": "Albert Park Circuit, Australia",
+          "date": "2027-04-04"
+        },
+        {
+          "round": 4,
+          "name": "Montreal",
+          "location": "Circuit Gilles-Villeneuve, Canada",
+          "date": "2027-05-23"
+        },
+        {
+          "round": 5,
+          "name": "Monaco",
+          "location": "Circuit de Monaco",
+          "date": "2027-06-06"
+        },
+        {
+          "round": 6,
+          "name": "Silverstone",
+          "location": "Silverstone Circuit, Great Britain",
+          "date": "2027-07-04"
+        },
+        {
+          "round": 7,
+          "name": "Spielberg",
+          "location": "Red Bull Ring, Austria",
+          "date": "2027-07-11"
+        },
+        {
+          "round": 8,
+          "name": "Monza",
+          "location": "Autodromo Nazionale Monza, Italy",
+          "date": "2027-09-05"
+        },
+        {
+          "round": 9,
+          "name": "Madrid",
+          "location": "Madrid, Spain",
+          "date": "2027-09-12"
+        },
+        {
+          "round": 10,
+          "name": "Baku",
+          "location": "Baku City Circuit, Azerbaijan",
+          "date": "2027-09-26"
+        },
+        {
+          "round": 11,
+          "name": "Istanbul",
+          "location": "Istanbul Park, Türkiye",
+          "date": "2027-10-03"
+        },
+        {
+          "round": 12,
+          "name": "Mexico City",
+          "location": "Autódromo Hermanos Rodríguez, Mexico",
+          "date": "2027-10-31"
+        },
+        {
+          "round": 13,
+          "name": "Lusail",
+          "location": "Lusail International Circuit, Qatar",
+          "date": "2027-12-05"
+        },
+        {
+          "round": 14,
+          "name": "Abu Dhabi",
+          "location": "Yas Marina Circuit, UAE",
+          "date": "2027-12-12"
         }
       ]
     },
@@ -315,57 +513,111 @@
         },
         {
           "round": 2,
-          "name": "Sakhir",
-          "location": "Bahrain International Circuit",
-          "date": "2026-04-12"
-        },
-        {
-          "round": 3,
           "name": "Monaco",
           "location": "Circuit de Monaco",
           "date": "2026-06-07"
         },
         {
-          "round": 4,
+          "round": 3,
           "name": "Barcelona",
           "location": "Circuit de Barcelona-Catalunya, Spain",
           "date": "2026-06-14"
         },
         {
-          "round": 5,
+          "round": 4,
           "name": "Spielberg",
           "location": "Red Bull Ring, Austria",
           "date": "2026-06-28"
         },
         {
-          "round": 6,
+          "round": 5,
           "name": "Silverstone",
           "location": "Silverstone Circuit, Great Britain",
           "date": "2026-07-05"
         },
         {
-          "round": 7,
+          "round": 6,
           "name": "Spa-Francorchamps",
           "location": "Circuit de Spa-Francorchamps, Belgium",
           "date": "2026-07-19"
         },
         {
-          "round": 8,
+          "round": 7,
           "name": "Budapest",
           "location": "Hungaroring, Hungary",
           "date": "2026-07-26"
         },
         {
-          "round": 9,
+          "round": 8,
           "name": "Monza",
           "location": "Autodromo Nazionale Monza, Italy",
           "date": "2026-09-06"
         },
         {
-          "round": 10,
+          "round": 9,
           "name": "Madrid",
           "location": "Madrid, Spain",
           "date": "2026-09-13"
+        },
+        {
+          "round": 1,
+          "name": "Sakhir",
+          "location": "Bahrain International Circuit, Bahrain",
+          "date": "2027-03-14"
+        },
+        {
+          "round": 2,
+          "name": "Jeddah",
+          "location": "Jeddah Corniche Circuit, Saudi Arabia",
+          "date": "2027-03-21"
+        },
+        {
+          "round": 3,
+          "name": "Melbourne",
+          "location": "Albert Park Circuit, Australia",
+          "date": "2027-04-04"
+        },
+        {
+          "round": 4,
+          "name": "Montreal",
+          "location": "Circuit Gilles-Villeneuve, Canada",
+          "date": "2027-05-23"
+        },
+        {
+          "round": 5,
+          "name": "Monaco",
+          "location": "Circuit de Monaco",
+          "date": "2027-06-06"
+        },
+        {
+          "round": 6,
+          "name": "Silverstone",
+          "location": "Silverstone Circuit, Great Britain",
+          "date": "2027-07-04"
+        },
+        {
+          "round": 7,
+          "name": "Spielberg",
+          "location": "Red Bull Ring, Austria",
+          "date": "2027-07-11"
+        },
+        {
+          "round": 8,
+          "name": "Monza",
+          "location": "Autodromo Nazionale Monza, Italy",
+          "date": "2027-09-05"
+        },
+        {
+          "round": 9,
+          "name": "Madrid",
+          "location": "Madrid, Spain",
+          "date": "2027-09-12"
+        },
+        {
+          "round": 10,
+          "name": "Istanbul",
+          "location": "Istanbul Park, Türkiye",
+          "date": "2027-10-03"
         }
       ]
     },
@@ -442,6 +694,60 @@
           "name": "8 Hours of Bahrain",
           "location": "Bahrain International Circuit",
           "date": "2026-11-07"
+        },
+        {
+          "round": 1,
+          "name": "Qatar 1812 Km",
+          "location": "Lusail International Circuit, Qatar",
+          "date": "2027-03-27"
+        },
+        {
+          "round": 2,
+          "name": "6 Hours of Imola",
+          "location": "Autodromo Enzo e Dino Ferrari, Italy",
+          "date": "2027-04-11"
+        },
+        {
+          "round": 3,
+          "name": "6 Hours of Silverstone",
+          "location": "Silverstone Circuit, Great Britain",
+          "date": "2027-04-25"
+        },
+        {
+          "round": 4,
+          "name": "6 Hours of Spa-Francorchamps",
+          "location": "Circuit de Spa-Francorchamps, Belgium",
+          "date": "2027-05-15"
+        },
+        {
+          "round": 5,
+          "name": "24 Hours of Le Mans",
+          "location": "Circuit de la Sarthe, France",
+          "date": "2027-06-12"
+        },
+        {
+          "round": 6,
+          "name": "6 Hours of São Paulo",
+          "location": "Interlagos, Brazil",
+          "date": "2027-07-11"
+        },
+        {
+          "round": 7,
+          "name": "Lone Star Le Mans",
+          "location": "Circuit of the Americas, USA",
+          "date": "2027-09-12"
+        },
+        {
+          "round": 8,
+          "name": "6 Hours of Fuji",
+          "location": "Fuji Speedway, Japan",
+          "date": "2027-09-26"
+        },
+        {
+          "round": 9,
+          "name": "8 Hours of Bahrain",
+          "location": "Bahrain International Circuit",
+          "date": "2027-11-06"
         }
       ]
     },
@@ -472,44 +778,44 @@
       "calendar": [
         {
           "round": 1,
-          "name": "Jeddah E-Prix",
-          "location": "Jeddah, Saudi Arabia",
-          "date": "2026-12-18"
-        },
-        {
-          "round": 2,
-          "name": "Jeddah E-Prix",
-          "location": "Jeddah, Saudi Arabia",
-          "date": "2026-12-19"
-        },
-        {
-          "round": 3,
           "name": "Mexico City E-Prix",
           "location": "Mexico City, Mexico",
           "date": "2027-01-16"
         },
         {
-          "round": 4,
+          "round": 2,
           "name": "Austin E-Prix",
           "location": "Circuit of the Americas, Austin, USA",
           "date": "2027-02-06"
         },
         {
-          "round": 5,
+          "round": 3,
           "name": "Miami E-Prix",
           "location": "Miami, USA",
           "date": "2027-02-20"
         },
         {
-          "round": 6,
+          "round": 4,
           "name": "São Paulo E-Prix",
           "location": "São Paulo, Brazil",
           "date": "2027-03-13"
         },
         {
-          "round": 7,
+          "round": 5,
           "name": "Sanya E-Prix",
           "location": "Sanya, China",
+          "date": "2027-04-03"
+        },
+        {
+          "round": 6,
+          "name": "Jeddah E-Prix",
+          "location": "Jeddah, Saudi Arabia",
+          "date": "2027-04-16"
+        },
+        {
+          "round": 7,
+          "name": "Jeddah E-Prix",
+          "location": "Jeddah, Saudi Arabia",
           "date": "2027-04-17"
         },
         {
@@ -685,6 +991,54 @@
           "name": "Monza (double-header)",
           "location": "Autodromo Nazionale Monza, Italy",
           "date": "2026-09-06"
+        },
+        {
+          "round": 1,
+          "name": "Monaco",
+          "location": "Circuit de Monaco",
+          "date": "2027-06-06"
+        },
+        {
+          "round": 2,
+          "name": "Portimão",
+          "location": "Autódromo Internacional do Algarve, Portugal",
+          "date": "2027-06-20"
+        },
+        {
+          "round": 3,
+          "name": "Spielberg",
+          "location": "Red Bull Ring, Austria",
+          "date": "2027-07-11"
+        },
+        {
+          "round": 4,
+          "name": "Spa-Francorchamps",
+          "location": "Circuit de Spa-Francorchamps, Belgium",
+          "date": "2027-07-25"
+        },
+        {
+          "round": 5,
+          "name": "Budapest",
+          "location": "Hungaroring, Hungary",
+          "date": "2027-08-01"
+        },
+        {
+          "round": 6,
+          "name": "Monza",
+          "location": "Autodromo Nazionale Monza, Italy",
+          "date": "2027-09-05"
+        },
+        {
+          "round": 7,
+          "name": "Madrid",
+          "location": "Madring, Spain",
+          "date": "2027-09-12"
+        },
+        {
+          "round": 8,
+          "name": "Istanbul",
+          "location": "Istanbul Park, Türkiye",
+          "date": "2027-10-03"
         }
       ]
     },
@@ -856,6 +1210,222 @@
           "name": "Championship Race",
           "location": "Homestead-Miami Speedway",
           "date": "2026-11-08"
+        },
+        {
+          "round": 1,
+          "name": "Daytona 500",
+          "location": "Daytona International Speedway",
+          "date": "2027-02-21"
+        },
+        {
+          "round": 2,
+          "name": "NASCAR Cup Series Race at Atlanta",
+          "location": "Atlanta Motor Speedway",
+          "date": "2027-02-28"
+        },
+        {
+          "round": 3,
+          "name": "NASCAR Cup Series Race at COTA",
+          "location": "Circuit of the Americas",
+          "date": "2027-03-07"
+        },
+        {
+          "round": 4,
+          "name": "Straight Talk Wireless 500",
+          "location": "Phoenix Raceway",
+          "date": "2027-03-14"
+        },
+        {
+          "round": 5,
+          "name": "Pennzoil 400",
+          "location": "Las Vegas Motor Speedway",
+          "date": "2027-03-21"
+        },
+        {
+          "round": 6,
+          "name": "Goodyear 400",
+          "location": "Darlington Raceway",
+          "date": "2027-04-04"
+        },
+        {
+          "round": 7,
+          "name": "Food City 500",
+          "location": "Bristol Motor Speedway",
+          "date": "2027-04-11"
+        },
+        {
+          "round": 8,
+          "name": "NASCAR Cup Series Race at Martinsville",
+          "location": "Martinsville Speedway",
+          "date": "2027-04-18"
+        },
+        {
+          "round": 9,
+          "name": "NASCAR Cup Series Race at Talladega",
+          "location": "Talladega Superspeedway",
+          "date": "2027-04-25"
+        },
+        {
+          "round": 10,
+          "name": "NASCAR Cup Series Race at Texas",
+          "location": "Texas Motor Speedway",
+          "date": "2027-05-02"
+        },
+        {
+          "round": 11,
+          "name": "NASCAR Cup Series Race at Kansas",
+          "location": "Kansas Speedway",
+          "date": "2027-05-09"
+        },
+        {
+          "round": 12,
+          "name": "Ecosave 400",
+          "location": "Dover Motor Speedway",
+          "date": "2027-05-16"
+        },
+        {
+          "round": 13,
+          "name": "Coca-Cola 600",
+          "location": "Charlotte Motor Speedway",
+          "date": "2027-05-30"
+        },
+        {
+          "round": 14,
+          "name": "Cracker Barrel 400",
+          "location": "Nashville Superspeedway",
+          "date": "2027-06-06"
+        },
+        {
+          "round": 15,
+          "name": "NASCAR Cup Series Race at Pocono",
+          "location": "Pocono Raceway",
+          "date": "2027-06-13"
+        },
+        {
+          "round": 16,
+          "name": "FireKeepers Casino 400",
+          "location": "Michigan International Speedway",
+          "date": "2027-06-20"
+        },
+        {
+          "round": 17,
+          "name": "eero 400",
+          "location": "Chicagoland Speedway",
+          "date": "2027-06-27"
+        },
+        {
+          "round": 18,
+          "name": "Iowa Corn 350",
+          "location": "Iowa Speedway",
+          "date": "2027-07-04"
+        },
+        {
+          "round": 19,
+          "name": "Toyota/Save Mart 350",
+          "location": "Sonoma Raceway",
+          "date": "2027-07-11"
+        },
+        {
+          "round": 20,
+          "name": "NASCAR Cup Series Race at Atlanta",
+          "location": "Atlanta Motor Speedway",
+          "date": "2027-07-18"
+        },
+        {
+          "round": 21,
+          "name": "NASCAR Cup Series Race at Indianapolis",
+          "location": "Indianapolis Motor Speedway",
+          "date": "2027-07-25"
+        },
+        {
+          "round": 22,
+          "name": "Anduril 250",
+          "location": "San Diego Street Course",
+          "date": "2027-08-01"
+        },
+        {
+          "round": 23,
+          "name": "Bristol Night Race",
+          "location": "Bristol Motor Speedway",
+          "date": "2027-08-14"
+        },
+        {
+          "round": 24,
+          "name": "NASCAR Cup Series Race at WWTR",
+          "location": "World Wide Technology Raceway",
+          "date": "2027-08-22"
+        },
+        {
+          "round": 25,
+          "name": "Coke Zero Sugar 400",
+          "location": "Daytona International Speedway",
+          "date": "2027-08-28"
+        },
+        {
+          "round": 26,
+          "name": "Cook Out Southern 500",
+          "location": "Darlington Raceway",
+          "date": "2027-09-05"
+        },
+        {
+          "round": 27,
+          "name": "Cook Out 400",
+          "location": "Richmond Raceway",
+          "date": "2027-09-11"
+        },
+        {
+          "round": 28,
+          "name": "Busch Light at The Glen",
+          "location": "Watkins Glen International",
+          "date": "2027-09-19"
+        },
+        {
+          "round": 29,
+          "name": "NASCAR Cup Series Race at New Hampshire",
+          "location": "New Hampshire Motor Speedway",
+          "date": "2027-09-26"
+        },
+        {
+          "round": 30,
+          "name": "Hollywood Casino 400",
+          "location": "Kansas Speedway",
+          "date": "2027-10-03"
+        },
+        {
+          "round": 31,
+          "name": "South Point 400",
+          "location": "Las Vegas Motor Speedway",
+          "date": "2027-10-10"
+        },
+        {
+          "round": 32,
+          "name": "Bank of America 400",
+          "location": "Charlotte Motor Speedway",
+          "date": "2027-10-17"
+        },
+        {
+          "round": 33,
+          "name": "NASCAR Cup Series Race at Phoenix",
+          "location": "Phoenix Raceway",
+          "date": "2027-10-24"
+        },
+        {
+          "round": 34,
+          "name": "NASCAR Cup Series Race at Talladega",
+          "location": "Talladega Superspeedway",
+          "date": "2027-10-31"
+        },
+        {
+          "round": 35,
+          "name": "NASCAR Cup Series Race at Martinsville",
+          "location": "Martinsville Speedway",
+          "date": "2027-11-07"
+        },
+        {
+          "round": 36,
+          "name": "Championship Race",
+          "location": "Homestead-Miami Speedway",
+          "date": "2027-11-14"
         }
       ]
     },
@@ -910,6 +1480,96 @@
           "name": "Season Finale",
           "location": "WeatherTech Raceway Laguna Seca",
           "date": "2026-09-06"
+        },
+        {
+          "name": "Grand Prix of St. Petersburg",
+          "location": "St. Petersburg, Florida",
+          "date": "2027-03-07"
+        },
+        {
+          "name": "Phoenix Raceway",
+          "location": "Avondale, Arizona",
+          "date": "2027-03-13"
+        },
+        {
+          "name": "Grand Prix of Arlington",
+          "location": "Arlington, Texas",
+          "date": "2027-03-21"
+        },
+        {
+          "name": "Indy Grand Prix of Alabama",
+          "location": "Barber Motorsports Park, Alabama",
+          "date": "2027-04-04"
+        },
+        {
+          "name": "Grand Prix of Long Beach",
+          "location": "Long Beach, California",
+          "date": "2027-04-18"
+        },
+        {
+          "name": "Kansas Speedway",
+          "location": "Kansas City, Kansas",
+          "date": "2027-05-08"
+        },
+        {
+          "name": "Indianapolis Grand Prix",
+          "location": "Indianapolis Motor Speedway Road Course",
+          "date": "2027-05-15"
+        },
+        {
+          "name": "Indianapolis 500",
+          "location": "Indianapolis Motor Speedway",
+          "date": "2027-05-30"
+        },
+        {
+          "name": "Detroit Grand Prix",
+          "location": "Detroit, Michigan",
+          "date": "2027-06-06"
+        },
+        {
+          "name": "World Wide Technology Raceway",
+          "location": "Madison, Illinois",
+          "date": "2027-06-13"
+        },
+        {
+          "name": "Grand Prix at Road America",
+          "location": "Road America, Wisconsin",
+          "date": "2027-06-27"
+        },
+        {
+          "name": "Indy 200 at Mid-Ohio",
+          "location": "Mid-Ohio Sports Car Course, Ohio",
+          "date": "2027-07-04"
+        },
+        {
+          "name": "Grand Prix of Barcelona",
+          "location": "Circuit de Barcelona-Catalunya, Spain",
+          "date": "2027-07-18"
+        },
+        {
+          "name": "Grand Prix of Portland",
+          "location": "Portland International Raceway",
+          "date": "2027-08-01"
+        },
+        {
+          "name": "Streets of Markham",
+          "location": "Markham, Ontario",
+          "date": "2027-08-15"
+        },
+        {
+          "name": "Milwaukee Mile — Race 1",
+          "location": "Milwaukee Mile, Wisconsin",
+          "date": "2027-08-28"
+        },
+        {
+          "name": "Milwaukee Mile — Race 2",
+          "location": "Milwaukee Mile, Wisconsin",
+          "date": "2027-08-29"
+        },
+        {
+          "name": "Grand Prix of Monterey",
+          "location": "WeatherTech Raceway Laguna Seca",
+          "date": "2027-09-05"
         }
       ]
     },
@@ -977,6 +1637,106 @@
           "name": "NHRA Finals",
           "location": "Pomona Dragstrip, California",
           "date": "2026-11-15"
+        },
+        {
+          "name": "Winternationals",
+          "location": "Pomona Dragstrip, California",
+          "date": "2027-02-21"
+        },
+        {
+          "name": "Arizona Nationals",
+          "location": "Firebird Motorsports Park, Arizona",
+          "date": "2027-02-28"
+        },
+        {
+          "name": "Gatornationals",
+          "location": "Gainesville Raceway, Florida",
+          "date": "2027-03-14"
+        },
+        {
+          "name": "4-Wide Nationals",
+          "location": "zMAX Dragway, North Carolina",
+          "date": "2027-04-04"
+        },
+        {
+          "name": "Southern Nationals",
+          "location": "South Georgia Motorsports Park",
+          "date": "2027-05-02"
+        },
+        {
+          "name": "Potomac Nationals",
+          "location": "Maryland International Raceway",
+          "date": "2027-05-23"
+        },
+        {
+          "name": "New England Nationals",
+          "location": "New England Dragway, New Hampshire",
+          "date": "2027-06-06"
+        },
+        {
+          "name": "Thunder Valley Nationals",
+          "location": "Bristol Dragway, Tennessee",
+          "date": "2027-06-13"
+        },
+        {
+          "name": "Summit Racing Equipment Nationals",
+          "location": "Summit Motorsports Park, Ohio",
+          "date": "2027-06-27"
+        },
+        {
+          "name": "Route 66 Nationals",
+          "location": "Route 66 Raceway, Illinois",
+          "date": "2027-07-11"
+        },
+        {
+          "name": "Sonoma Nationals",
+          "location": "Sonoma Raceway, California",
+          "date": "2027-07-25"
+        },
+        {
+          "name": "Northwest Nationals",
+          "location": "Pacific Raceways, Washington",
+          "date": "2027-08-01"
+        },
+        {
+          "name": "Brainerd Nationals",
+          "location": "Brainerd International Raceway, Minnesota",
+          "date": "2027-08-22"
+        },
+        {
+          "name": "U.S. Nationals",
+          "location": "Lucas Oil Indianapolis Raceway Park",
+          "date": "2027-09-06"
+        },
+        {
+          "name": "Great Lakes Nationals",
+          "location": "U.S. 131 Motorsports Park, Michigan",
+          "date": "2027-09-19"
+        },
+        {
+          "name": "Nationals at The Rock",
+          "location": "Rockingham Dragway, North Carolina",
+          "date": "2027-09-26"
+        },
+        {
+          "name": "Midwest Nationals",
+          "location": "World Wide Technology Raceway, Illinois",
+          "date": "2027-10-03"
+        },
+        {
+          "name": "Texas FallNationals",
+          "location": "Texas Motorplex, Ennis",
+          "date": "2027-10-17"
+        },
+        {
+          "name": "Las Vegas Nationals",
+          "location": "Las Vegas Motor Speedway",
+          "date": "2027-10-31"
+        },
+        {
+          "name": "NHRA Finals",
+          "location": "Pomona Dragstrip, California",
+          "date": "2027-11-14"
         }
       ]
     },
@@ -1024,6 +1784,72 @@
           "name": "Motul Petit Le Mans",
           "location": "Michelin Raceway Road Atlanta",
           "date": "2026-10-03"
+        },
+        {
+          "round": 1,
+          "name": "Rolex 24 at Daytona",
+          "location": "Daytona International Speedway, Florida",
+          "date": "2027-01-30"
+        },
+        {
+          "round": 2,
+          "name": "Twelve Hours of Sebring",
+          "location": "Sebring International Raceway, Florida",
+          "date": "2027-03-20"
+        },
+        {
+          "round": 3,
+          "name": "Grand Prix of Long Beach",
+          "location": "Long Beach, California",
+          "date": "2027-04-17"
+        },
+        {
+          "round": 4,
+          "name": "Monterey SportsCar Championship",
+          "location": "WeatherTech Raceway Laguna Seca",
+          "date": "2027-05-02"
+        },
+        {
+          "round": 5,
+          "name": "Detroit Sports Car Classic",
+          "location": "Detroit, Michigan",
+          "date": "2027-06-05"
+        },
+        {
+          "round": 6,
+          "name": "Six Hours of The Glen",
+          "location": "Watkins Glen International, New York",
+          "date": "2027-06-27"
+        },
+        {
+          "round": 7,
+          "name": "Chevrolet Grand Prix",
+          "location": "Canadian Tire Motorsport Park, Ontario",
+          "date": "2027-07-11"
+        },
+        {
+          "round": 8,
+          "name": "SportsCar Endurance Grand Prix",
+          "location": "Road America, Wisconsin",
+          "date": "2027-08-08"
+        },
+        {
+          "round": 9,
+          "name": "Michelin GT Challenge",
+          "location": "Virginia International Raceway",
+          "date": "2027-08-22"
+        },
+        {
+          "round": 10,
+          "name": "Battle on the Bricks",
+          "location": "Indianapolis Motor Speedway",
+          "date": "2027-09-19"
+        },
+        {
+          "round": 11,
+          "name": "Motul Petit Le Mans",
+          "location": "Michelin Raceway Road Atlanta",
+          "date": "2027-10-09"
         }
       ]
     }

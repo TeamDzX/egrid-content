@@ -308,6 +308,22 @@ Porsche Supercup, Clio Cup) get their rounds listed here:
 **These need refreshing each December** when next season's calendars are
 published. That is the main recurring maintenance job.
 
+- **Add the new season after the old one; drop the season before that.** The
+  apps key a round by its date and the month grid shows the past, so a
+  calendar holds the season just run and the one to come. Round numbers
+  start again at 1.
+- Check each calendar against the series' own site or feed (NASCAR's is
+  `cf.nascar.com/cacher/<year>/1/race_list_basic.json`), not one secondary
+  source, and leave a series on last season's rounds if nothing official is
+  out yet.
+- A multi-day event takes the convention its channel already uses: the final
+  day for a rally or an NHRA national, the start day for a 24-hour race.
+- Run a new round's name and location past `circuits.json`'s `matchKeys`
+  before publishing: a new event can pick up an old venue's guide (2027's
+  Rally d'Italia in Rome matched Sardinia's `italia` key until it was removed).
+- The F1 and Formula E calendars here are only the floor under their feeds,
+  but old app versions and a feed outage read them, so they are refreshed too.
+
 ---
 
 ## `circuits.json` — track guides

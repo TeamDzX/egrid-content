@@ -1258,7 +1258,7 @@
       "latitude": 40.558, "longitude": 8.319,
       "location": "Alghero, Sardinia, Italy",
       "country": "Italy",
-      "matchKeys": ["sardegna", "sardinia", "italia", "alghero"],
+      "matchKeys": ["sardegna", "sardinia", "alghero"],
       "channelIDs": ["wrc"],
       "image": {
         "url": "images/circuits/wrc-sardegna.jpg",
