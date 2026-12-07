@@ -932,6 +932,31 @@
           "title": "Official MotoGP site",
           "url": "https://www.motogp.com"
         }
+      ],
+      "_calendar_comment": "The floor under MotoGP's own feed, and what follows it once the feed's season has run out. Dates are race day. Next season's rounds only: the feed holds the season in progress.",
+      "calendar": [
+        {"round": 1, "name": "Grand Prix of Thailand", "location": "Chang International Circuit, Thailand", "date": "2027-03-07"},
+        {"round": 2, "name": "Grand Prix of Qatar", "location": "Lusail International Circuit, Qatar", "date": "2027-03-14"},
+        {"round": 3, "name": "Grand Prix of Brazil", "location": "Autódromo Internacional de Goiânia, Brazil", "date": "2027-04-04"},
+        {"round": 4, "name": "Grand Prix of Argentina", "location": "Autódromo Oscar y Juan Gálvez, Argentina", "date": "2027-04-11"},
+        {"round": 5, "name": "Grand Prix of the United States", "location": "Circuit of the Americas, United States", "date": "2027-04-25"},
+        {"round": 6, "name": "Grand Prix of Spain", "location": "Circuito de Jerez, Spain", "date": "2027-05-09"},
+        {"round": 7, "name": "Grand Prix of France", "location": "Le Mans, France", "date": "2027-05-16"},
+        {"round": 8, "name": "Grand Prix of Italy", "location": "Autodromo Internazionale del Mugello, Italy", "date": "2027-05-30"},
+        {"round": 9, "name": "Grand Prix of Catalonia", "location": "Circuit de Barcelona-Catalunya, Spain", "date": "2027-06-13"},
+        {"round": 10, "name": "Grand Prix of the Netherlands", "location": "TT Circuit Assen, Netherlands", "date": "2027-06-27"},
+        {"round": 11, "name": "Grand Prix of Germany", "location": "Sachsenring, Germany", "date": "2027-07-11"},
+        {"round": 12, "name": "Grand Prix of Czechia", "location": "Autodrom Brno, Czechia", "date": "2027-07-18"},
+        {"round": 13, "name": "Grand Prix of Great Britain", "location": "Silverstone Circuit, United Kingdom", "date": "2027-08-15"},
+        {"round": 14, "name": "Grand Prix of Austria", "location": "Red Bull Ring, Austria", "date": "2027-08-29"},
+        {"round": 15, "name": "Grand Prix of San Marino and the Rimini Riviera", "location": "Misano World Circuit Marco Simoncelli, Italy", "date": "2027-09-12"},
+        {"round": 16, "name": "Grand Prix of Aragon", "location": "MotorLand Aragón, Spain", "date": "2027-09-19"},
+        {"round": 17, "name": "Grand Prix of Portugal", "location": "Autódromo Internacional do Algarve, Portugal", "date": "2027-10-03"},
+        {"round": 18, "name": "Grand Prix of Japan", "location": "Mobility Resort Motegi, Japan", "date": "2027-10-17"},
+        {"round": 19, "name": "Grand Prix of Malaysia", "location": "Sepang International Circuit, Malaysia", "date": "2027-10-24"},
+        {"round": 20, "name": "Grand Prix of Indonesia", "location": "Mandalika International Circuit, Indonesia", "date": "2027-10-31"},
+        {"round": 21, "name": "Grand Prix of Australia", "location": "Adelaide Street Circuit, Australia", "date": "2027-11-14"},
+        {"round": 22, "name": "Grand Prix of Valencia", "location": "Circuit Ricardo Tormo, Spain", "date": "2027-11-28"}
       ]
     },
     {
