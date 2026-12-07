@@ -1,7 +1,61 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T01:03:10Z",
+  "generatedAt": "2026-12-07T00:22:02Z",
   "editions": [
+    {
+      "id": "2026-12-07-recap",
+      "kind": "recap",
+      "title": "Last week on E-Grid",
+      "dateRange": "30 November – 6 December",
+      "intro": "This weekend wraps the Formula 1 season at Yas Marina with round 23, the Abu Dhabi Grand Prix, while Formula 2 runs its finale, round 14, on the same track as Verstappen takes victory and Antonelli's lead narrows.",
+      "publishedAt": "2026-12-07T00:22:02Z",
+      "expiresAt": "2026-12-11T00:22:02Z",
+      "items": [
+        {
+          "channelID": "f1",
+          "channelName": "Formula 1",
+          "headline": "Abu Dhabi Grand Prix",
+          "detail": "Yas Marina Circuit, UAE · Sun 6 Dec",
+          "body": "Max Verstappen won the Abu Dhabi Grand Prix from fourth on the grid, 1.7 seconds clear of Oscar Piastri, with Andrea Kimi Antonelli third for Mercedes. Dry and warm at Yas Marina, he ran medium then soft on a single stop and took the fastest lap. Virtual safety cars came out on laps 2 and 38 as Gabriel Bortoleto, Valtteri Bottas and Arvid Lindblad failed to finish. Antonelli's championship lead over Verstappen narrowed from 111 to 101 points.",
+          "date": "2026-12-06",
+          "round": 23,
+          "facts": [
+            "Max Verstappen won from 4th on the grid, 1.7 seconds ahead of Oscar Piastri",
+            "Fastest lap: Max Verstappen, 1:27.335",
+            "Did not finish: Gabriel Bortoleto, Valtteri Bottas and Arvid Lindblad",
+            "Andrea Kimi Antonelli's championship lead over Max Verstappen went from 111 to 101 points over the weekend",
+            "Virtual safety car on laps 2 and 38",
+            "Dry, 26°C air and 30°C track"
+          ],
+          "podium": [
+            {
+              "position": 1,
+              "name": "Max Verstappen",
+              "team": "Red Bull"
+            },
+            {
+              "position": 2,
+              "name": "Oscar Piastri",
+              "team": "McLaren"
+            },
+            {
+              "position": 3,
+              "name": "Andrea Kimi Antonelli",
+              "team": "Mercedes"
+            }
+          ]
+        },
+        {
+          "channelID": "f2",
+          "channelName": "Formula 2",
+          "headline": "Abu Dhabi",
+          "detail": "Yas Marina Circuit, UAE · Sun 6 Dec",
+          "body": "Round 14 of the Formula 2 season ran at Yas Marina Circuit, UAE. Results for this series are not in E-Grid's feeds yet.",
+          "date": "2026-12-06",
+          "round": 14
+        }
+      ]
+    },
     {
       "id": "2026-12-06-preview",
       "kind": "preview",
@@ -100,84 +154,51 @@
           "round": 14
         }
       ]
-    },
-    {
-      "id": "2026-12-03-preview",
-      "kind": "preview",
-      "title": "This weekend on E-Grid",
-      "dateRange": "3–7 December",
-      "intro": "This week brings the final round of the Formula 1 season and the closing race of Formula 2, both at the Yas Marina Circuit in Abu Dhabi on Sunday 6 December.",
-      "publishedAt": "2026-12-03T19:38:15Z",
-      "expiresAt": "2026-12-08T19:38:15Z",
-      "items": [
-        {
-          "channelID": "f1",
-          "channelName": "Formula 1",
-          "headline": "Abu Dhabi Grand Prix",
-          "detail": "Yas Marina Circuit, UAE · Sun 6 Dec",
-          "body": "The season finale runs Sunday 6 December at the Yas Marina Circuit, with a 13:00 UTC start and qualifying on Saturday 5 December at 14:00 UTC. Andrea Kimi Antonelli heads into the round leading the championship by 111 points over Max Verstappen.",
-          "date": "2026-12-06",
-          "round": 23,
-          "facts": [
-            "Qualifying Sat 5 Dec, 14:00 UTC",
-            "Andrea Kimi Antonelli leads the championship by 111 points from Max Verstappen"
-          ]
-        },
-        {
-          "channelID": "f2",
-          "channelName": "Formula 2",
-          "headline": "Abu Dhabi",
-          "detail": "Yas Marina Circuit, UAE · Sun 6 Dec",
-          "body": "Formula 2's final round takes place Sunday 6 December at the Yas Marina Circuit in Abu Dhabi.",
-          "date": "2026-12-06",
-          "round": 14
-        }
-      ]
     }
   ],
   "lastRaces": [
     {
       "channelID": "f2",
       "channelName": "Formula 2",
-      "headline": "Lusail",
-      "detail": "Lusail International Circuit, Qatar · Sun 29 Nov",
-      "body": "Formula 2 reached the end of its calendar with a race meeting at the Lusail International Circuit in Qatar on Sunday 29 November, the thirteenth and final round. The grid lined up for one last season's work around this Gulf venue before the year's running was done.",
-      "date": "2026-11-29",
-      "round": 13,
+      "headline": "Abu Dhabi",
+      "detail": "Yas Marina Circuit, UAE · Sun 6 Dec",
+      "body": "Round 14 of the Formula 2 season ran at Yas Marina Circuit, UAE on Sun 6 Dec. Results for this series are not in E-Grid's feeds yet.",
+      "date": "2026-12-06",
+      "round": 14,
       "factsVersion": 4,
-      "writer": "own server"
+      "writer": "template"
     },
     {
       "channelID": "f1",
       "channelName": "Formula 1",
-      "headline": "Qatar Grand Prix",
-      "detail": "Lusail International Circuit, Qatar · Sun 29 Nov",
-      "body": "Andrea Kimi Antonelli won the Qatar Grand Prix from second on the grid, 31.5 seconds ahead of Mercedes teammate George Russell, with Oscar Piastri third at Lusail. He set the fastest lap in dry conditions and made two stops on medium then hard tyres. The victory extended his championship lead over Max Verstappen from 98 to 111 points.",
-      "date": "2026-11-29",
-      "round": 22,
+      "headline": "Abu Dhabi Grand Prix",
+      "detail": "Yas Marina Circuit, UAE · Sun 6 Dec",
+      "body": "Max Verstappen took the Abu Dhabi Grand Prix from fourth on the grid, finishing 1.7 seconds clear of Oscar Piastri with Andrea Kimi Antonelli third. A dry afternoon saw two virtual safety cars, and Gabriel Bortoleto, Valtteri Bottas and Arvid Lindblad all failed to finish. Verstappen also claimed the fastest lap, while Antonelli's championship lead over him narrowed from 111 to 101 points.",
+      "date": "2026-12-06",
+      "round": 23,
       "facts": [
-        "Andrea Kimi Antonelli won from 2nd on the grid, 31.5 seconds ahead of George Russell",
-        "Fastest lap: Andrea Kimi Antonelli, 1:25.407",
-        "Did not finish: Fernando Alonso, Lance Stroll and Arvid Lindblad",
-        "Andrea Kimi Antonelli's championship lead over Max Verstappen went from 98 to 111 points over the weekend",
-        "Virtual safety car on lap 11",
-        "Dry, 25°C air and 29°C track"
+        "Max Verstappen won from 4th on the grid, 1.7 seconds ahead of Oscar Piastri",
+        "Fastest lap: Max Verstappen, 1:27.335",
+        "Did not finish: Gabriel Bortoleto, Valtteri Bottas and Arvid Lindblad",
+        "Andrea Kimi Antonelli's championship lead over Max Verstappen went from 111 to 101 points over the weekend",
+        "Virtual safety car on laps 2 and 38",
+        "Dry, 26°C air and 30°C track"
       ],
       "podium": [
         {
           "position": 1,
-          "name": "Andrea Kimi Antonelli",
-          "team": "Mercedes"
+          "name": "Max Verstappen",
+          "team": "Red Bull"
         },
         {
           "position": 2,
-          "name": "George Russell",
-          "team": "Mercedes"
+          "name": "Oscar Piastri",
+          "team": "McLaren"
         },
         {
           "position": 3,
-          "name": "Oscar Piastri",
-          "team": "McLaren"
+          "name": "Andrea Kimi Antonelli",
+          "team": "Mercedes"
         }
       ],
       "factsVersion": 4,
@@ -280,7 +301,7 @@
       "detail": "Madrid, Spain · Sun 13 Sep",
       "body": "Formula 3's tenth round came to Madrid, Spain on Sunday 13 September. The championship's Spanish round brought its racing to the city that weekend.",
       "date": "2026-09-13",
-      "round": 10,
+      "round": 9,
       "factsVersion": 4,
       "writer": "own server"
     },
