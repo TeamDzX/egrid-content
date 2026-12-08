@@ -603,3 +603,16 @@ A source in `videos/sources.json` may name an `external` channel: the series'
 own race edits from a channel that refuses embedding (Formula 1). They are
 written as `externalVideos` beside `videos`; a finished race's page lists the
 ones about that race under "Highlights" and opens them in YouTube.
+
+## Last season (`seasons.json`)
+
+One entry per channel for the season that has just finished: `champions`
+(`title`, `name`, optional `team` and `detail`) and a few `highlights` lines.
+The apps (3.5 on) show it as "Last Season" on a channel page only while the
+channel is between seasons, under Next Season, and drop it once the new
+season's first round has run.
+
+Hand-maintained, alongside the December calendar refresh. Every champion must
+be checked against the series' own results or a report of the title decider,
+and the link kept in `sources` (the apps do not show it). Leave a channel out
+rather than guess; leave out anything only one unofficial page says.

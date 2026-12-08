@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-08T09:11:05Z",
+  "_comment": "The season just finished, per channel, for the channel page's Last Season card. Hand-maintained each winter: champions and a few facts, each checked against the series' own results or a report of the title decider (see sources). Leave a channel out rather than guess. The apps show an entry only between seasons, and drop it once the next season's first round has run.",
+  "seasons": [
+    {
+      "channelID": "f1",
+      "season": "2026",
+      "champions": [
+        {
+          "title": "Drivers' Champion",
+          "name": "Andrea Kimi Antonelli",
+          "team": "Mercedes",
+          "detail": "442 points · 10 wins"
+        },
+        {
+          "title": "Constructors' Champion",
+          "name": "Mercedes",
+          "detail": "736 points · 13 wins"
+        }
+      ],
+      "highlights": [
+        "Antonelli finished 101 points clear of Max Verstappen, with George Russell third.",
+        "Six drivers won a race across the 23 rounds: Antonelli (10), Verstappen (5), Russell (3), Norris (3), Hamilton (1) and Leclerc (1).",
+        "Mercedes won 13 of the 23 races and ended the year 191 points ahead of Ferrari."
+      ],
+      "sources": [
+        "https://github.com/jolpica/jolpica-f1"
+      ]
+    },
+    {
+      "channelID": "motogp",
+      "season": "2026",
+      "champions": [
+        {
+          "title": "Riders' Champion",
+          "name": "Marc Márquez",
+          "detail": "Eighth premier-class title"
+        },
+        {
+          "title": "Constructors' Champion",
+          "name": "Aprilia",
+          "detail": "Its first in MotoGP"
+        },
+        {
+          "title": "Teams' Champion",
+          "name": "Aprilia Racing",
+          "detail": "Its first in MotoGP"
+        }
+      ],
+      "highlights": [
+        "Márquez sealed the title at the Portuguese Grand Prix with a race to spare, equalling Giacomo Agostini's eight premier-class crowns.",
+        "Five days later he announced he would retire at the end of the season.",
+        "Marco Bezzecchi won the first three Grands Prix of the year for Aprilia.",
+        "It was the last season of 1000cc engines and Michelin tyres: 850cc bikes on Pirelli rubber arrive in 2027."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/2026_MotoGP_World_Championship"
+      ]
+    },
+    {
+      "channelID": "formulae",
+      "season": "2025-26",
+      "champions": [
+        {
+          "title": "Drivers' Champion",
+          "name": "Pascal Wehrlein",
+          "team": "Porsche Formula E Team",
+          "detail": "169 points"
+        },
+        {
+          "title": "Teams' Champion",
+          "name": "Jaguar TCS Racing",
+          "detail": "288 points"
+        },
+        {
+          "title": "Manufacturers' Champion",
+          "name": "Porsche"
+        }
+      ],
+      "highlights": [
+        "Wehrlein was crowned after the final race in London, five points ahead of Jake Dennis, with Mitch Evans third.",
+        "It is his second title after 2023-24: only Jean-Éric Vergne had won two before him.",
+        "It was the last season of the Gen3 car. Gen4 arrives for 2026-27."
+      ],
+      "sources": [
+        "https://www.fiaformulae.com",
+        "https://en.wikipedia.org/wiki/2025%E2%80%9326_Formula_E_World_Championship"
+      ]
+    },
+    {
+      "channelID": "wrc",
+      "season": "2026",
+      "champions": [
+        {
+          "title": "Drivers' Champion",
+          "name": "Elfyn Evans",
+          "team": "Toyota Gazoo Racing WRT",
+          "detail": "His first world title"
+        },
+        {
+          "title": "Co-drivers' Champion",
+          "name": "Scott Martin",
+          "team": "Toyota Gazoo Racing WRT"
+        },
+        {
+          "title": "Manufacturers' Champion",
+          "name": "Toyota Gazoo Racing WRT"
+        }
+      ],
+      "highlights": [
+        "Evans and Martin took their first world titles at Rally Italia Sardegna, the final round, after five seasons as runners-up.",
+        "Oliver Solberg and Elliott Edmondson finished second, five points back, with Sami Pajari and Marko Salminen one point further behind in third.",
+        "Toyota kept the manufacturers' title, well clear of Hyundai."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/2026_World_Rally_Championship",
+        "https://www.unionesarda.it/en/rally-italia-sardegna-solberg-wins-the-race-evans-takes-the-world-title-abq70aw0"
+      ]
+    },
+    {
+      "channelID": "f2",
+      "season": "2026",
+      "champions": [
+        {
+          "title": "Drivers' Champion",
+          "name": "Alex Dunne",
+          "team": "Rodin Motorsport"
+        },
+        {
+          "title": "Teams' Champion",
+          "name": "Campos Racing",
+          "detail": "Its first in Formula 2"
+        }
+      ],
+      "highlights": [
+        "The title went to the final race at Yas Marina, where Dunne beat Nikola Tsolov to the championship.",
+        "Dunne, Tsolov, Rafael Câmara and Gabriele Minì all led the standings during the year."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/2026_Formula_2_Championship"
+      ]
+    },
+    {
+      "channelID": "f3",
+      "season": "2026",
+      "champions": [
+        {
+          "title": "Drivers' Champion",
+          "name": "Ugo Ugochukwu",
+          "team": "Campos Racing"
+        },
+        {
+          "title": "Teams' Champion",
+          "name": "Campos Racing",
+          "detail": "Second year in a row"
+        }
+      ],
+      "highlights": [
+        "Ugochukwu is the first American to win the championship.",
+        "He went into the last race in Madrid level on points with Freddie Slater, and second place behind Tuukka Taponen was enough.",
+        "Campos had already secured the teams' title the day before."
+      ],
+      "sources": [
+        "https://www.formula1.com/en/latest/article/f3-ugochukwu-is-crowned-2026-champion-as-taponen-earns-maiden-win.7ksMVdTT8EyqtHDCSlLNXW"
+      ]
+    },
+    {
+      "channelID": "wec",
+      "season": "2026",
+      "champions": [
+        {
+          "title": "Hypercar Drivers' Champions",
+          "name": "Sébastien Buemi, Brendon Hartley and Ryō Hirakawa",
+          "team": "Toyota"
+        },
+        {
+          "title": "Hypercar Manufacturers' Champion",
+          "name": "Toyota"
+        },
+        {
+          "title": "LMGT3 Drivers' Trophy",
+          "name": "Jonny Edgar",
+          "team": "TF Sport"
+        },
+        {
+          "title": "LMGT3 Teams' Trophy",
+          "name": "TF Sport",
+          "detail": "Corvette"
+        }
+      ],
+      "highlights": [
+        "Toyota won the 24 Hours of Le Mans.",
+        "A one-two at the 6 Hours of Barcelona, the penultimate round, sealed the manufacturers' title.",
+        "The No. 8 crew wrapped up the drivers' crown at the Monza finale, ahead of the sister Toyota."
+      ],
+      "sources": [
+        "https://racer.com/2026/11/08/quiet-wec-title-clinches-taste-just-as-sweet-for-toyota-tf-sport",
+        "https://www.fia.com/news/wec-toyota-triumphs-94th-running-24-hours-le-mans"
+      ]
+    },
+    {
+      "channelID": "imsa",
+      "season": "2026",
+      "champions": [
+        {
+          "title": "GTP Champion",
+          "name": "Jack Aitken",
+          "team": "Cadillac Whelen"
+        },
+        {
+          "title": "LMP2 Champions",
+          "name": "George Kurtz and Alex Quinn",
+          "team": "CrowdStrike Racing by APR"
+        },
+        {
+          "title": "GTD Pro Champion",
+          "name": "Paul Miller Racing",
+          "detail": "BMW M4 GT3 Evo"
+        },
+        {
+          "title": "GTD Champions",
+          "name": "Philip Ellis and Russell Ward",
+          "team": "Winward Racing"
+        }
+      ],
+      "highlights": [
+        "Every title was settled at Petit Le Mans, which Porsche Penske Motorsport won.",
+        "Ellis and Ward made it three GTD titles in a row for Winward Racing.",
+        "Cadillac took the GTP manufacturers' title and Chevrolet the GTD Pro one."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/2026_IMSA_SportsCar_Championship",
+        "https://racer.com/2026/10/04/big-night-for-gm-as-cadillac-and-chevy-celebrate-title-honors-at-petit-le-mans"
+      ]
+    },
+    {
+      "channelID": "nascar",
+      "season": "2026",
+      "champions": [
+        {
+          "title": "Cup Series Champion",
+          "name": "Kyle Larson",
+          "team": "Hendrick Motorsports",
+          "detail": "Third Cup title"
+        }
+      ],
+      "highlights": [
+        "Larson is the first back-to-back champion since Jimmie Johnson in 2010.",
+        "He did not win in the 26-race regular season, then won three times in the Chase.",
+        "The Chase format was back for the first time since 2013, and the title was settled at Homestead-Miami on 8 November."
+      ],
+      "sources": [
+        "https://www.nbcsports.com/nascar/news/kyle-larson-wins-third-nascar-cup-championship-and-second-in-a-row"
+      ]
+    },
+    {
+      "channelID": "indycar",
+      "season": "2026",
+      "champions": [
+        {
+          "title": "Series Champion",
+          "name": "Álex Palou",
+          "team": "Chip Ganassi Racing",
+          "detail": "Fifth title, fourth in a row"
+        },
+        {
+          "title": "Indianapolis 500 Winner",
+          "name": "Felix Rosenqvist",
+          "team": "Meyer Shank Racing"
+        },
+        {
+          "title": "Manufacturers' Cup",
+          "name": "Honda"
+        }
+      ],
+      "highlights": [
+        "Palou clinched the title at the Milwaukee Mile on 30 August with a race to spare.",
+        "Only A. J. Foyt (seven) and Scott Dixon (six) have won more championships.",
+        "It was Chip Ganassi Racing's 18th IndyCar title."
+      ],
+      "sources": [
+        "https://racer.com/2026/08/30/palou-clinches-fourth-consecutive-fifth-overall-indycar-title-in-milwaukee",
+        "https://en.wikipedia.org/wiki/2026_IndyCar_Series"
+      ]
+    },
+    {
+      "channelID": "nhra",
+      "season": "2026",
+      "champions": [
+        {
+          "title": "Top Fuel Champion",
+          "name": "Shawn Langdon",
+          "detail": "Second Top Fuel title"
+        },
+        {
+          "title": "Funny Car Champion",
+          "name": "J.R. Todd",
+          "team": "Kalitta Motorsports",
+          "detail": "Second Funny Car title"
+        },
+        {
+          "title": "Pro Stock Champion",
+          "name": "Dallas Glenn",
+          "detail": "Second year in a row"
+        },
+        {
+          "title": "Pro Stock Motorcycle Champion",
+          "name": "Gaige Herrera",
+          "detail": "Third title in four years"
+        }
+      ],
+      "highlights": [
+        "Todd had to win the final round of the NHRA Finals at Pomona to take the Funny Car title, and beat Daniel Wilkerson to do it.",
+        "Glenn closed out the Countdown with three wins in a row.",
+        "Doug Kalitta won the last two Top Fuel races of the year, but the title went to Langdon."
+      ],
+      "sources": [
+        "https://racer.com/2026/11/15/todd-wins-race-title-in-dramatic-fashion-at-nhra-finals-kalitta-glenn-herrera-also-get-victories",
+        "https://racer.com/2026/11/19/langdon-s-emotions-break-through-after-long-awaited-second-nhra-top-fuel-crown"
+      ]
+    },
+    {
+      "channelID": "porschecup",
+      "season": "2026",
+      "champions": [
+        {
+          "title": "Drivers' Champion",
+          "name": "Flynt Schuring",
+          "team": "Schumacher CLRT"
+        },
+        {
+          "title": "Rookie Champion",
+          "name": "Chester Kieffer",
+          "team": "Schumacher CLRT"
+        },
+        {
+          "title": "Teams' Champion",
+          "name": "Schumacher CLRT"
+        }
+      ],
+      "highlights": [
+        "Schuring wrapped up the title at Zandvoort with a round to spare.",
+        "Schumacher CLRT won all three titles.",
+        "Robert de Haan finished second and Theo Oeverhaus third in the first season of the new 911 Cup car."
+      ],
+      "sources": [
+        "https://newsroom.porsche.com/en/ppdb/2026/08/porsche-junior-flynt-schuring-is-the-new-supercup-champion.html"
+      ]
+    }
+  ]
+}
