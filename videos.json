@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-08T19:33:26Z",
+  "generatedAt": "2026-12-09T22:29:13Z",
   "channels": [
     {
       "channelID": "f1",
@@ -589,20 +589,6 @@
             "RU"
           ],
           "allowedRegions": []
-        },
-        {
-          "id": "srLm23RUAH0",
-          "title": "Race Highlights | 2026 United States Grand Prix",
-          "publishedAt": "2026-10-25T22:33:34Z",
-          "duration": "8:03",
-          "seconds": 483,
-          "thumbnail": "https://i.ytimg.com/vi/srLm23RUAH0/maxresdefault.jpg",
-          "source": "FORMULA 1",
-          "blockedRegions": [
-            "BY",
-            "RU"
-          ],
-          "allowedRegions": []
         }
       ]
     },
@@ -718,17 +704,6 @@
           "duration": "5:36",
           "seconds": 336,
           "thumbnail": "https://i.ytimg.com/vi/-NLNeKCUdLU/maxresdefault.jpg",
-          "source": "FIA World Endurance Championship",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "8PEy8Voff7c",
-          "title": "Race Highlights | Rolex 6 Hours of São Paulo 2026 | FIA WEC",
-          "publishedAt": "2026-07-14T09:55:43Z",
-          "duration": "14:49",
-          "seconds": 889,
-          "thumbnail": "https://i.ytimg.com/vi/8PEy8Voff7c/maxresdefault.jpg",
           "source": "FIA World Endurance Championship",
           "blockedRegions": [],
           "allowedRegions": []
@@ -1492,6 +1467,28 @@
       "sourceURL": "https://www.youtube.com/channel/UC5lTEvtwu6SR3LMSmU9VZ2Q",
       "videos": [
         {
+          "id": "t02evbk2caE",
+          "title": "CAN SHE DO IT? | BAI YULU vs WORLD CHAMPION WU YIZE! | TAOM Shoot Out 2026",
+          "publishedAt": "2026-12-09T19:43:22Z",
+          "duration": "9:47",
+          "seconds": 587,
+          "thumbnail": "https://i.ytimg.com/vi/t02evbk2caE/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "npFsma4LPYs",
+          "title": "UPSET OR AS EXPECTED? Shaun Murphy vs Oliver Sykes | Taom Snooker Shoot Out 2026",
+          "publishedAt": "2026-12-09T17:12:56Z",
+          "duration": "10:00",
+          "seconds": 600,
+          "thumbnail": "https://i.ytimg.com/vi/npFsma4LPYs/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
           "id": "jt-KvfI_FWc",
           "title": "“IT WAS JUDD vs CHINA!” Stephen Hendry & Snooker Club Review the UK Championship!",
           "publishedAt": "2026-12-08T08:00:22Z",
@@ -1597,28 +1594,6 @@
           "duration": "16:39",
           "seconds": 999,
           "thumbnail": "https://i.ytimg.com/vi/k_WNUoYFTSs/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "zDFIS9XEDxA",
-          "title": "BREAK BUILDING MACHINE! | Wu Yize vs Shaun Murphy | Leasing Options UK Championship 2026",
-          "publishedAt": "2026-12-04T20:53:13Z",
-          "duration": "16:37",
-          "seconds": 997,
-          "thumbnail": "https://i.ytimg.com/vi/zDFIS9XEDxA/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "ji-biXyp9kA",
-          "title": "WHAT. A. MATCH. | Ronnie O'Sullivan vs Judd Trump | Leasing Options UK Championship 2026",
-          "publishedAt": "2026-12-04T17:29:25Z",
-          "duration": "13:29",
-          "seconds": 809,
-          "thumbnail": "https://i.ytimg.com/vi/ji-biXyp9kA/maxresdefault.jpg",
           "source": "WST",
           "blockedRegions": [],
           "allowedRegions": []
