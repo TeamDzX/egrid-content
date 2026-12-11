@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T09:46:28Z",
+  "generatedAt": "2026-12-11T03:36:14Z",
   "editions": [
+    {
+      "id": "2026-12-11-preview",
+      "kind": "preview",
+      "title": "This weekend on E-Grid",
+      "dateRange": "11–14 December",
+      "intro": "A quiet week: nothing on across E-Grid's channels.",
+      "publishedAt": "2026-12-11T03:36:14Z",
+      "expiresAt": "2026-12-16T03:36:14Z",
+      "items": []
+    },
     {
       "id": "2026-12-10-preview",
       "kind": "preview",
@@ -71,60 +81,6 @@
           "headline": "Abu Dhabi",
           "detail": "Yas Marina Circuit, UAE · Sun 6 Dec",
           "body": "The Formula 2 season also concluded at the Yas Marina Circuit on Sunday 6 December, with the round running alongside the main Grand Prix. Fourteen rounds have now been completed across the calendar as the feeder series wrapped up its campaign.",
-          "date": "2026-12-06",
-          "round": 14
-        }
-      ]
-    },
-    {
-      "id": "2026-12-07-recap",
-      "kind": "recap",
-      "title": "Last week on E-Grid",
-      "dateRange": "30 November – 6 December",
-      "intro": "This weekend wraps the Formula 1 season at Yas Marina with round 23, the Abu Dhabi Grand Prix, while Formula 2 runs its finale, round 14, on the same track as Verstappen takes victory and Antonelli's lead narrows.",
-      "publishedAt": "2026-12-07T00:22:02Z",
-      "expiresAt": "2026-12-11T00:22:02Z",
-      "items": [
-        {
-          "channelID": "f1",
-          "channelName": "Formula 1",
-          "headline": "Abu Dhabi Grand Prix",
-          "detail": "Yas Marina Circuit, UAE · Sun 6 Dec",
-          "body": "Max Verstappen won the Abu Dhabi Grand Prix from fourth on the grid, 1.7 seconds clear of Oscar Piastri, with Andrea Kimi Antonelli third for Mercedes. Dry and warm at Yas Marina, he ran medium then soft on a single stop and took the fastest lap. Virtual safety cars came out on laps 2 and 38 as Gabriel Bortoleto, Valtteri Bottas and Arvid Lindblad failed to finish. Antonelli's championship lead over Verstappen narrowed from 111 to 101 points.",
-          "date": "2026-12-06",
-          "round": 23,
-          "facts": [
-            "Max Verstappen won from 4th on the grid, 1.7 seconds ahead of Oscar Piastri",
-            "Fastest lap: Max Verstappen, 1:27.335",
-            "Did not finish: Gabriel Bortoleto, Valtteri Bottas and Arvid Lindblad",
-            "Andrea Kimi Antonelli's championship lead over Max Verstappen went from 111 to 101 points over the weekend",
-            "Virtual safety car on laps 2 and 38",
-            "Dry, 26°C air and 30°C track"
-          ],
-          "podium": [
-            {
-              "position": 1,
-              "name": "Max Verstappen",
-              "team": "Red Bull"
-            },
-            {
-              "position": 2,
-              "name": "Oscar Piastri",
-              "team": "McLaren"
-            },
-            {
-              "position": 3,
-              "name": "Andrea Kimi Antonelli",
-              "team": "Mercedes"
-            }
-          ]
-        },
-        {
-          "channelID": "f2",
-          "channelName": "Formula 2",
-          "headline": "Abu Dhabi",
-          "detail": "Yas Marina Circuit, UAE · Sun 6 Dec",
-          "body": "Round 14 of the Formula 2 season ran at Yas Marina Circuit, UAE. Results for this series are not in E-Grid's feeds yet.",
           "date": "2026-12-06",
           "round": 14
         }
