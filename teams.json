@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-09T22:43:34Z",
+ "generatedAt": "2026-12-11T00:35:47Z",
  "teams": [
   {
    "id": "f1-mercedes",
@@ -29,11 +29,11 @@
     ]
    },
    "review": {
-    "summary": "Mercedes lead the championship with 736 points from 23 rounds, 13 wins and 27 podiums. Antonelli tops their drivers on 442 points ahead of Russell's 294. Last race both finished, Antonelli third from second on the grid for 15 points and Russell fourth from third for 12.",
-    "lastRace": "At the Abu Dhabi Grand Prix both cars finished, Antonelli third from second on the grid claiming 15 points and Russell fourth from third taking 12.",
+    "summary": "Mercedes lead the constructors on 736 points from 23 rounds, thirteen wins and twenty-seven podiums. Antonelli tops the drivers' standings on 442, ahead of Russell on 294.",
+    "lastRace": "Antonelli finished third from second on the grid for fifteen points, and Russell fourth from third for twelve in the Abu Dhabi Grand Prix.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z",
+   "publishedAt": "2026-12-11T00:35:47Z",
    "lastRace": {
     "name": "Abu Dhabi Grand Prix",
     "round": 23,
@@ -83,11 +83,11 @@
     ]
    },
    "review": {
-    "summary": "Ferrari sit second with 545 points from 23 rounds, two wins and 13 podiums. Hamilton lead their pair on 283 points ahead of Leclerc's 262. Last race both finished, Hamilton sixth for eight points and Leclerc seventh for six.",
-    "lastRace": "At the Abu Dhabi Grand Prix Hamilton finished sixth from sixth on the grid for 8 points and Leclerc seventh from eighth for 6.",
+    "summary": "Ferrari are second with 545 points from 23 rounds, two wins and thirteen podiums. Hamilton leads the pair on 283, ahead of Leclerc on 262.",
+    "lastRace": "Hamilton finished sixth from sixth for eight points, and Leclerc seventh from eighth for six in the Abu Dhabi Grand Prix.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z",
+   "publishedAt": "2026-12-11T00:35:47Z",
    "lastRace": {
     "name": "Abu Dhabi Grand Prix",
     "round": 23,
@@ -142,11 +142,11 @@
     ]
    },
    "review": {
-    "summary": "Red Bull are third on 485 points from 23 rounds, five wins and 17 podiums. Verstappen lead with 341 points, well clear of Hadjar's 130 and Lawson's 91. Last race Verstappen won for 25 points while Hadjar finished eighth from pole for four.",
-    "lastRace": "At the Abu Dhabi Grand Prix Verstappen took victory from fourth on the grid for 25 points, while Hadjar finished eighth despite starting from pole, claiming 4 points.",
+    "summary": "Red Bull are third with 485 points from 23 rounds, five wins and seventeen podiums. Verstappen sits second among drivers on 341, well ahead of Hadjar on 130 and Lawson on 91.",
+    "lastRace": "Verstappen won the Abu Dhabi Grand Prix from fourth on the grid with twenty-five points, while Hadjar finished eighth despite starting first for four points.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z",
+   "publishedAt": "2026-12-11T00:35:47Z",
    "lastRace": {
     "name": "Abu Dhabi Grand Prix",
     "round": 23,
@@ -196,11 +196,11 @@
     ]
    },
    "review": {
-    "summary": "McLaren are fourth on 484 points from 23 rounds, three wins and 12 podiums. Norris lead their drivers on 284 points ahead of Piastri's 200. Last race Piastri finished second for 18 points and Norris fifth for 10.",
-    "lastRace": "At the Abu Dhabi Grand Prix Piastri finished second from fifth on the grid for 18 points, with Norris fifth from seventh for 10.",
+    "summary": "McLaren are fourth with 484 points from 23 rounds, three wins and twelve podiums. Norris leads the pair on 284, ahead of Piastri on 200.",
+    "lastRace": "Piastri finished second from fifth for eighteen points, and Norris fifth from seventh for ten in the Abu Dhabi Grand Prix.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z",
+   "publishedAt": "2026-12-11T00:35:47Z",
    "lastRace": {
     "name": "Abu Dhabi Grand Prix",
     "round": 23,
@@ -250,11 +250,11 @@
     ]
    },
    "review": {
-    "summary": "RB F1 Team sit fifth on 116 points from 23 rounds with no wins or podiums. Lindblad lead their pair on 38 points ahead of Tsunoda's 1. Last race Lindblad retired from ninth on the grid, while Lawson finished thirteenth from tenth without scoring a point.",
-    "lastRace": "At the Abu Dhabi Grand Prix Lawson finished thirteenth from tenth on the grid for no points, and Lindblad retired from ninth on the grid also without points.",
+    "summary": "RB F1 Team are fifth with 116 points from 23 rounds and no wins or podiums. Lindblad leads the team on 38, well ahead of Tsunoda on one.",
+    "lastRace": "Lawson finished thirteenth from tenth for no points, while Lindblad retired having started ninth in the Abu Dhabi Grand Prix.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z",
+   "publishedAt": "2026-12-11T00:35:47Z",
    "lastRace": {
     "name": "Abu Dhabi Grand Prix",
     "round": 23,
@@ -304,11 +304,11 @@
     ]
    },
    "review": {
-    "summary": "Alpine are sixth on 89 points from 23 rounds with no wins or podiums. Gasly lead their drivers on 54 points ahead of Colapinto's 35. Last race Gasly finished ninth for two points and Colapinto eleventh without scoring.",
-    "lastRace": "At the Abu Dhabi Grand Prix Gasly finished ninth from eleventh on the grid for 2 points, with Colapinto eleventh from thirteenth for none.",
+    "summary": "Alpine are sixth with 89 points from 23 rounds and no wins or podiums. Gasly leads the pair on 54, ahead of Colapinto on 35.",
+    "lastRace": "Gasly finished ninth from eleventh for two points, while Colapinto completed the race eleventh from thirteenth for none in the Abu Dhabi Grand Prix.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z",
+   "publishedAt": "2026-12-11T00:35:47Z",
    "lastRace": {
     "name": "Abu Dhabi Grand Prix",
     "round": 23,
@@ -368,11 +368,11 @@
     ]
    },
    "review": {
-    "summary": "Haas are seventh on 32 points from 23 rounds with no wins or podiums. Bearman lead their drivers on 24 points, ahead of Ocon's 7, Hirakawa's 1 and Camara's 0. Last race Bearman finished tenth for a point while Camara was lapped in fifteenth.",
-    "lastRace": "At the Abu Dhabi Grand Prix Bearman finished tenth from fourteenth on the grid for 1 point, with Camara lapped in fifteenth from eighteenth without scoring.",
+    "summary": "Haas are seventh with 32 points from 23 rounds and no wins or podiums. Bearman leads the team on 24, ahead of Ocon on seven, Hirakawa on one and Camara on none.",
+    "lastRace": "Bearman finished tenth from fourteenth for a point, while Camara completed the race fifteenth, lapped, from eighteenth for no points in the Abu Dhabi Grand Prix.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z",
+   "publishedAt": "2026-12-11T00:35:47Z",
    "lastRace": {
     "name": "Abu Dhabi Grand Prix",
     "round": 23,
@@ -422,11 +422,11 @@
     ]
    },
    "review": {
-    "summary": "Audi are eighth on 29 points from 23 rounds with no wins or podiums. Bortoleto lead their pair on 15 points just ahead of Hülkenberg's 14. Last race Hülkenberg finished twelfth while Bortoleto retired from sixteenth on the grid, both without points.",
-    "lastRace": "At the Abu Dhabi Grand Prix Hülkenberg finished twelfth from twelfth on the grid for no points, and Bortoleto retired from sixteenth on the grid also without points.",
+    "summary": "Audi are eighth with 29 points from 23 rounds and no wins or podiums. Bortoleto leads the pair on 15, just ahead of Hülkenberg on 14.",
+    "lastRace": "Hülkenberg finished twelfth from twelfth for no points, while Bortoleto retired having started sixteenth in the Abu Dhabi Grand Prix.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z",
+   "publishedAt": "2026-12-11T00:35:47Z",
    "lastRace": {
     "name": "Abu Dhabi Grand Prix",
     "round": 23,
@@ -476,11 +476,11 @@
     ]
    },
    "review": {
-    "summary": "Williams are ninth on 16 points from 23 rounds with no wins or podiums. Sainz lead their drivers on 11 points ahead of Albon's 5. Last race both were lapped, Sainz fourteenth and Albon seventeenth, without scoring.",
-    "lastRace": "At the Abu Dhabi Grand Prix both cars were lapped, Sainz fourteenth from fifteenth on the grid and Albon seventeenth from seventeenth, neither scoring a point.",
+    "summary": "Williams are ninth with 16 points from 23 rounds and no wins or podiums. Sainz leads the pair on 11, ahead of Albon on five.",
+    "lastRace": "Both drivers were lapped as they finished fourteenth and seventeenth from fifteenth and seventeenth on the grid in the Abu Dhabi Grand Prix, scoring no points.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z",
+   "publishedAt": "2026-12-11T00:35:47Z",
    "lastRace": {
     "name": "Abu Dhabi Grand Prix",
     "round": 23,
@@ -530,11 +530,11 @@
     ]
    },
    "review": {
-    "summary": "Aston Martin are tenth on 7 points from 23 rounds with no wins or podiums. Alonso lead their pair on 7 points ahead of Stroll's 0. Last race both were lapped, Alonso sixteenth and Stroll eighteenth, without scoring.",
-    "lastRace": "At the Abu Dhabi Grand Prix Alonso was lapped in sixteenth from nineteenth on the grid and Stroll eighteenth from twentieth, neither taking a point.",
+    "summary": "Aston Martin are tenth with 7 points from 23 rounds and no wins or podiums. Alonso leads the pair on 7, ahead of Stroll on none.",
+    "lastRace": "Both drivers were lapped as they finished sixteenth and eighteenth from nineteenth and twentieth on the grid in the Abu Dhabi Grand Prix, scoring no points.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z",
+   "publishedAt": "2026-12-11T00:35:47Z",
    "lastRace": {
     "name": "Abu Dhabi Grand Prix",
     "round": 23,
@@ -584,11 +584,11 @@
     ]
    },
    "review": {
-    "summary": "Cadillac are eleventh on zero points from 23 rounds with no wins or podiums. Both drivers have failed to score, Bottas twenty-third and Pérez twenty-fourth. Last race Pérez was lapped in nineteenth while Bottas retired from twenty-first on the grid.",
-    "lastRace": "At the Abu Dhabi Grand Prix Pérez was lapped in nineteenth from twenty-second on the grid, and Bottas retired from twenty-first on the grid, neither scoring a point.",
+    "summary": "Cadillac are eleventh with no points from 23 rounds and no wins or podiums. Both Bottas and Pérez remain on zero in the drivers' standings.",
+    "lastRace": "Pérez completed the race nineteenth, lapped, from twenty-second for no points, while Bottas retired having started twenty-first in the Abu Dhabi Grand Prix.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z",
+   "publishedAt": "2026-12-11T00:35:47Z",
    "lastRace": {
     "name": "Abu Dhabi Grand Prix",
     "round": 23,
@@ -638,11 +638,11 @@
     ]
    },
    "review": {
-    "summary": "Jaguar TCS Racing top the championship table with 288 points and no wins or podiums so far. Mitch Evans leads their charge from third on 160 points, while António Félix Da Costa sits sixth on 128, leaving a clear gap between the two cars.",
+    "summary": "Jaguar TCS Racing lead the championship on 288 points, a comfortable margin over the rest. Mitch Evans anchors their tally in third overall with 160, while António Félix Da Costa adds 128 from sixth. With no wins or podiums logged yet, this season has been built on steady point-scoring rather than headlines.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z"
+   "publishedAt": "2026-12-11T00:35:47Z"
   },
   {
    "id": "formulae-porsche-formula-e-team",
@@ -671,11 +671,11 @@
     ]
    },
    "review": {
-    "summary": "Porsche Formula E Team sit second with 271 points and no wins or podiums yet. Pascal Wehrlein is their lead driver, top of the individual standings on 169, while Nico Müller trails in ninth with 102, a notable spread between the pair.",
+    "summary": "Porsche sit second on 271 points, still within striking distance of the leaders. Pascal Wehrlein has been their chief scorer, top of the drivers' standings on 169, while Nico Müller contributes 102 from ninth. The split between them is wider than at the front, but Wehrlein's consistency keeps Porsche in the title mix.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z"
+   "publishedAt": "2026-12-11T00:35:47Z"
   },
   {
    "id": "formulae-mahindra-racing",
@@ -704,11 +704,11 @@
     ]
    },
    "review": {
-    "summary": "Mahindra Racing are third with 252 points and no wins or podiums this season. Edoardo Mortara heads their lineup from fifth on 137 points, with Nyck De Vries just behind in seventh on 115, keeping the two cars close together.",
+    "summary": "Mahindra hold third on 252 points, a clear gap behind the top two. Edoardo Mortara leads their pair from fifth with 137, and Nyck De Vries is close behind in seventh on 115. Their drivers are tightly bunched, giving Mahindra a balanced contribution rather than leaning on one name.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z"
+   "publishedAt": "2026-12-11T00:35:47Z"
   },
   {
    "id": "formulae-andretti-formula-e",
@@ -737,11 +737,11 @@
     ]
    },
    "review": {
-    "summary": "Andretti Formula E stand fourth with 229 points and no wins or podiums yet. Jake Dennis is their frontrunner, second on 164 points, while Felipe Drugovich sits much further back in fourteenth with just 65, a wide gap between the two drivers.",
+    "summary": "Andretti sit fourth on 229 points. Jake Dennis is their standout, second among all drivers on 164, doing much of the scoring. Felipe Drugovich trails well back in fourteenth with 65, so Andretti's tally rests heavily on one driver while their teammate has yet to make a comparable impact.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z"
+   "publishedAt": "2026-12-11T00:35:47Z"
   },
   {
    "id": "formulae-citroën-racing",
@@ -770,11 +770,11 @@
     ]
    },
    "review": {
-    "summary": "Citroën Racing are fifth with 182 points and no wins or podiums so far. Nick Cassidy leads their effort from eighth on 114 points, while Jean-Éric Vergne trails in twelfth with 68, leaving a steady margin between the pair.",
+    "summary": "Citroën are fifth on 182 points. Nick Cassidy heads their lineup from eighth with 114, doing the bulk of the work, while Jean-Éric Vergne adds 68 from twelfth. The gap between them is noticeable, leaving Citroën to lean on Cassidy for most of their point haul.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z"
+   "publishedAt": "2026-12-11T00:35:47Z"
   },
   {
    "id": "formulae-nissan-formula-e-team",
@@ -803,11 +803,11 @@
     ]
    },
    "review": {
-    "summary": "Nissan Formula E Team sit sixth with 157 points and no wins or podiums yet. Oliver Rowland is their lead driver, fourth on 137 points, while Norman Nato sits well behind in nineteenth with just 20, a large gap between the two cars.",
+    "summary": "Nissan are sixth on 157 points. Oliver Rowland has been their main threat, fourth overall with 137, while Norman Nato sits far back in nineteenth on just 20. The split is stark: Nissan's standing rests almost entirely on Rowland's scoring.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z"
+   "publishedAt": "2026-12-11T00:35:47Z"
   },
   {
    "id": "formulae-envision-racing",
@@ -836,11 +836,11 @@
     ]
    },
    "review": {
-    "summary": "Envision Racing are seventh with 152 points and no wins or podiums this season. Sébastien Buemi heads their lineup from tenth on 97 points, with Joel Eriksson trailing in sixteenth on 55, keeping a modest spread between the pair.",
+    "summary": "Envision are seventh on 152 points. Sébastien Buemi leads their pair from tenth with 97, while Joel Eriksson adds 55 from sixteenth. Their drivers are spread across the field, with Buemi doing most of the scoring but Eriksson still contributing a meaningful share.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z"
+   "publishedAt": "2026-12-11T00:35:47Z"
   },
   {
    "id": "formulae-cupra-kiro",
@@ -869,11 +869,11 @@
     ]
    },
    "review": {
-    "summary": "Cupra Kiro stand eighth with 128 points and no wins or podiums yet. Josep Maria Martí leads their effort from thirteenth on 66 points, while Dan Ticktum sits just behind in fifteenth on 62, the two cars closely matched.",
+    "summary": "Cupra Kiro are eighth on 128 points. Josep Maria Martí edges ahead in thirteenth with 66, his Dan Ticktum close behind in sixteenth on 62. The two are close together, giving Cupra a balanced pair rather than a clear number one.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z"
+   "publishedAt": "2026-12-11T00:35:47Z"
   },
   {
    "id": "formulae-ds-penske",
@@ -902,11 +902,11 @@
     ]
    },
    "review": {
-    "summary": "DS Penske are ninth with 91 points and no wins or podiums so far. Taylor Barnard is their lead driver, eleventh on 68 points, while Maximilian Günther trails in eighteenth with just 23, a wide gap between the two cars.",
+    "summary": "DS Penske are ninth on 91 points. Taylor Barnard leads from eleventh with 68, doing the majority of the scoring, while Maximilian Günther adds just 23 from eighteenth. The gap between them is wide, leaving DS Penske reliant on Barnard for their point haul.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z"
+   "publishedAt": "2026-12-11T00:35:47Z"
   },
   {
    "id": "formulae-lola-yamaha-abt-formula-e-team",
@@ -935,11 +935,11 @@
     ]
    },
    "review": {
-    "summary": "Lola Yamaha ABT Formula E Team sit last with 35 points and no wins or podiums this season. Lucas Di Grassi heads their lineup from seventeenth on 32 points, while Zane Maloney trails in twentieth with just 3.",
+    "summary": "Lola Yamaha ABT are tenth and last on 35 points. Lucas Di Grassi does almost all the work from seventeenth with 32, while Zane Maloney has managed just 3 from twentieth. The split is extreme, reflecting a difficult season at the back of the field.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z"
+   "publishedAt": "2026-12-11T00:35:47Z"
   }
  ],
  "drivers": [
@@ -958,10 +958,10 @@
     "podiums": 18
    },
    "review": {
-    "summary": "Leading the championship on 442 points after 23 rounds, with ten wins and eighteen podiums. Teammate George Russell sits further back on 294 points, three wins and nine podiums. In the Abu Dhabi Grand Prix Antonelli finished third from second on the grid, taking 15 points.",
+    "summary": "Leads the championship with 442 points from 23 rounds, ten wins and eighteen podiums. Well clear of teammate George Russell at the top of Mercedes, he closed the season's final race on the podium in Abu Dhabi, starting second and finishing third for fifteen points.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z",
+   "publishedAt": "2026-12-11T00:35:47Z",
    "lastRace": {
     "name": "Abu Dhabi Grand Prix",
     "position": 3,
@@ -986,10 +986,10 @@
     "podiums": 9
    },
    "review": {
-    "summary": "Third in the standings with 294 points after 23 rounds, three wins and nine podiums. Teammate Andrea Kimi Antonelli leads that pair and the championship overall. In Abu Dhabi Russell finished fourth from third on the grid, scoring 12 points.",
+    "summary": "Third in the standings with 294 points from 23 rounds and three wins, nine podiums. Behind teammate Andrea Kimi Antonelli at the front of Mercedes, he finished fourth in Abu Dhabi off the third row for twelve points.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z",
+   "publishedAt": "2026-12-11T00:35:47Z",
    "lastRace": {
     "name": "Abu Dhabi Grand Prix",
     "position": 4,
@@ -1014,10 +1014,10 @@
     "podiums": 7
    },
    "review": {
-    "summary": "Fifth in the standings with 283 points after 23 rounds, one win and seven podiums, just ahead of teammate Charles Leclerc. In Abu Dhabi Hamilton finished sixth from sixth on the grid, taking 8 points.",
+    "summary": "Fifth with 283 points from 23 rounds and one win, seven podiums for Ferrari. Slightly ahead of teammate Charles Leclerc, he finished sixth in the season finale in Abu Dhabi, starting sixth for eight points.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z",
+   "publishedAt": "2026-12-11T00:35:47Z",
    "lastRace": {
     "name": "Abu Dhabi Grand Prix",
     "position": 6,
@@ -1042,10 +1042,10 @@
     "podiums": 6
    },
    "review": {
-    "summary": "Sixth in the standings with 262 points after 23 rounds, one win and six podiums, behind teammate Lewis Hamilton. In Abu Dhabi Leclerc finished seventh from eighth on the grid, scoring 6 points.",
+    "summary": "Sixth with 262 points from 23 rounds and one win, six podiums for Ferrari. Just behind teammate Lewis Hamilton, he finished seventh in Abu Dhabi off the eighth row for six points.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z",
+   "publishedAt": "2026-12-11T00:35:47Z",
    "lastRace": {
     "name": "Abu Dhabi Grand Prix",
     "position": 7,
@@ -1070,10 +1070,10 @@
     "podiums": 14
    },
    "review": {
-    "summary": "Second in the championship with 341 points after 23 rounds, five wins and fourteen podiums. In Abu Dhabi he won from fourth on the grid, taking 25 points. Red Bull team mates Isack Hadjar and Liam Lawson both trail well behind him.",
+    "summary": "Second with 341 points from 23 rounds, five wins and fourteen podiums for Red Bull. He took the final race in Abu Dhabi, climbing from fourth on the grid to win and claim the full twenty-five points.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z",
+   "publishedAt": "2026-12-11T00:35:47Z",
    "lastRace": {
     "name": "Abu Dhabi Grand Prix",
     "position": 1,
@@ -1098,10 +1098,10 @@
     "podiums": 3
    },
    "review": {
-    "summary": "Eighth in the standings with 130 points after 23 rounds, no wins but three podiums. Teammate Max Verstappen leads the Red Bull line-up strongly. In Abu Dhabi Hadjar finished eighth from pole position, scoring 4 points.",
+    "summary": "Eighth with 130 points from 23 rounds and three podiums but no wins for Red Bull. He started the season finale on pole in Abu Dhabi yet finished eighth off the front row for four points.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z",
+   "publishedAt": "2026-12-11T00:35:47Z",
    "lastRace": {
     "name": "Abu Dhabi Grand Prix",
     "position": 8,
@@ -1126,10 +1126,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Ninth in the standings with 91 points after 23 rounds, without a win or podium. Teammates Max Verstappen and Isack Hadjar both outscore him. No race line was supplied for his most recent outing.",
+    "summary": "Ninth with 91 points from 23 rounds for Red Bull. No wins and no podiums this season, leaving him behind both teammates Max Verstappen and Isack Hadjar in the standings.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z"
+   "publishedAt": "2026-12-11T00:35:47Z"
   },
   {
    "channelID": "f1",
@@ -1146,10 +1146,10 @@
     "podiums": 7
    },
    "review": {
-    "summary": "Fourth in the standings with 284 points after 23 rounds, three wins and seven podiums. In Abu Dhabi he finished fifth from seventh on the grid, scoring 10 points.",
+    "summary": "Fourth with 284 points from 23 rounds and three wins, seven podiums for McLaren. He finished fifth in the season finale in Abu Dhabi off the seventh row for ten points.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z",
+   "publishedAt": "2026-12-11T00:35:47Z",
    "lastRace": {
     "name": "Abu Dhabi Grand Prix",
     "position": 5,
@@ -1174,10 +1174,10 @@
     "podiums": 5
    },
    "review": {
-    "summary": "Seventh in the standings with 200 points from 23 rounds and five podiums, though without a win. His most recent race was a strong second place at Abu Dhabi, starting fifth and finishing to claim 18 more points.",
+    "summary": "Seventh on the championship standings with 200 points after 23 rounds, Piastri has yet to win but has reached five podiums. At the Abu Dhabi Grand Prix he started fifth and finished second, scoring 18 points.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z",
+   "publishedAt": "2026-12-11T00:35:47Z",
    "lastRace": {
     "name": "Abu Dhabi Grand Prix",
     "position": 2,
@@ -1202,10 +1202,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Eleventh with 38 points from 23 rounds and no wins or podiums. His most recent race was a retirement at Abu Dhabi, starting ninth and taking nothing. That leaves him well clear of team-mate Yuki Tsunoda in the standings.",
+    "summary": "Eleventh in the standings with 38 points after 23 rounds, no wins and no podiums. He is ahead of team-mate Yuki Tsunoda; at the Abu Dhabi Grand Prix Lindblad started ninth but retired without scoring.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z",
+   "publishedAt": "2026-12-11T00:35:47Z",
    "lastRace": {
     "name": "Abu Dhabi Grand Prix",
     "position": null,
@@ -1230,10 +1230,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Twentieth with just one point after 23 rounds and no wins or podiums. With no recent race result to cite, he sits well behind team-mate Arvid Lindblad in the championship.",
+    "summary": "Twentieth on the championship standings with just 1 point after 23 rounds, no wins and no podiums. He trails team-mate Yuki Tsunoda.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z"
+   "publishedAt": "2026-12-11T00:35:47Z"
   },
   {
    "channelID": "f1",
@@ -1250,10 +1250,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Tenth with 54 points after 23 rounds and no podiums or wins. His last race was a ninth-place finish at Abu Dhabi from eleventh on the grid, scoring two points. He stays ahead of team-mate Franco Colapinto.",
+    "summary": "Tenth in the standings with 54 points after 23 rounds, no wins and no podiums. At the Abu Dhabi Grand Prix he started eleventh and finished ninth, scoring 2 points, ahead of team-mate Franco Colapinto.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z",
+   "publishedAt": "2026-12-11T00:35:47Z",
    "lastRace": {
     "name": "Abu Dhabi Grand Prix",
     "position": 9,
@@ -1278,10 +1278,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Twelfth with 35 points after 23 rounds and no wins or podiums. His most recent race was an eleventh-place finish at Abu Dhabi, starting thirteenth and taking nothing. He sits behind team-mate Pierre Gasly in the standings.",
+    "summary": "Twelfth in the standings with 35 points after 23 rounds, no wins and no podiums. At the Abu Dhabi Grand Prix he started thirteenth and finished eleventh but scored no points, behind team-mate Pierre Gasly.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z",
+   "publishedAt": "2026-12-11T00:35:47Z",
    "lastRace": {
     "name": "Abu Dhabi Grand Prix",
     "position": 11,
@@ -1306,10 +1306,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Trteenth with 24 points after 23 rounds and no wins or podiums. His last race was a tenth-place finish at Abu Dhabi from fourteenth on the grid, taking one point. He leads team-mates Esteban Ocon and Ryo Hirakawa.",
+    "summary": "Thirteenth on the championship standings with 24 points after 23 rounds, no wins and no podiums. At the Abu Dhabi Grand Prix Bearman started fourteenth and finished tenth, scoring 1 point.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z",
+   "publishedAt": "2026-12-11T00:35:47Z",
    "lastRace": {
     "name": "Abu Dhabi Grand Prix",
     "position": 10,
@@ -1334,10 +1334,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Seventeenth with 7 points after 23 rounds and no wins or podiums. With no recent race result to draw on, he sits well behind team-mate Oliver Bearman but ahead of Ryo Hirakawa.",
+    "summary": "Seventeenth in the standings with 7 points after 23 rounds, no wins and no podiums. He trails team-mate Oliver Bearman.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z"
+   "publishedAt": "2026-12-11T00:35:47Z"
   },
   {
    "channelID": "f1",
@@ -1354,10 +1354,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Twenty-first with a single point after 23 rounds and no wins or podiums. Without a recent race result, he trails both team-mate Oliver Bearman and Esteban Ocon.",
+    "summary": "Twenty-first on the championship standings with just 1 point after 23 rounds, no wins and no podiums. He trails team-mates Oliver Bearman and Esteban Ocon.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z"
+   "publishedAt": "2026-12-11T00:35:47Z"
   },
   {
    "channelID": "f1",
@@ -1374,10 +1374,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Camara has had a difficult season, sitting last in the championship with zero points from 23 rounds and no wins or podiums. In Abu Dhabi he started 18th and finished 15th, though he was lapped on the lead lap.",
+    "summary": "Camara has endured a scoreless campaign across 23 rounds, sitting bottom of the standings with zero points and no wins or podiums. In Abu Dhabi he started from 18th on the grid and finished 15th but was lapped, adding nothing to his total.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z",
+   "publishedAt": "2026-12-11T00:35:47Z",
    "lastRace": {
     "name": "Abu Dhabi Grand Prix",
     "position": 15,
@@ -1402,10 +1402,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Bortoleto is 14th with 15 points from 23 rounds, ahead of team-mate Nico Hülkenberg in the standings but with no wins or podiums. He retired from the Abu Dhabi Grand Prix having started 16th.",
+    "summary": "Bortoleto has been Audi's higher-placed driver this season with 15 points from 23 rounds, though without a win or podium. His teammate Hülkenberg sits just behind on 14. In Abu Dhabi he started 16th but retired before finishing.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z",
+   "publishedAt": "2026-12-11T00:35:47Z",
    "lastRace": {
     "name": "Abu Dhabi Grand Prix",
     "position": null,
@@ -1430,10 +1430,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Hülkenberg sits 15th with 14 points after 23 rounds, just behind team-mate Gabriel Bortoleto and without any wins or podiums. He finished 12th in Abu Dhabi from a 12th-place grid slot.",
+    "summary": "Hülkenberg has been Audi's second driver with 14 points from 23 rounds and no wins or podiums, teammate Bortoleto ahead by a single point. In Abu Dhabi he started and finished 12th on the grid but scored no points.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z",
+   "publishedAt": "2026-12-11T00:35:47Z",
    "lastRace": {
     "name": "Abu Dhabi Grand Prix",
     "position": 12,
@@ -1458,10 +1458,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Sainz is 16th with 11 points from 23 rounds, ahead of team-mate Alexander Albon but with no wins or podiums. He was lapped in Abu Dhabi, finishing 14th after starting 15th.",
+    "summary": "Sainz has been Williams' better-placed driver with 11 points from 23 rounds and no wins or podiums, ahead of teammate Albon by six points. In Abu Dhabi he started 15th, finished 14th but was lapped, adding nothing.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z",
+   "publishedAt": "2026-12-11T00:35:47Z",
    "lastRace": {
     "name": "Abu Dhabi Grand Prix",
     "position": 14,
@@ -1486,10 +1486,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Albon is 19th with 5 points from 23 rounds, behind team-mate Carlos Sainz and without any wins or podiums. He was lapped in Abu Dhabi, starting and finishing 17th.",
+    "summary": "Albon has had a quiet season with 5 points from 23 rounds and no wins or podiums, well behind teammate Sainz's 11. In Abu Dhabi he started 17th and finished 17th but was lapped, scoring nothing.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z",
+   "publishedAt": "2026-12-11T00:35:47Z",
    "lastRace": {
     "name": "Abu Dhabi Grand Prix",
     "position": 17,
@@ -1514,10 +1514,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Alonso is 18th with 7 points from 23 rounds, ahead of team-mate Lance Stroll but with no wins or podiums. He gained three places in Abu Dhabi, starting 19th and finishing 16th, though he was lapped.",
+    "summary": "Alonso has been Aston Martin's better driver with 7 points from 23 rounds and no wins or podiums, ahead of teammate Stroll who is scoreless. In Abu Dhabi he started 19th, finished 16th but was lapped.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z",
+   "publishedAt": "2026-12-11T00:35:47Z",
    "lastRace": {
     "name": "Abu Dhabi Grand Prix",
     "position": 16,
@@ -1542,10 +1542,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Stroll is 22nd with zero points from 23 rounds, behind team-mate Fernando Alonso and without any wins or podiums. He started 20th in Abu Dhabi and finished 18th, on the lead lap but lapped.",
+    "summary": "Stroll has gone through the season without a single point from 23 rounds, sitting bottom of the standings with no wins or podiums and behind teammate Alonso's seven. In Abu Dhabi he started 20th and finished 18th but was lapped.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z",
+   "publishedAt": "2026-12-11T00:35:47Z",
    "lastRace": {
     "name": "Abu Dhabi Grand Prix",
     "position": 18,
@@ -1570,10 +1570,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Bottas is 23rd with zero points from 23 rounds, behind team-mate Sergio Pérez and without any wins or podiums. He retired from the Abu Dhabi Grand Prix after starting 21st.",
+    "summary": "Bottas has had a scoreless season across 23 rounds with zero points and no wins or podiums. In Abu Dhabi he started from 21st on the grid but retired before finishing, adding nothing to his total.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z",
+   "publishedAt": "2026-12-11T00:35:47Z",
    "lastRace": {
     "name": "Abu Dhabi Grand Prix",
     "position": null,
@@ -1598,10 +1598,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Sergio Pérez sits 24th in the championship with zero points across 23 rounds. He has taken no wins and no podiums this season. His most recent race was the Abu Dhabi Grand Prix, where he started 22nd on the grid and finished 19th before being lapped.",
+    "summary": "Pérez's season with Cadillac has been scoreless across 23 rounds, sitting 24th in the standings with zero points, zero wins and no podiums. His finale at the Abu Dhabi Grand Prix ended in a lapped retirement, finishing 19th from a 22nd-place grid start and adding nothing to his tally.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z",
+   "publishedAt": "2026-12-11T00:35:47Z",
    "lastRace": {
     "name": "Abu Dhabi Grand Prix",
     "position": 19,
@@ -1626,10 +1626,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Mitch Evans leads the Jaguar TCS Racing charge, third on 160 points with no wins or podiums so far this season. He holds a comfortable 32-point advantage over team-mate António Félix Da Costa, who sits sixth.",
+    "summary": "Third in the standings with 160 points, Evans has yet to win or reach a podium this season. He leads his Jaguar TCS Racing team-mate António Félix Da Costa by 32 points.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z"
+   "publishedAt": "2026-12-11T00:35:47Z"
   },
   {
    "channelID": "formulae",
@@ -1646,10 +1646,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "António Félix Da Costa is sixth on 128 points for Jaguar TCS Racing, with no wins or podiums this season. He trails team-mate Mitch Evans by 32 points.",
+    "summary": "Sixth on 128 points, with no wins or podiums so far. Evans, his Jaguar TCS Racing team-mate, holds a 32-point advantage over him in the standings.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z"
+   "publishedAt": "2026-12-11T00:35:47Z"
   },
   {
    "channelID": "formulae",
@@ -1666,10 +1666,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Pascal Wehrlein tops the standings on 169 points and leads the Porsche Formula E Team, though he has yet to win a race or reach a podium. He holds a 67-point edge over team-mate Nico Müller in ninth.",
+    "summary": "Top of the championship with 169 points and leading Porsche Formula E Team's pairings. He has yet to win or reach a podium this season, holding a 67-point lead over team-mate Nico Müller.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z"
+   "publishedAt": "2026-12-11T00:35:47Z"
   },
   {
    "channelID": "formulae",
@@ -1686,10 +1686,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Nico Müller is ninth on 102 points for Porsche Formula E Team, with no wins or podiums this season. He trails team-mate Pascal Wehrlein by 67 points, the pair clearly separated in the standings.",
+    "summary": "Ninth on 102 points with no wins or podiums so far. Team-mate Pascal Wehrlein leads the Porsche Formula E Team pairings by 67 points.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z"
+   "publishedAt": "2026-12-11T00:35:47Z"
   },
   {
    "channelID": "formulae",
@@ -1706,10 +1706,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Edoardo Mortara sits fifth on 137 points for Mahindra Racing, without a win or podium so far. He leads team-mate Nyck De Vries by 22 points, who is seventh.",
+    "summary": "Fifth on 137 points, yet to win or reach a podium. He edges out Mahindra Racing team-mate Nyck De Vries by 22 points in the standings.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z"
+   "publishedAt": "2026-12-11T00:35:47Z"
   },
   {
    "channelID": "formulae",
@@ -1726,10 +1726,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Nyck De Vries is seventh on 115 points for Mahindra Racing, with no wins or podiums this season. He trails team-mate Edoardo Mortara by 22 points.",
+    "summary": "Seventh on 115 points with no wins or podiums so far. Team-mate Edoardo Mortara leads the Mahindra Racing pairings by 22 points.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z"
+   "publishedAt": "2026-12-11T00:35:47Z"
   },
   {
    "channelID": "formulae",
@@ -1746,10 +1746,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Jake Dennis is second on 164 points for Andretti Formula E, still without a win or podium. He holds a 99-point lead over team-mate Felipe Drugovich in fourteenth.",
+    "summary": "Second on 164 points, yet to win or reach a podium. He leads Andretti Formula E team-mate Felipe Drugovich by 99 points in the standings.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z"
+   "publishedAt": "2026-12-11T00:35:47Z"
   },
   {
    "channelID": "formulae",
@@ -1766,10 +1766,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Felipe Drugovich is fourteenth on 65 points for Andretti Formula E, with no wins or podiums this season. He trails team-mate Jake Dennis by 99 points, a clear gap between the pair.",
+    "summary": "Fourteenth on 65 points with no wins or podiums so far. Team-mate Jake Dennis leads the Andretti Formula E pairings by 99 points.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z"
+   "publishedAt": "2026-12-11T00:35:47Z"
   },
   {
    "channelID": "formulae",
@@ -1786,10 +1786,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Nick Cassidy sits eighth with 114 points, ahead of team-mate Jean-Éric Vergne. There have been no wins or podiums so far this season.",
+    "summary": "Nick Cassidy sits eighth in the Formula E standings with 114 points from a winless season so far. He holds a comfortable margin over team-mate Jean-Éric Vergne and has yet to reach a podium.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z"
+   "publishedAt": "2026-12-11T00:35:47Z"
   },
   {
    "channelID": "formulae",
@@ -1806,10 +1806,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Jean-Éric Vergne is twelfth with 68 points, behind team-mate Nick Cassidy. No wins or podiums have come his way yet.",
+    "summary": "Jean-Éric Vergne is twelfth in the standings with 68 points and no wins or podiums this season. He trails team-mate Nick Cassidy by 46 points.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z"
+   "publishedAt": "2026-12-11T00:35:47Z"
   },
   {
    "channelID": "formulae",
@@ -1826,10 +1826,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Oliver Rowland is fourth with 137 points, well clear of team-mate Norman Nato. There have been no wins or podiums this season.",
+    "summary": "Oliver Rowland is fourth in the Formula E standings with 137 points and no wins yet. He leads team-mate Norman Nato comfortably and has not stood on a podium.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z"
+   "publishedAt": "2026-12-11T00:35:47Z"
   },
   {
    "channelID": "formulae",
@@ -1846,10 +1846,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Norman Nato sits nineteenth with just 20 points, far behind team-mate Oliver Rowland. No wins or podiums so far this term.",
+    "summary": "Norman Nato sits nineteenth in the standings with just 20 points and no wins or podiums. He trails team-mate Oliver Rowland by a wide margin.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z"
+   "publishedAt": "2026-12-11T00:35:47Z"
   },
   {
    "channelID": "formulae",
@@ -1866,10 +1866,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Sébastien Buemi is tenth with 97 points, ahead of team-mate Joel Eriksson. There have been no wins or podiums yet.",
+    "summary": "Sébastien Buemi is tenth in the standings with 97 points and no wins or podiums. He holds a clear advantage over team-mate Joel Eriksson.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z"
+   "publishedAt": "2026-12-11T00:35:47Z"
   },
   {
    "channelID": "formulae",
@@ -1886,10 +1886,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Joel Eriksson sits sixteenth with 55 points, behind team-mate Sébastien Buemi. No wins or podiums have come his way this season.",
+    "summary": "Joel Eriksson sits sixteenth in the standings with 55 points and no wins or podiums this season. He trails team-mate Sébastien Buemi.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z"
+   "publishedAt": "2026-12-11T00:35:47Z"
   },
   {
    "channelID": "formulae",
@@ -1906,10 +1906,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Josep Maria Martí is thirteenth with 66 points, ahead of team-mate Dan Ticktum. There have been no wins or podiums so far.",
+    "summary": "Josep Maria Martí is thirteenth in the standings with 66 points and no wins or podiums. He holds a narrow edge over team-mate Dan Ticktum.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z"
+   "publishedAt": "2026-12-11T00:35:47Z"
   },
   {
    "channelID": "formulae",
@@ -1926,10 +1926,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Dan Ticktum sits fifteenth with 62 points, just behind team-mate Josep Maria Martí. No wins or podiums have come his way yet.",
+    "summary": "Dan Ticktum sits fifteenth in the standings with 62 points and no wins or podiums. He trails team-mate Josep Maria Martí by just four points.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z"
+   "publishedAt": "2026-12-11T00:35:47Z"
   },
   {
    "channelID": "formulae",
@@ -1946,10 +1946,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Barnard sits 11th in the standings with 68 points and no wins or podiums. He leads his DS Penske team-mate Maximilian Günther comfortably, holding close to three times his points total through the season so far.",
+    "summary": "Taylor Barnard is 11th in the standings with 68 points, no wins and no podiums. He holds a comfortable lead over DS Penske team-mate Maximilian Günther, who sits 18th on 23 points.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z"
+   "publishedAt": "2026-12-11T00:35:47Z"
   },
   {
    "channelID": "formulae",
@@ -1966,10 +1966,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Günther is 18th on the standings with 23 points and no wins or podiums. He trails team-mate Taylor Barnard, who holds nearly three times his points tally for DS Penske through the season.",
+    "summary": "Maximilian Günther is 18th in the standings with 23 points, no wins and no podiums. He trails DS Penske team-mate Taylor Barnard, who leads the pairing at 11th on 68 points.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z"
+   "publishedAt": "2026-12-11T00:35:47Z"
   },
   {
    "channelID": "formulae",
@@ -1986,10 +1986,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Di Grassi sits 17th in the championship with 32 points and no wins or podiums. He leads Lola Yamaha ABT team-mate Zane Maloney by a wide margin, holding more than ten times his points so far.",
+    "summary": "Lucas Di Grassi is 17th in the standings with 32 points, no wins and no podiums. He is ahead of team-mate Zane Maloney at 20th on 3 points for Lola Yamaha ABT.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z"
+   "publishedAt": "2026-12-11T00:35:47Z"
   },
   {
    "channelID": "formulae",
@@ -2006,10 +2006,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Maloney is 20th in the standings with just 3 points and no wins or podiums. He trails team-mate Lucas Di Grassi comfortably, holding well under a tenth of his points tally for Lola Yamaha ABT.",
+    "summary": "Zane Maloney is 20th in the standings with just 3 points, no wins and no podiums. He trails team-mate Lucas Di Grassi, who sits 17th on 32 points for Lola Yamaha ABT.",
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z"
+   "publishedAt": "2026-12-11T00:35:47Z"
   }
  ],
  "races": [
@@ -2037,15 +2037,16 @@
    ],
    "classified": 19,
    "review": {
-    "summary": "Max Verstappen (Red Bull) won the Abu Dhabi Grand Prix from fourth on the grid, taking fastest lap, with Oscar Piastri (McLaren) second plus 1.672s behind and Andrea Kimi Antonelli (Mercedes) third. The classification shows a front-row start that did not pay off for Isack Hadjar, who began on pole for Red Bull but faded to eighth, while the Mercedes pair finished third and fourth.",
+    "summary": "Max Verstappen won from fourth on the grid and took the fastest lap, beating Oscar Piastri by 1.672 seconds; Andrea Kimi Antonelli was third, with George Russell fourth for Mercedes. Red Bull's Isack Hadjar started first but faded to eighth. Three cars retired without finishing.",
     "highlights": [
-     "Max Verstappen won the Abu Dhabi Grand Prix from fourth on the grid and took fastest lap.",
-     "Oliver Bearman made the biggest climb, moving from fourteenth on the grid to finish tenth for a point.",
-     "Gabriel Bortoleto, Valtteri Bottas and Arvid Lindblad all retired without completing the race."
+     "Verstappen won from fourth on the grid and took the fastest lap in the Abu Dhabi Grand Prix.",
+     "Bearman climbed from fourteenth on the grid to finish tenth for a point.",
+     "Hadjar started first but fell back to eighth.",
+     "Bortoleto, Bottas and Lindblad retired without finishing."
     ],
     "writer": "own server"
    },
-   "publishedAt": "2026-12-09T22:43:34Z"
+   "publishedAt": "2026-12-11T00:35:47Z"
   }
  ]
 }
