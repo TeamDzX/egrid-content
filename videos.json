@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-09T22:29:13Z",
+  "generatedAt": "2026-12-11T00:14:11Z",
   "channels": [
     {
       "channelID": "f1",
@@ -8,6 +8,17 @@
       "source": "the F1 teams and the FIA",
       "sourceURL": null,
       "videos": [
+        {
+          "id": "fbwA031DWGw",
+          "title": "Jonathan Wheatley joins Aston Martin Aramco as Team Principal",
+          "publishedAt": "2026-12-10T16:30:02Z",
+          "duration": "6:16",
+          "seconds": 376,
+          "thumbnail": "https://i.ytimg.com/vi/fbwA031DWGw/maxresdefault.jpg",
+          "source": "Aston Martin Aramco F1 Team",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
         {
           "id": "UE0Fgn7JloA",
           "title": "The Ultimate Carbono Gift Giving Guide",
@@ -411,17 +422,6 @@
           "duration": "5:51",
           "seconds": 351,
           "thumbnail": "https://i.ytimg.com/vi/Th9BdOCYZpE/maxresdefault.jpg",
-          "source": "Cadillac Formula 1 Team",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "axdPg8WP8f4",
-          "title": "Sending It Around Sepang | Cadillac Formula 1® Team",
-          "publishedAt": "2026-10-09T20:55:15Z",
-          "duration": "5:11",
-          "seconds": 311,
-          "thumbnail": "https://i.ytimg.com/vi/axdPg8WP8f4/maxresdefault.jpg",
           "source": "Cadillac Formula 1 Team",
           "blockedRegions": [],
           "allowedRegions": []
@@ -909,17 +909,6 @@
           "duration": "27:18",
           "seconds": 1638,
           "thumbnail": "https://i.ytimg.com/vi/Yb4yUXZivtE/maxresdefault.jpg",
-          "source": "NASCAR",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "QjNqTrsrf2o",
-          "title": "NASCAR Cup Series Highlights | 2026 Las Vegas Motor Speedway",
-          "publishedAt": "2026-10-05T01:02:22Z",
-          "duration": "25:46",
-          "seconds": 1546,
-          "thumbnail": "https://i.ytimg.com/vi/QjNqTrsrf2o/maxresdefault.jpg",
           "source": "NASCAR",
           "blockedRegions": [],
           "allowedRegions": []
@@ -1467,8 +1456,41 @@
       "sourceURL": "https://www.youtube.com/channel/UC5lTEvtwu6SR3LMSmU9VZ2Q",
       "videos": [
         {
+          "id": "nohbv75UjWI",
+          "title": "WORLD #2 ZHAO XINTONG vs WORLD #121! | TAOM Shoot Out 2026",
+          "publishedAt": "2026-12-10T23:12:11Z",
+          "duration": "10:24",
+          "seconds": 624,
+          "thumbnail": "https://i.ytimg.com/vi/nohbv75UjWI/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "aIAN3f9F_UI",
+          "title": "MATCH OF THE TOURNAMENT? Daniel Womersley vs Darragh Gallagher | Taom Shoot Out 2026",
+          "publishedAt": "2026-12-10T16:23:19Z",
+          "duration": "11:21",
+          "seconds": 681,
+          "thumbnail": "https://i.ytimg.com/vi/aIAN3f9F_UI/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "8GxbUzcepjY",
+          "title": "SIMPLY RIDICULOUS ENDING! Ben Mertens vs Luo Zetao | Taom Shoot Out 2026",
+          "publishedAt": "2026-12-10T09:57:47Z",
+          "duration": "10:02",
+          "seconds": 602,
+          "thumbnail": "https://i.ytimg.com/vi/8GxbUzcepjY/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
           "id": "t02evbk2caE",
-          "title": "CAN SHE DO IT? | BAI YULU vs WORLD CHAMPION WU YIZE! | TAOM Shoot Out 2026",
+          "title": "CAN SHE DO IT? | BAI YULU vs WORLD CHAMPION WU YIZE! | Taom Shoot Out 2026",
           "publishedAt": "2026-12-09T19:43:22Z",
           "duration": "9:47",
           "seconds": 587,
@@ -1479,7 +1501,7 @@
         },
         {
           "id": "npFsma4LPYs",
-          "title": "UPSET OR AS EXPECTED? Shaun Murphy vs Oliver Sykes | Taom Snooker Shoot Out 2026",
+          "title": "UPSET OR AS EXPECTED? Shaun Murphy vs Oliver Sykes | Taom Shoot Out 2026",
           "publishedAt": "2026-12-09T17:12:56Z",
           "duration": "10:00",
           "seconds": 600,
@@ -1561,39 +1583,6 @@
           "duration": "15:31",
           "seconds": 931,
           "thumbnail": "https://i.ytimg.com/vi/eQPnyP6p3H0/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "f62vDwFmogg",
-          "title": "FLYING START! | Judd Trump vs Chang Bingyu | Leasing Options UK Championship 2026",
-          "publishedAt": "2026-12-05T14:49:18Z",
-          "duration": "8:25",
-          "seconds": 505,
-          "thumbnail": "https://i.ytimg.com/vi/f62vDwFmogg/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "oPEmmAbYzvQ",
-          "title": "DRAMA IN YORK! Mark Allen vs Zhang Anda | Leasing Options UK Championship 2026",
-          "publishedAt": "2026-12-04T23:56:07Z",
-          "duration": "14:54",
-          "seconds": 894,
-          "thumbnail": "https://i.ytimg.com/vi/oPEmmAbYzvQ/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "k_WNUoYFTSs",
-          "title": "CRUCIBLE RE-MATCH! Wu Yize vs Shaun Murphy | Leasing Options UK Championship 2026",
-          "publishedAt": "2026-12-04T22:19:59Z",
-          "duration": "16:39",
-          "seconds": 999,
-          "thumbnail": "https://i.ytimg.com/vi/k_WNUoYFTSs/maxresdefault.jpg",
           "source": "WST",
           "blockedRegions": [],
           "allowedRegions": []
@@ -2411,6 +2400,17 @@
       "channelID": "indycar",
       "name": "Sting Ray Robb",
       "videos": [
+        {
+          "id": "j4j6mXWOmpg",
+          "title": "Mailbag Q+A // The Question I Won't Answer on Camera",
+          "publishedAt": "2026-12-09T23:40:51Z",
+          "duration": "32:01",
+          "seconds": 1921,
+          "thumbnail": "https://i.ytimg.com/vi/j4j6mXWOmpg/maxresdefault.jpg",
+          "source": "Sting Ray Robb",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
         {
           "id": "lB53QGNwYU0",
           "title": "Let’s go for a rollercoaster ride at Barber Motorsports Park",
