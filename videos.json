@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-11T00:14:11Z",
+  "generatedAt": "2026-12-12T00:32:20Z",
   "channels": [
     {
       "channelID": "f1",
@@ -8,6 +8,17 @@
       "source": "the F1 teams and the FIA",
       "sourceURL": null,
       "videos": [
+        {
+          "id": "4uTG2g9R9h8",
+          "title": "James Vowles Answers Your Abu Dhabi Grand Prix Fan Questions!",
+          "publishedAt": "2026-12-11T17:00:05Z",
+          "duration": "10:50",
+          "seconds": 650,
+          "thumbnail": "https://i.ytimg.com/vi/4uTG2g9R9h8/maxresdefault.jpg",
+          "source": "Atlassian Williams F1 Team",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
         {
           "id": "fbwA031DWGw",
           "title": "Jonathan Wheatley joins Aston Martin Aramco as Team Principal",
@@ -181,17 +192,6 @@
           "seconds": 583,
           "thumbnail": "https://i.ytimg.com/vi/zuqPA6-YzVY/maxresdefault.jpg",
           "source": "Audi Revolut F1 Team",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "FEqnmiOeByE",
-          "title": "Unpacking Max Verstappen's DRAMATIC Las Vegas Grand Win! | Talking Bull",
-          "publishedAt": "2026-11-23T15:44:01Z",
-          "duration": "19:24",
-          "seconds": 1164,
-          "thumbnail": "https://i.ytimg.com/vi/FEqnmiOeByE/maxresdefault.jpg",
-          "source": "Red Bull Racing",
           "blockedRegions": [],
           "allowedRegions": []
         },
@@ -954,17 +954,6 @@
           "source": "NTT INDYCAR SERIES",
           "blockedRegions": [],
           "allowedRegions": []
-        },
-        {
-          "id": "W5tnGCcCpwI",
-          "title": "Extended Race Highlights | 2026 INDYCAR at Portland",
-          "publishedAt": "2026-08-09T23:25:37Z",
-          "duration": "20:27",
-          "seconds": 1227,
-          "thumbnail": "https://i.ytimg.com/vi/W5tnGCcCpwI/maxresdefault.jpg",
-          "source": "NTT INDYCAR SERIES",
-          "blockedRegions": [],
-          "allowedRegions": []
         }
       ],
       "externalVideos": []
@@ -1456,6 +1445,39 @@
       "sourceURL": "https://www.youtube.com/channel/UC5lTEvtwu6SR3LMSmU9VZ2Q",
       "videos": [
         {
+          "id": "jWJ3d0qKYiE",
+          "title": "THE CROWD WERE ON THEIR FEET! | Antoni Kowalski vs Oliver Brown | TAOM Shoot Out 2026",
+          "publishedAt": "2026-12-11T20:41:28Z",
+          "duration": "10:16",
+          "seconds": 616,
+          "thumbnail": "https://i.ytimg.com/vi/jWJ3d0qKYiE/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "LMAI8_lAM6Q",
+          "title": "WHAT A SHOWMAN! Mark Williams vs Brian Ochoiski | Taom Shoot Out 2026",
+          "publishedAt": "2026-12-11T17:16:39Z",
+          "duration": "8:02",
+          "seconds": 482,
+          "thumbnail": "https://i.ytimg.com/vi/LMAI8_lAM6Q/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "hz30TvtGcaw",
+          "title": "EPIC FINISH! Bai Yulu vs Mahmoud El Hareedy | Taom Shoot Out 2026",
+          "publishedAt": "2026-12-11T13:51:14Z",
+          "duration": "10:39",
+          "seconds": 639,
+          "thumbnail": "https://i.ytimg.com/vi/hz30TvtGcaw/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
           "id": "nohbv75UjWI",
           "title": "WORLD #2 ZHAO XINTONG vs WORLD #121! | TAOM Shoot Out 2026",
           "publishedAt": "2026-12-10T23:12:11Z",
@@ -1550,39 +1572,6 @@
           "duration": "19:02",
           "seconds": 1142,
           "thumbnail": "https://i.ytimg.com/vi/ZvWkdUhid7E/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "6vrCi-BUzdM",
-          "title": "SENSATIONAL FINISH! Wu Yize vs Zhang Anda | Leasing Options UK Championship 2026",
-          "publishedAt": "2026-12-05T23:28:16Z",
-          "duration": "9:55",
-          "seconds": 595,
-          "thumbnail": "https://i.ytimg.com/vi/6vrCi-BUzdM/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "0tAb7HKvMMc",
-          "title": "STUNNING OPENER! Wu Yize vs Zhang Anda | Leasing Options UK Championship 2026",
-          "publishedAt": "2026-12-05T19:37:53Z",
-          "duration": "9:33",
-          "seconds": 573,
-          "thumbnail": "https://i.ytimg.com/vi/0tAb7HKvMMc/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "eQPnyP6p3H0",
-          "title": "BOX OFFICE BATTLE! Judd Trump vs Chang Bingyu | LeasingOptions UK Championship 2026",
-          "publishedAt": "2026-12-05T17:29:40Z",
-          "duration": "15:31",
-          "seconds": 931,
-          "thumbnail": "https://i.ytimg.com/vi/eQPnyP6p3H0/maxresdefault.jpg",
           "source": "WST",
           "blockedRegions": [],
           "allowedRegions": []
