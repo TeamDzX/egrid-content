@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-12T23:08:16Z",
+  "generatedAt": "2026-12-13T22:53:04Z",
   "channels": [
     {
       "channelID": "f1",
@@ -1445,6 +1445,17 @@
       "sourceURL": "https://www.youtube.com/channel/UC5lTEvtwu6SR3LMSmU9VZ2Q",
       "videos": [
         {
+          "id": "tsM8XFHvgcE",
+          "title": "UNEXPECTED FINALISTS DELIVER EPIC DRAMA! | Ka Wai Cheung vs Stuart Carrington | Taom Shoot Out 2026",
+          "publishedAt": "2026-12-12T23:24:15Z",
+          "duration": "11:42",
+          "seconds": 702,
+          "thumbnail": "https://i.ytimg.com/vi/tsM8XFHvgcE/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
           "id": "DRQdsT3g2HM",
           "title": "SNOOKER FROM ANOTHER PLANET! Zhang Anda vs Julien Leclercq | Taom Shoot Out 2026",
           "publishedAt": "2026-12-12T21:57:54Z",
@@ -1561,17 +1572,6 @@
           "duration": "22:09",
           "seconds": 1329,
           "thumbnail": "https://i.ytimg.com/vi/jt-KvfI_FWc/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "Osu3fmhpSFk",
-          "title": "UK CHAMPION CROWNED! Wu Yize vs Judd Trump | Leasing Options UK Championship Final 2026",
-          "publishedAt": "2026-12-06T22:18:28Z",
-          "duration": "14:27",
-          "seconds": 867,
-          "thumbnail": "https://i.ytimg.com/vi/Osu3fmhpSFk/maxresdefault.jpg",
           "source": "WST",
           "blockedRegions": [],
           "allowedRegions": []
