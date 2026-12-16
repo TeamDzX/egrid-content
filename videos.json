@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-16T02:58:14Z",
+  "generatedAt": "2026-12-16T17:59:25Z",
   "channels": [
     {
       "channelID": "f1",
@@ -8,6 +8,28 @@
       "source": "the F1 teams and the FIA",
       "sourceURL": null,
       "videos": [
+        {
+          "id": "mcWnvpjasyg",
+          "title": "The Beginning Reaches Its End | Cadillac Formula 1® Team",
+          "publishedAt": "2026-12-16T15:37:18Z",
+          "duration": "5:23",
+          "seconds": 323,
+          "thumbnail": "https://i.ytimg.com/vi/mcWnvpjasyg/maxresdefault.jpg",
+          "source": "Cadillac Formula 1 Team",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "iCPov8gSpt8",
+          "title": "Can an F1 Driver Learn to Use a Komatsu Loader?",
+          "publishedAt": "2026-12-16T10:30:14Z",
+          "duration": "6:19",
+          "seconds": 379,
+          "thumbnail": "https://i.ytimg.com/vi/iCPov8gSpt8/maxresdefault.jpg",
+          "source": "Atlassian Williams F1 Team",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
         {
           "id": "RWxZdO8uVJQ",
           "title": "Max Verstappen and GianPiero Lambiase on the Talking Bull Podcast!",
@@ -401,28 +423,6 @@
           "seconds": 456,
           "thumbnail": "https://i.ytimg.com/vi/_4WDvufR3EQ/maxresdefault.jpg",
           "source": "Cadillac Formula 1 Team",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "EyNpb96Rynk",
-          "title": "Aston Martin Aramco Driver Academy | Training Day Diaries",
-          "publishedAt": "2026-11-10T19:20:14Z",
-          "duration": "7:12",
-          "seconds": 432,
-          "thumbnail": "https://i.ytimg.com/vi/EyNpb96Rynk/maxresdefault.jpg",
-          "source": "Aston Martin Aramco F1 Team",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "mLyPA6-vDkU",
-          "title": "AMR Network: Portraits | Pepperstone",
-          "publishedAt": "2026-11-02T16:27:18Z",
-          "duration": "8:19",
-          "seconds": 499,
-          "thumbnail": "https://i.ytimg.com/vi/mLyPA6-vDkU/maxresdefault.jpg",
-          "source": "Aston Martin Aramco F1 Team",
           "blockedRegions": [],
           "allowedRegions": []
         },
@@ -1445,6 +1445,39 @@
       "sourceURL": "https://www.youtube.com/channel/UC5lTEvtwu6SR3LMSmU9VZ2Q",
       "videos": [
         {
+          "id": "XGwTv-O4Ips",
+          "title": "NEAR PERFECT BREAK! Kyren Wilson vs Hossein Vafaei | BetVictor Scottish Open 2026",
+          "publishedAt": "2026-12-16T16:06:08Z",
+          "duration": "10:04",
+          "seconds": 604,
+          "thumbnail": "https://i.ytimg.com/vi/XGwTv-O4Ips/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "27Qpg-hGq3I",
+          "title": "HE IS SO GOOD! | Wu Yize BRILLIANT Break vs Yuan Sijun | BetVictor Scottish Open 2026",
+          "publishedAt": "2026-12-16T14:16:46Z",
+          "duration": "13:04",
+          "seconds": 784,
+          "thumbnail": "https://i.ytimg.com/vi/27Qpg-hGq3I/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "cMNq3VNCgQM",
+          "title": "WHAT AN EXCITING MATCH! | Si Jiahui vs Jack Lisowski | BetVictor Scottish Open 2026",
+          "publishedAt": "2026-12-16T12:03:51Z",
+          "duration": "13:25",
+          "seconds": 805,
+          "thumbnail": "https://i.ytimg.com/vi/cMNq3VNCgQM/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
           "id": "mNbel_kuBc4",
           "title": "BIG NAME OUT?! | Shaun Murphy vs Lyu Haotian | BetVictor Scottish Open 2026",
           "publishedAt": "2026-12-15T23:49:25Z",
@@ -1539,39 +1572,6 @@
           "duration": "10:16",
           "seconds": 616,
           "thumbnail": "https://i.ytimg.com/vi/jWJ3d0qKYiE/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "LMAI8_lAM6Q",
-          "title": "WHAT A SHOWMAN! Mark Williams vs Brian Ochoiski | Taom Shoot Out 2026",
-          "publishedAt": "2026-12-11T17:16:39Z",
-          "duration": "8:02",
-          "seconds": 482,
-          "thumbnail": "https://i.ytimg.com/vi/LMAI8_lAM6Q/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "hz30TvtGcaw",
-          "title": "EPIC FINISH! Bai Yulu vs Mahmoud El Hareedy | Taom Shoot Out 2026",
-          "publishedAt": "2026-12-11T13:51:14Z",
-          "duration": "10:39",
-          "seconds": 639,
-          "thumbnail": "https://i.ytimg.com/vi/hz30TvtGcaw/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "nohbv75UjWI",
-          "title": "WORLD #2 ZHAO XINTONG vs WORLD #121! | TAOM Shoot Out 2026",
-          "publishedAt": "2026-12-10T23:12:11Z",
-          "duration": "10:24",
-          "seconds": 624,
-          "thumbnail": "https://i.ytimg.com/vi/nohbv75UjWI/maxresdefault.jpg",
           "source": "WST",
           "blockedRegions": [],
           "allowedRegions": []
