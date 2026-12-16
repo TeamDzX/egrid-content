@@ -361,7 +361,11 @@ lap record. That is deliberate: the key-figures card is hidden entirely unless
 at least one fact is present, so a photo-only entry looks finished rather than
 broken. Add facts only where you can verify them.
 
-### Track outlines (`trackPath` / `viewBox`)
+### Hero loops
+
+`loops/<channel>.mp4`: a few seconds of silent footage (960x528 H.264, forward then reversed so it loops without a seam) that apps from 3.5.1 play over a channel's hero photo, named by `heroLoop` in `channels.json`. Generated for E-Grid from its own hero photos (LTX-2.5 image-to-video). Older apps ignore the field.
+
+## Track outlines (`trackPath` / `viewBox`)
 
 28 circuits carry an accurate outline: Albert Park, Bahrain, Baku, Barcelona,
 COTA, Gilles-Villeneuve, Hermanos Rodríguez, Hungaroring, Imola, Interlagos,

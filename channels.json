@@ -3,6 +3,7 @@
   "channels": [
     {
       "id": "f1",
+      "heroLoop": "loops/f1.mp4",
       "liveTimingURL": "https://www.formula1.com/en/timing/f1-live",
       "name": "Formula 1",
       "tagline": "Grand Prix racing — schedules, standings and stats",
@@ -86,6 +87,7 @@
     },
     {
       "id": "wrc",
+      "heroLoop": "loops/wrc.mp4",
       "name": "World Rally Championship",
       "tagline": "Rally calendar, results and news from the stages",
       "accentHex": "1E88E5",
@@ -293,6 +295,7 @@
     },
     {
       "id": "f2",
+      "heroLoop": "loops/f2.mp4",
       "liveTimingURL": "https://www.fiaformula2.com/livetiming/index.html",
       "name": "Formula 2",
       "tagline": "The final step to F1 — every round on a Grand Prix weekend",
@@ -485,6 +488,7 @@
     },
     {
       "id": "f3",
+      "heroLoop": "loops/f3.mp4",
       "liveTimingURL": "https://www.fiaformula3.com/livetiming/index.html",
       "name": "Formula 3",
       "tagline": "Tomorrow's stars — junior single-seaters on the F1 stage",
@@ -623,6 +627,7 @@
     },
     {
       "id": "wec",
+      "heroLoop": "loops/wec.mp4",
       "liveTimingURL": "https://fiawec.alkamelsystems.com/",
       "name": "World Endurance Championship",
       "tagline": "Hypercars, Le Mans and round-the-clock racing",
@@ -753,6 +758,7 @@
     },
     {
       "id": "formulae",
+      "heroLoop": "loops/formulae.mp4",
       "name": "Formula E",
       "tagline": "All-electric racing on city streets worldwide",
       "accentHex": "00BEC3",
@@ -906,6 +912,7 @@
     },
     {
       "id": "motogp",
+      "heroLoop": "loops/motogp.mp4",
       "liveTimingURL": "https://timingpass.motogp.com/en",
       "name": "MotoGP",
       "tagline": "The pinnacle of motorcycle racing — riders, rounds and standings",
@@ -961,6 +968,7 @@
     },
     {
       "id": "porschecup",
+      "heroLoop": "loops/porschecup.mp4",
       "name": "Porsche Supercup",
       "tagline": "One-make 911 racing on the F1 stage",
       "accentHex": "C89B3C",
@@ -1069,6 +1077,7 @@
     },
     {
       "id": "cliocup",
+      "heroLoop": "loops/cliocup.mp4",
       "name": "Clio Cup Series",
       "tagline": "Europe's classic one-make hot hatch battle",
       "accentHex": "EFDF00",
@@ -1129,6 +1138,7 @@
     },
     {
       "id": "nascar",
+      "heroLoop": "loops/nascar.mp4",
       "name": "NASCAR Cup Series",
       "tagline": "Stock car racing — The Chase for the championship",
       "accentHex": "FFB300",
@@ -1456,6 +1466,7 @@
     },
     {
       "id": "indycar",
+      "heroLoop": "loops/indycar.mp4",
       "liveTimingURL": "https://www.indycar.com/leaderboard",
       "name": "IndyCar",
       "tagline": "American open-wheel racing, from streets to superspeedways",
@@ -1600,6 +1611,7 @@
     },
     {
       "id": "nhra",
+      "heroLoop": "loops/nhra.mp4",
       "name": "NHRA Drag Racing",
       "tagline": "11,000 horsepower, four seconds at a time",
       "accentHex": "E53935",
@@ -1767,6 +1779,7 @@
     },
     {
       "id": "imsa",
+      "heroLoop": "loops/imsa.mp4",
       "name": "IMSA SportsCar Championship",
       "tagline": "American endurance racing — prototypes to Petit Le Mans",
       "accentHex": "2E7D32",
