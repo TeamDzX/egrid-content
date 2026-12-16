@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-15T03:41:05Z",
+  "generatedAt": "2026-12-16T02:58:14Z",
   "channels": [
     {
       "channelID": "f1",
@@ -8,6 +8,28 @@
       "source": "the F1 teams and the FIA",
       "sourceURL": null,
       "videos": [
+        {
+          "id": "RWxZdO8uVJQ",
+          "title": "Max Verstappen and GianPiero Lambiase on the Talking Bull Podcast!",
+          "publishedAt": "2026-12-15T15:00:08Z",
+          "duration": "20:28",
+          "seconds": 1228,
+          "thumbnail": "https://i.ytimg.com/vi/RWxZdO8uVJQ/maxresdefault.jpg",
+          "source": "Red Bull Racing",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "ahhF9a9qmNQ",
+          "title": "Toto Wolff: A Season to Remember, Nu Silver Arrows Radio Show, Episode 13",
+          "publishedAt": "2026-12-15T12:00:14Z",
+          "duration": "30:17",
+          "seconds": 1817,
+          "thumbnail": "https://i.ytimg.com/vi/ahhF9a9qmNQ/maxresdefault.jpg",
+          "source": "Mercedes-AMG F1",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
         {
           "id": "fuzhkcmRXrE",
           "title": "How to Make a Gingerbread House with Carbono",
@@ -400,28 +422,6 @@
           "duration": "8:19",
           "seconds": 499,
           "thumbnail": "https://i.ytimg.com/vi/mLyPA6-vDkU/maxresdefault.jpg",
-          "source": "Aston Martin Aramco F1 Team",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "V0G-yKdbcr0",
-          "title": "Sporting Our Sunday Best | Cadillac Formula 1® Team",
-          "publishedAt": "2026-10-30T20:55:59Z",
-          "duration": "5:44",
-          "seconds": 344,
-          "thumbnail": "https://i.ytimg.com/vi/V0G-yKdbcr0/maxresdefault.jpg",
-          "source": "Cadillac Formula 1 Team",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "SKmEc6K_6Fs",
-          "title": "Extraordinary by Design, presented by Velocity Black | Jessica Hawkins and Pedro de la Rosa",
-          "publishedAt": "2026-10-29T13:59:09Z",
-          "duration": "22:50",
-          "seconds": 1370,
-          "thumbnail": "https://i.ytimg.com/vi/SKmEc6K_6Fs/maxresdefault.jpg",
           "source": "Aston Martin Aramco F1 Team",
           "blockedRegions": [],
           "allowedRegions": []
@@ -1106,6 +1106,17 @@
       "sourceURL": null,
       "videos": [
         {
+          "id": "WlMfc47wxmc",
+          "title": "Pecco Bagnaia | Once a #Ducatista | (always a Ducatista)",
+          "publishedAt": "2026-12-15T11:00:05Z",
+          "duration": "16:33",
+          "seconds": 993,
+          "thumbnail": "https://i.ytimg.com/vi/WlMfc47wxmc/maxresdefault.jpg",
+          "source": "Ducati",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
           "id": "EDQMiPQyT3o",
           "title": "Red Bull KTM MotoGP™ 2026 Factory Floor Episode 22 #VALENCIAGP | KTM",
           "publishedAt": "2026-12-07T17:00:26Z",
@@ -1403,17 +1414,6 @@
           "allowedRegions": []
         },
         {
-          "id": "c7-6eVbRzg0",
-          "title": "Our home-away-from-home GP wrap up #SanMarinoGP",
-          "publishedAt": "2026-09-14T17:16:10Z",
-          "duration": "2:46",
-          "seconds": 166,
-          "thumbnail": "https://i.ytimg.com/vi/c7-6eVbRzg0/maxresdefault.jpg",
-          "source": "Yamaha MotoGP",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
           "id": "t0PcPZJve2E",
           "title": "ITA - Aprilia Racing | 2026 #MotoGP Team Presentation Live Show",
           "publishedAt": "2026-01-19T10:43:18Z",
@@ -1444,6 +1444,39 @@
       "source": "World Snooker Tour",
       "sourceURL": "https://www.youtube.com/channel/UC5lTEvtwu6SR3LMSmU9VZ2Q",
       "videos": [
+        {
+          "id": "mNbel_kuBc4",
+          "title": "BIG NAME OUT?! | Shaun Murphy vs Lyu Haotian | BetVictor Scottish Open 2026",
+          "publishedAt": "2026-12-15T23:49:25Z",
+          "duration": "12:42",
+          "seconds": 762,
+          "thumbnail": "https://i.ytimg.com/vi/mNbel_kuBc4/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "WfkbTKxJwc4",
+          "title": "HOME HERO ON FORM! | John Higgins vs Iulian Boiko | BetVictor Scottish Open 2026",
+          "publishedAt": "2026-12-15T22:07:43Z",
+          "duration": "14:12",
+          "seconds": 852,
+          "thumbnail": "https://i.ytimg.com/vi/WfkbTKxJwc4/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "HmcJ0Y25ZK0",
+          "title": "WHO WANTS IT MOST? Ali Carter vs Jimmy Robertson | BetVictor Scottish Open 2026",
+          "publishedAt": "2026-12-15T16:54:57Z",
+          "duration": "9:47",
+          "seconds": 587,
+          "thumbnail": "https://i.ytimg.com/vi/HmcJ0Y25ZK0/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
         {
           "id": "wJGvXOq5168",
           "title": "ROCKING ROBBO! | Neil Robertson vs Yao Pengcheng | BetVictor Scottish Open 2026",
@@ -1539,39 +1572,6 @@
           "duration": "10:24",
           "seconds": 624,
           "thumbnail": "https://i.ytimg.com/vi/nohbv75UjWI/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "aIAN3f9F_UI",
-          "title": "MATCH OF THE TOURNAMENT? Daniel Womersley vs Darragh Gallagher | Taom Shoot Out 2026",
-          "publishedAt": "2026-12-10T16:23:19Z",
-          "duration": "11:21",
-          "seconds": 681,
-          "thumbnail": "https://i.ytimg.com/vi/aIAN3f9F_UI/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "8GxbUzcepjY",
-          "title": "SIMPLY RIDICULOUS ENDING! Ben Mertens vs Luo Zetao | Taom Shoot Out 2026",
-          "publishedAt": "2026-12-10T09:57:47Z",
-          "duration": "10:02",
-          "seconds": 602,
-          "thumbnail": "https://i.ytimg.com/vi/8GxbUzcepjY/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "t02evbk2caE",
-          "title": "CAN SHE DO IT? | BAI YULU vs WORLD CHAMPION WU YIZE! | Taom Shoot Out 2026",
-          "publishedAt": "2026-12-09T19:43:22Z",
-          "duration": "9:47",
-          "seconds": 587,
-          "thumbnail": "https://i.ytimg.com/vi/t02evbk2caE/maxresdefault.jpg",
           "source": "WST",
           "blockedRegions": [],
           "allowedRegions": []
