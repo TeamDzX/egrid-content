@@ -361,6 +361,24 @@ lap record. That is deliberate: the key-figures card is hidden entirely unless
 at least one fact is present, so a photo-only entry looks finished rather than
 broken. Add facts only where you can verify them.
 
+### Track outlines (`trackPath` / `viewBox`)
+
+28 circuits carry an accurate outline: Albert Park, Bahrain, Baku, Barcelona,
+COTA, Gilles-Villeneuve, Hermanos Rodríguez, Hungaroring, Imola, Interlagos,
+Las Vegas Strip, Losail, Magny-Cours, Marina Bay, Miami, Monaco, Monza, Mugello,
+Paul Ricard, Portimão, Red Bull Ring, Sepang, Shanghai, Silverstone, Spa,
+Suzuka, Yas Marina and Zandvoort. They are converted from the GeoJSON in
+[bacinger/f1-circuits](https://github.com/bacinger/f1-circuits) (MIT licence,
+© Tomislav Bacinger): projected north-up, scaled so the longer side is 200
+units plus an 8-unit margin, simplified to about 100 points, and closed. Every outline runs in racing
+direction (checked against each circuit's known direction; Paul Ricard and
+Marina Bay were reversed to match, Suzuka's figure of eight is as published).
+Where the path begins is arbitrary, so the apps draw no start/finish line. Indianapolis was left out on purpose: the source has the
+road course, and IndyCar and NASCAR mostly race the oval.
+
+Don't hand-draw an outline. A stylised shape that looks like a track but isn't
+the track is worse than none.
+
 ### Rally rounds (`wrc-*`)
 
 The WRC's fourteen rounds are in here too, because a rally needs the same thing
