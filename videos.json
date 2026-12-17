@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-16T17:59:25Z",
+  "generatedAt": "2026-12-17T14:24:20Z",
   "channels": [
     {
       "channelID": "f1",
@@ -8,6 +8,39 @@
       "source": "the F1 teams and the FIA",
       "sourceURL": null,
       "videos": [
+        {
+          "id": "fsvg2SP3y8I",
+          "title": "What It Takes to Bring F1 to the Streets of Ireland | Carlyle",
+          "publishedAt": "2026-12-17T14:00:30Z",
+          "duration": "11:17",
+          "seconds": 677,
+          "thumbnail": "https://i.ytimg.com/vi/fsvg2SP3y8I/maxresdefault.jpg",
+          "source": "Red Bull Racing",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "jvMoKTGQyUw",
+          "title": "Lando Norris relives his first F1 race | McLaren Racing",
+          "publishedAt": "2026-12-17T13:00:07Z",
+          "duration": "5:08",
+          "seconds": 308,
+          "thumbnail": "https://i.ytimg.com/vi/jvMoKTGQyUw/maxresdefault.jpg",
+          "source": "McLaren",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "kp2CmarLpNA",
+          "title": "The Need for Speed: Inside the World of FIA Land Speed Records",
+          "publishedAt": "2026-12-17T11:00:28Z",
+          "duration": "7:52",
+          "seconds": 472,
+          "thumbnail": "https://i.ytimg.com/vi/kp2CmarLpNA/maxresdefault.jpg",
+          "source": "FIA",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
         {
           "id": "mcWnvpjasyg",
           "title": "The Beginning Reaches Its End | Cadillac Formula 1® Team",
@@ -372,28 +405,6 @@
           "allowedRegions": []
         },
         {
-          "id": "clMtzhuuPEI",
-          "title": "Qualifying | LIVE | FIA F4 World Cup Macau 2026",
-          "publishedAt": "2026-11-20T06:56:36Z",
-          "duration": "59:26",
-          "seconds": 3566,
-          "thumbnail": "https://i.ytimg.com/vi/clMtzhuuPEI/maxresdefault.jpg",
-          "source": "FIA",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "_gDREtg9cJ8",
-          "title": "Liam and Arvid Tackle Word Quiz",
-          "publishedAt": "2026-11-15T12:00:13Z",
-          "duration": "7:12",
-          "seconds": 432,
-          "thumbnail": "https://i.ytimg.com/vi/_gDREtg9cJ8/maxresdefault.jpg",
-          "source": "Visa Cash App RB F1 Team",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
           "id": "beOb7hd5YVI",
           "title": "Valvoline The Originals: Miami with Jessica Hawkins",
           "publishedAt": "2026-11-12T16:57:04Z",
@@ -412,17 +423,6 @@
           "seconds": 1388,
           "thumbnail": "https://i.ytimg.com/vi/kPQNzl-pzCo/maxresdefault.jpg",
           "source": "Aston Martin Aramco F1 Team",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "_4WDvufR3EQ",
-          "title": "¡Viva México! | Cadillac Formula 1® Team",
-          "publishedAt": "2026-11-11T16:31:16Z",
-          "duration": "7:36",
-          "seconds": 456,
-          "thumbnail": "https://i.ytimg.com/vi/_4WDvufR3EQ/maxresdefault.jpg",
-          "source": "Cadillac Formula 1 Team",
           "blockedRegions": [],
           "allowedRegions": []
         },
@@ -1445,6 +1445,17 @@
       "sourceURL": "https://www.youtube.com/channel/UC5lTEvtwu6SR3LMSmU9VZ2Q",
       "videos": [
         {
+          "id": "PdGqB95f7Vs",
+          "title": "RED-HOT SNOOKER IN CHILLY EDINBURGH! | Zhao Xintong vs Liam Davies | BetVictor Scottish Open 2026",
+          "publishedAt": "2026-12-16T22:25:23Z",
+          "duration": "8:30",
+          "seconds": 510,
+          "thumbnail": "https://i.ytimg.com/vi/PdGqB95f7Vs/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
           "id": "XGwTv-O4Ips",
           "title": "NEAR PERFECT BREAK! Kyren Wilson vs Hossein Vafaei | BetVictor Scottish Open 2026",
           "publishedAt": "2026-12-16T16:06:08Z",
@@ -1561,17 +1572,6 @@
           "duration": "11:35",
           "seconds": 695,
           "thumbnail": "https://i.ytimg.com/vi/VsUj-Y6DmH8/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "jWJ3d0qKYiE",
-          "title": "THE CROWD WERE ON THEIR FEET! | Antoni Kowalski vs Oliver Brown | TAOM Shoot Out 2026",
-          "publishedAt": "2026-12-11T20:41:28Z",
-          "duration": "10:16",
-          "seconds": 616,
-          "thumbnail": "https://i.ytimg.com/vi/jWJ3d0qKYiE/maxresdefault.jpg",
           "source": "WST",
           "blockedRegions": [],
           "allowedRegions": []
