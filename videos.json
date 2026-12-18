@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-17T14:24:20Z",
+  "generatedAt": "2026-12-18T13:56:03Z",
   "channels": [
     {
       "channelID": "f1",
@@ -8,6 +8,17 @@
       "source": "the F1 teams and the FIA",
       "sourceURL": null,
       "videos": [
+        {
+          "id": "yqx_490M-As",
+          "title": "Oscar Piastri Reflects On His F1 Debut | McLaren Racing",
+          "publishedAt": "2026-12-18T10:01:57Z",
+          "duration": "5:10",
+          "seconds": 310,
+          "thumbnail": "https://i.ytimg.com/vi/yqx_490M-As/maxresdefault.jpg",
+          "source": "McLaren",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
         {
           "id": "fsvg2SP3y8I",
           "title": "What It Takes to Bring F1 to the Streets of Ireland | Carlyle",
@@ -389,17 +400,6 @@
           "duration": "1:12:26",
           "seconds": 4346,
           "thumbnail": "https://i.ytimg.com/vi/5m1wSOPi_WM/maxresdefault.jpg",
-          "source": "FIA",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "NHpl0yPsTrU",
-          "title": "Qualifying 2 | LIVE | FIA FR World Cup Macau 2026",
-          "publishedAt": "2026-11-20T08:15:48Z",
-          "duration": "50:51",
-          "seconds": 3051,
-          "thumbnail": "https://i.ytimg.com/vi/NHpl0yPsTrU/maxresdefault.jpg",
           "source": "FIA",
           "blockedRegions": [],
           "allowedRegions": []
@@ -1445,6 +1445,39 @@
       "sourceURL": "https://www.youtube.com/channel/UC5lTEvtwu6SR3LMSmU9VZ2Q",
       "videos": [
         {
+          "id": "thuL46g3z1w",
+          "title": "FINAL FRAME BATTLE! Zhao Xintong vs Si Jiahui | BetVictor Scottish Open 2026",
+          "publishedAt": "2026-12-17T21:20:42Z",
+          "duration": "11:24",
+          "seconds": 684,
+          "thumbnail": "https://i.ytimg.com/vi/thuL46g3z1w/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "Wvwpb4Mj8yk",
+          "title": "CENTURIES FLYING IN! Mark Williams vs Neil Robertson | BetVictor Scottish Open 2026",
+          "publishedAt": "2026-12-17T17:04:21Z",
+          "duration": "24:40",
+          "seconds": 1480,
+          "thumbnail": "https://i.ytimg.com/vi/Wvwpb4Mj8yk/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "Pcw8z5rcTgg",
+          "title": "THIS FEELS BIG! Kyren Wilson vs Jiang Jun Key Frame | BetVictor Scottish Open 2026",
+          "publishedAt": "2026-12-17T14:29:14Z",
+          "duration": "9:03",
+          "seconds": 543,
+          "thumbnail": "https://i.ytimg.com/vi/Pcw8z5rcTgg/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
           "id": "PdGqB95f7Vs",
           "title": "RED-HOT SNOOKER IN CHILLY EDINBURGH! | Zhao Xintong vs Liam Davies | BetVictor Scottish Open 2026",
           "publishedAt": "2026-12-16T22:25:23Z",
@@ -1539,39 +1572,6 @@
           "duration": "16:42",
           "seconds": 1002,
           "thumbnail": "https://i.ytimg.com/vi/o1-b555F6is/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "tsM8XFHvgcE",
-          "title": "UNEXPECTED FINALISTS DELIVER EPIC DRAMA! | Ka Wai Cheung vs Stuart Carrington | Taom Shoot Out 2026",
-          "publishedAt": "2026-12-12T23:24:15Z",
-          "duration": "11:42",
-          "seconds": 702,
-          "thumbnail": "https://i.ytimg.com/vi/tsM8XFHvgcE/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "DRQdsT3g2HM",
-          "title": "SNOOKER FROM ANOTHER PLANET! Zhang Anda vs Julien Leclercq | Taom Shoot Out 2026",
-          "publishedAt": "2026-12-12T21:57:54Z",
-          "duration": "8:24",
-          "seconds": 504,
-          "thumbnail": "https://i.ytimg.com/vi/DRQdsT3g2HM/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "VsUj-Y6DmH8",
-          "title": "GENERATIONS CLASH! Mark Williams vs Bai Yulu | Taom Shoot Out 2026",
-          "publishedAt": "2026-12-12T17:23:39Z",
-          "duration": "11:35",
-          "seconds": 695,
-          "thumbnail": "https://i.ytimg.com/vi/VsUj-Y6DmH8/maxresdefault.jpg",
           "source": "WST",
           "blockedRegions": [],
           "allowedRegions": []
