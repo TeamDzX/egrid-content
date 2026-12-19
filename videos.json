@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-18T13:56:03Z",
+  "generatedAt": "2026-12-19T13:16:00Z",
   "channels": [
     {
       "channelID": "f1",
@@ -8,6 +8,28 @@
       "source": "the F1 teams and the FIA",
       "sourceURL": null,
       "videos": [
+        {
+          "id": "YH2jJ-oDbPw",
+          "title": "More Likely To…F1 Driver Edition",
+          "publishedAt": "2026-12-19T12:00:29Z",
+          "duration": "6:11",
+          "seconds": 371,
+          "thumbnail": "https://i.ytimg.com/vi/YH2jJ-oDbPw/maxresdefault.jpg",
+          "source": "Visa Cash App RB F1 Team",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "-oyxI9PHtTY",
+          "title": "Lando Norris Takes on the Ultimate Trades Challenge! | McLaren Racing",
+          "publishedAt": "2026-12-19T09:00:10Z",
+          "duration": "5:02",
+          "seconds": 302,
+          "thumbnail": "https://i.ytimg.com/vi/-oyxI9PHtTY/maxresdefault.jpg",
+          "source": "McLaren",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
         {
           "id": "yqx_490M-As",
           "title": "Oscar Piastri Reflects On His F1 Debut | McLaren Racing",
@@ -378,28 +400,6 @@
           "duration": "1:04:45",
           "seconds": 3885,
           "thumbnail": "https://i.ytimg.com/vi/7n4G890D8Qk/maxresdefault.jpg",
-          "source": "FIA",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "yYYJelD2t9E",
-          "title": "Qualification Race | LIVE | FIA F4 World Cup Macau 2026",
-          "publishedAt": "2026-11-21T04:44:42Z",
-          "duration": "57:00",
-          "seconds": 3420,
-          "thumbnail": "https://i.ytimg.com/vi/yYYJelD2t9E/maxresdefault.jpg",
-          "source": "FIA",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "5m1wSOPi_WM",
-          "title": "Qualifying & Superpole | LIVE | FIA GT World Cup Macau 2026",
-          "publishedAt": "2026-11-20T09:33:12Z",
-          "duration": "1:12:26",
-          "seconds": 4346,
-          "thumbnail": "https://i.ytimg.com/vi/5m1wSOPi_WM/maxresdefault.jpg",
           "source": "FIA",
           "blockedRegions": [],
           "allowedRegions": []
@@ -1445,6 +1445,61 @@
       "sourceURL": "https://www.youtube.com/channel/UC5lTEvtwu6SR3LMSmU9VZ2Q",
       "videos": [
         {
+          "id": "Hmiza0iF7h8",
+          "title": "WORLD CHAMPION ON TOP! | Wu Yize vs Lyu Haotian | BetVictor Scottish Open 2026",
+          "publishedAt": "2026-12-19T07:00:17Z",
+          "duration": "10:05",
+          "seconds": 605,
+          "thumbnail": "https://i.ytimg.com/vi/Hmiza0iF7h8/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "5FHG3RVaS7U",
+          "title": "HOME HERO BATTLE! | John Higgins vs Si Jiahui Ending | BetVictor Scottish Open 2026",
+          "publishedAt": "2026-12-19T00:36:06Z",
+          "duration": "9:37",
+          "seconds": 577,
+          "thumbnail": "https://i.ytimg.com/vi/5FHG3RVaS7U/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "4gAJp9idGiU",
+          "title": "FLYING OUT OF THE BLOCKS! 󠁧󠁢󠁳󠁣󠁴󠁿 | John Higgins vs Si Jiahui | BetVictor Scottish Open 2026",
+          "publishedAt": "2026-12-18T20:28:23Z",
+          "duration": "10:29",
+          "seconds": 629,
+          "thumbnail": "https://i.ytimg.com/vi/4gAJp9idGiU/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "_nonPFjyX0o",
+          "title": "WHAT A CLEARANCE! | Kyren Wilson vs Zhou Yuelong | BetVictor Scottish Open 2026",
+          "publishedAt": "2026-12-18T17:19:24Z",
+          "duration": "8:57",
+          "seconds": 537,
+          "thumbnail": "https://i.ytimg.com/vi/_nonPFjyX0o/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "n9XPLO-m1P4",
+          "title": "BACK-AND-FORTH CONTEST! Mark Williams vs Pang Junxu | BetVictor Scottish Open 2026",
+          "publishedAt": "2026-12-18T16:46:23Z",
+          "duration": "16:54",
+          "seconds": 1014,
+          "thumbnail": "https://i.ytimg.com/vi/n9XPLO-m1P4/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
           "id": "thuL46g3z1w",
           "title": "FINAL FRAME BATTLE! Zhao Xintong vs Si Jiahui | BetVictor Scottish Open 2026",
           "publishedAt": "2026-12-17T21:20:42Z",
@@ -1517,61 +1572,6 @@
           "duration": "13:25",
           "seconds": 805,
           "thumbnail": "https://i.ytimg.com/vi/cMNq3VNCgQM/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "mNbel_kuBc4",
-          "title": "BIG NAME OUT?! | Shaun Murphy vs Lyu Haotian | BetVictor Scottish Open 2026",
-          "publishedAt": "2026-12-15T23:49:25Z",
-          "duration": "12:42",
-          "seconds": 762,
-          "thumbnail": "https://i.ytimg.com/vi/mNbel_kuBc4/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "WfkbTKxJwc4",
-          "title": "HOME HERO ON FORM! | John Higgins vs Iulian Boiko | BetVictor Scottish Open 2026",
-          "publishedAt": "2026-12-15T22:07:43Z",
-          "duration": "14:12",
-          "seconds": 852,
-          "thumbnail": "https://i.ytimg.com/vi/WfkbTKxJwc4/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "HmcJ0Y25ZK0",
-          "title": "WHO WANTS IT MOST? Ali Carter vs Jimmy Robertson | BetVictor Scottish Open 2026",
-          "publishedAt": "2026-12-15T16:54:57Z",
-          "duration": "9:47",
-          "seconds": 587,
-          "thumbnail": "https://i.ytimg.com/vi/HmcJ0Y25ZK0/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "wJGvXOq5168",
-          "title": "ROCKING ROBBO! | Neil Robertson vs Yao Pengcheng | BetVictor Scottish Open 2026",
-          "publishedAt": "2026-12-14T21:31:14Z",
-          "duration": "8:21",
-          "seconds": 501,
-          "thumbnail": "https://i.ytimg.com/vi/wJGvXOq5168/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "o1-b555F6is",
-          "title": "INCREDIBLE QUALITY IN EDINBURGH! 󠁧󠁢󠁳󠁣󠁴󠁿 | Wu Yize vs Liu Hongyu | BetVictor Scottish Open 2026",
-          "publishedAt": "2026-12-14T18:22:22Z",
-          "duration": "16:42",
-          "seconds": 1002,
-          "thumbnail": "https://i.ytimg.com/vi/o1-b555F6is/maxresdefault.jpg",
           "source": "WST",
           "blockedRegions": [],
           "allowedRegions": []
