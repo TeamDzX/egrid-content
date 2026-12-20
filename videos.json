@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-19T13:16:00Z",
+  "generatedAt": "2026-12-20T13:22:57Z",
   "channels": [
     {
       "channelID": "f1",
@@ -284,17 +284,6 @@
           "allowedRegions": []
         },
         {
-          "id": "xnkVfYBEr-A",
-          "title": "How To Execute The Perfect Las Vegas GP Weekend!",
-          "publishedAt": "2026-11-27T20:00:07Z",
-          "duration": "8:23",
-          "seconds": 503,
-          "thumbnail": "https://i.ytimg.com/vi/xnkVfYBEr-A/maxresdefault.jpg",
-          "source": "Red Bull Racing",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
           "id": "5c0GXSGZBx0",
           "title": "James Vowles Answers Your Las Vegas Grand Prix Fan Questions!",
           "publishedAt": "2026-11-27T16:00:30Z",
@@ -400,6 +389,17 @@
           "duration": "1:04:45",
           "seconds": 3885,
           "thumbnail": "https://i.ytimg.com/vi/7n4G890D8Qk/maxresdefault.jpg",
+          "source": "FIA",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "yYYJelD2t9E",
+          "title": "Qualification Race | LIVE | FIA F4 World Cup Macau 2026",
+          "publishedAt": "2026-11-21T04:44:42Z",
+          "duration": "57:00",
+          "seconds": 3420,
+          "thumbnail": "https://i.ytimg.com/vi/yYYJelD2t9E/maxresdefault.jpg",
           "source": "FIA",
           "blockedRegions": [],
           "allowedRegions": []
@@ -1445,6 +1445,28 @@
       "sourceURL": "https://www.youtube.com/channel/UC5lTEvtwu6SR3LMSmU9VZ2Q",
       "videos": [
         {
+          "id": "2fqD0-xzO6o",
+          "title": "EPIC SEMI-FINAL GOES ALL THE WAY! | Wu Yize vs John Higgins | BetVictor Scottish Open 2026",
+          "publishedAt": "2026-12-19T23:18:57Z",
+          "duration": "11:17",
+          "seconds": 677,
+          "thumbnail": "https://i.ytimg.com/vi/2fqD0-xzO6o/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "DK42sL1dNMc",
+          "title": "HEART-IN-MOUTH DUEL! | Zhou Yuelong vs Pang Junxu | BetVictor Scottish Open 2026",
+          "publishedAt": "2026-12-19T18:22:48Z",
+          "duration": "11:17",
+          "seconds": 677,
+          "thumbnail": "https://i.ytimg.com/vi/DK42sL1dNMc/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
           "id": "Hmiza0iF7h8",
           "title": "WORLD CHAMPION ON TOP! | Wu Yize vs Lyu Haotian | BetVictor Scottish Open 2026",
           "publishedAt": "2026-12-19T07:00:17Z",
@@ -1550,28 +1572,6 @@
           "duration": "10:04",
           "seconds": 604,
           "thumbnail": "https://i.ytimg.com/vi/XGwTv-O4Ips/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "27Qpg-hGq3I",
-          "title": "HE IS SO GOOD! | Wu Yize BRILLIANT Break vs Yuan Sijun | BetVictor Scottish Open 2026",
-          "publishedAt": "2026-12-16T14:16:46Z",
-          "duration": "13:04",
-          "seconds": 784,
-          "thumbnail": "https://i.ytimg.com/vi/27Qpg-hGq3I/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "cMNq3VNCgQM",
-          "title": "WHAT AN EXCITING MATCH! | Si Jiahui vs Jack Lisowski | BetVictor Scottish Open 2026",
-          "publishedAt": "2026-12-16T12:03:51Z",
-          "duration": "13:25",
-          "seconds": 805,
-          "thumbnail": "https://i.ytimg.com/vi/cMNq3VNCgQM/maxresdefault.jpg",
           "source": "WST",
           "blockedRegions": [],
           "allowedRegions": []
