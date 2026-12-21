@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-20T13:22:57Z",
+  "generatedAt": "2026-12-21T16:54:06Z",
   "channels": [
     {
       "channelID": "f1",
@@ -8,6 +8,28 @@
       "source": "the F1 teams and the FIA",
       "sourceURL": null,
       "videos": [
+        {
+          "id": "dpNTVbUilh4",
+          "title": "HIGHLIGHTS - The FIA Awards Ceremony 2026",
+          "publishedAt": "2026-12-21T11:00:07Z",
+          "duration": "23:54",
+          "seconds": 1434,
+          "thumbnail": "https://i.ytimg.com/vi/dpNTVbUilh4/maxresdefault.jpg",
+          "source": "FIA",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "0BbxVn6tNM8",
+          "title": "How Did Max Win From P10 in Hungary?! | Fasterclass",
+          "publishedAt": "2026-12-20T14:00:28Z",
+          "duration": "12:36",
+          "seconds": 756,
+          "thumbnail": "https://i.ytimg.com/vi/0BbxVn6tNM8/maxresdefault.jpg",
+          "source": "Red Bull Racing",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
         {
           "id": "YH2jJ-oDbPw",
           "title": "More Likely To…F1 Driver Edition",
@@ -295,17 +317,6 @@
           "allowedRegions": []
         },
         {
-          "id": "wuEzZqLMqe0",
-          "title": "We Put 2 F1 Drivers and PGA Tour Pros in a Golf Scramble!",
-          "publishedAt": "2026-11-24T18:59:58Z",
-          "duration": "22:03",
-          "seconds": 1323,
-          "thumbnail": "https://i.ytimg.com/vi/wuEzZqLMqe0/maxresdefault.jpg",
-          "source": "Atlassian Williams F1 Team",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
           "id": "P5EGVKUk4VQ",
           "title": "One Last Time At Home | Cadillac Formula 1® Team",
           "publishedAt": "2026-11-24T18:59:27Z",
@@ -389,17 +400,6 @@
           "duration": "1:04:45",
           "seconds": 3885,
           "thumbnail": "https://i.ytimg.com/vi/7n4G890D8Qk/maxresdefault.jpg",
-          "source": "FIA",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "yYYJelD2t9E",
-          "title": "Qualification Race | LIVE | FIA F4 World Cup Macau 2026",
-          "publishedAt": "2026-11-21T04:44:42Z",
-          "duration": "57:00",
-          "seconds": 3420,
-          "thumbnail": "https://i.ytimg.com/vi/yYYJelD2t9E/maxresdefault.jpg",
           "source": "FIA",
           "blockedRegions": [],
           "allowedRegions": []
@@ -1445,6 +1445,28 @@
       "sourceURL": "https://www.youtube.com/channel/UC5lTEvtwu6SR3LMSmU9VZ2Q",
       "videos": [
         {
+          "id": "-rZHV7IApMI",
+          "title": "THE FINAL MATCH OF 2026! | Wu Yize vs Zhou Yuelong | BetVictor Scottish Open 2026",
+          "publishedAt": "2026-12-20T20:27:28Z",
+          "duration": "9:11",
+          "seconds": 551,
+          "thumbnail": "https://i.ytimg.com/vi/-rZHV7IApMI/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "OogOntBt5oU",
+          "title": "ALL-CHINA FINAL IN EDINBURGH! | Wu Yize vs Zhou Yuelong | BetVictor Scottish Open 2026",
+          "publishedAt": "2026-12-20T15:57:49Z",
+          "duration": "8:07",
+          "seconds": 487,
+          "thumbnail": "https://i.ytimg.com/vi/OogOntBt5oU/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
           "id": "2fqD0-xzO6o",
           "title": "EPIC SEMI-FINAL GOES ALL THE WAY! | Wu Yize vs John Higgins | BetVictor Scottish Open 2026",
           "publishedAt": "2026-12-19T23:18:57Z",
@@ -1550,28 +1572,6 @@
           "duration": "9:03",
           "seconds": 543,
           "thumbnail": "https://i.ytimg.com/vi/Pcw8z5rcTgg/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "PdGqB95f7Vs",
-          "title": "RED-HOT SNOOKER IN CHILLY EDINBURGH! | Zhao Xintong vs Liam Davies | BetVictor Scottish Open 2026",
-          "publishedAt": "2026-12-16T22:25:23Z",
-          "duration": "8:30",
-          "seconds": 510,
-          "thumbnail": "https://i.ytimg.com/vi/PdGqB95f7Vs/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "XGwTv-O4Ips",
-          "title": "NEAR PERFECT BREAK! Kyren Wilson vs Hossein Vafaei | BetVictor Scottish Open 2026",
-          "publishedAt": "2026-12-16T16:06:08Z",
-          "duration": "10:04",
-          "seconds": 604,
-          "thumbnail": "https://i.ytimg.com/vi/XGwTv-O4Ips/maxresdefault.jpg",
           "source": "WST",
           "blockedRegions": [],
           "allowedRegions": []
