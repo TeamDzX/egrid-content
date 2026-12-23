@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-22T15:01:12Z",
+  "generatedAt": "2026-12-23T14:55:41Z",
   "channels": [
     {
       "channelID": "f1",
@@ -8,6 +8,17 @@
       "source": "the F1 teams and the FIA",
       "sourceURL": null,
       "videos": [
+        {
+          "id": "7h3OpkZZidk",
+          "title": "The Journey Behind Kimi Antonelli’s FIA F1 Trophy",
+          "publishedAt": "2026-12-23T11:00:08Z",
+          "duration": "6:23",
+          "seconds": 383,
+          "thumbnail": "https://i.ytimg.com/vi/7h3OpkZZidk/maxresdefault.jpg",
+          "source": "FIA",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
         {
           "id": "dpNTVbUilh4",
           "title": "HIGHLIGHTS - The FIA Awards Ceremony 2026",
@@ -394,17 +405,6 @@
           "allowedRegions": []
         },
         {
-          "id": "yYYJelD2t9E",
-          "title": "Qualification Race | LIVE | FIA F4 World Cup Macau 2026",
-          "publishedAt": "2026-11-21T04:44:42Z",
-          "duration": "57:00",
-          "seconds": 3420,
-          "thumbnail": "https://i.ytimg.com/vi/yYYJelD2t9E/maxresdefault.jpg",
-          "source": "FIA",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
           "id": "beOb7hd5YVI",
           "title": "Valvoline The Originals: Miami with Jessica Hawkins",
           "publishedAt": "2026-11-12T16:57:04Z",
@@ -569,20 +569,6 @@
           "duration": "8:08",
           "seconds": 488,
           "thumbnail": "https://i.ytimg.com/vi/tIiRK7hKScU/maxresdefault.jpg",
-          "source": "FORMULA 1",
-          "blockedRegions": [
-            "BY",
-            "RU"
-          ],
-          "allowedRegions": []
-        },
-        {
-          "id": "O9kbG2tTX10",
-          "title": "Qualifying Highlights | 2026 Mexico City Grand Prix",
-          "publishedAt": "2026-10-31T22:41:17Z",
-          "duration": "8:03",
-          "seconds": 483,
-          "thumbnail": "https://i.ytimg.com/vi/O9kbG2tTX10/maxresdefault.jpg",
           "source": "FORMULA 1",
           "blockedRegions": [
             "BY",
@@ -1445,6 +1431,17 @@
       "sourceURL": "https://www.youtube.com/channel/UC5lTEvtwu6SR3LMSmU9VZ2Q",
       "videos": [
         {
+          "id": "LXAOOfL9FxM",
+          "title": "THE CROWD GO WILD! | Emotional Mark Allen vs John Higgins Decider | 2024 World Championship",
+          "publishedAt": "2026-12-22T18:00:17Z",
+          "duration": "15:54",
+          "seconds": 954,
+          "thumbnail": "https://i.ytimg.com/vi/LXAOOfL9FxM/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
           "id": "-kGr8p2uFsA",
           "title": "INCREDIBLE DECIDER 147! Ronnie O'Sullivan vs Mark Selby | UK Championship 2007",
           "publishedAt": "2026-12-21T18:00:21Z",
@@ -1561,17 +1558,6 @@
           "duration": "11:24",
           "seconds": 684,
           "thumbnail": "https://i.ytimg.com/vi/thuL46g3z1w/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "Wvwpb4Mj8yk",
-          "title": "CENTURIES FLYING IN! Mark Williams vs Neil Robertson | BetVictor Scottish Open 2026",
-          "publishedAt": "2026-12-17T17:04:21Z",
-          "duration": "24:40",
-          "seconds": 1480,
-          "thumbnail": "https://i.ytimg.com/vi/Wvwpb4Mj8yk/maxresdefault.jpg",
           "source": "WST",
           "blockedRegions": [],
           "allowedRegions": []
@@ -2521,6 +2507,17 @@
       "name": "Kyle Busch",
       "videos": [
         {
+          "id": "3szbywEkM5s",
+          "title": "Passed 16 Cars, Building Momentum for Shootout at DuQuoin",
+          "publishedAt": "2026-12-22T22:00:07Z",
+          "duration": "7:26",
+          "seconds": 446,
+          "thumbnail": "https://i.ytimg.com/vi/3szbywEkM5s/maxresdefault.jpg",
+          "source": "Kyle Busch",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
           "id": "EoScZ7DglRQ",
           "title": "Brexton vs Samantha - Round 1 | StarKist CHOPT",
           "publishedAt": "2026-12-12T15:00:07Z",
@@ -2571,17 +2568,6 @@
           "duration": "17:44",
           "seconds": 1064,
           "thumbnail": "https://i.ytimg.com/vi/4uq7dM9uBc0/maxresdefault.jpg",
-          "source": "Kyle Busch",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "btibfc0d1EA",
-          "title": "Kyle Busch Classic at Las Vegas Bullring | Brex Ep. 62",
-          "publishedAt": "2026-10-05T21:00:08Z",
-          "duration": "10:55",
-          "seconds": 655,
-          "thumbnail": "https://i.ytimg.com/vi/btibfc0d1EA/maxresdefault.jpg",
           "source": "Kyle Busch",
           "blockedRegions": [],
           "allowedRegions": []
