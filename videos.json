@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-24T14:52:40Z",
+  "generatedAt": "2026-12-25T14:48:52Z",
   "channels": [
     {
       "channelID": "f1",
@@ -8,6 +8,17 @@
       "source": "the F1 teams and the FIA",
       "sourceURL": null,
       "videos": [
+        {
+          "id": "c5J0GPRYmcE",
+          "title": "VCARB Christmas Presents From Admin!",
+          "publishedAt": "2026-12-25T12:00:16Z",
+          "duration": "8:37",
+          "seconds": 517,
+          "thumbnail": "https://i.ytimg.com/vi/c5J0GPRYmcE/maxresdefault.jpg",
+          "source": "Visa Cash App RB F1 Team",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
         {
           "id": "Q5IAvOR4sOM",
           "title": "Guess the Person with Carbono",
@@ -389,17 +400,6 @@
           "duration": "59:05",
           "seconds": 3545,
           "thumbnail": "https://i.ytimg.com/vi/0CWbAsHHrug/maxresdefault.jpg",
-          "source": "FIA",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "7n4G890D8Qk",
-          "title": "Qualification Race | LIVE | FIA GT World Cup Macau 2026",
-          "publishedAt": "2026-11-21T07:30:08Z",
-          "duration": "1:04:45",
-          "seconds": 3885,
-          "thumbnail": "https://i.ytimg.com/vi/7n4G890D8Qk/maxresdefault.jpg",
           "source": "FIA",
           "blockedRegions": [],
           "allowedRegions": []
@@ -1431,6 +1431,17 @@
       "sourceURL": "https://www.youtube.com/channel/UC5lTEvtwu6SR3LMSmU9VZ2Q",
       "videos": [
         {
+          "id": "hu8sRJi4evs",
+          "title": "DECIDER DRAMA UNTIL THE VERY END! Ronnie O'Sullivan vs Stephen Maguire | China Open 2012",
+          "publishedAt": "2026-12-25T14:00:39Z",
+          "duration": "17:05",
+          "seconds": 1025,
+          "thumbnail": "https://i.ytimg.com/vi/hu8sRJi4evs/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
           "id": "knSHJYY-OQI",
           "title": "CLASSIC SHOOT OUT CONTEST! Neil Robertson vs Alan McManus | 2011 Shoot Out",
           "publishedAt": "2026-12-24T14:00:06Z",
@@ -1547,17 +1558,6 @@
           "duration": "10:29",
           "seconds": 629,
           "thumbnail": "https://i.ytimg.com/vi/4gAJp9idGiU/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "_nonPFjyX0o",
-          "title": "WHAT A CLEARANCE! | Kyren Wilson vs Zhou Yuelong | BetVictor Scottish Open 2026",
-          "publishedAt": "2026-12-18T17:19:24Z",
-          "duration": "8:57",
-          "seconds": 537,
-          "thumbnail": "https://i.ytimg.com/vi/_nonPFjyX0o/maxresdefault.jpg",
           "source": "WST",
           "blockedRegions": [],
           "allowedRegions": []
