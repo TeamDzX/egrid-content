@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-25T14:48:52Z",
+  "generatedAt": "2026-12-26T14:13:04Z",
   "channels": [
     {
       "channelID": "f1",
@@ -1431,6 +1431,17 @@
       "sourceURL": "https://www.youtube.com/channel/UC5lTEvtwu6SR3LMSmU9VZ2Q",
       "videos": [
         {
+          "id": "7itZ0bRDBe4",
+          "title": "OUTPOUR OF EMOTION! | Mark Selby vs Luca Brecel | 2022 English Open Final",
+          "publishedAt": "2026-12-26T14:00:23Z",
+          "duration": "19:03",
+          "seconds": 1143,
+          "thumbnail": "https://i.ytimg.com/vi/7itZ0bRDBe4/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
           "id": "hu8sRJi4evs",
           "title": "DECIDER DRAMA UNTIL THE VERY END! Ronnie O'Sullivan vs Stephen Maguire | China Open 2012",
           "publishedAt": "2026-12-25T14:00:39Z",
@@ -1547,17 +1558,6 @@
           "duration": "9:37",
           "seconds": 577,
           "thumbnail": "https://i.ytimg.com/vi/5FHG3RVaS7U/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "4gAJp9idGiU",
-          "title": "FLYING OUT OF THE BLOCKS! 󠁧󠁢󠁳󠁣󠁴󠁿 | John Higgins vs Si Jiahui | BetVictor Scottish Open 2026",
-          "publishedAt": "2026-12-18T20:28:23Z",
-          "duration": "10:29",
-          "seconds": 629,
-          "thumbnail": "https://i.ytimg.com/vi/4gAJp9idGiU/maxresdefault.jpg",
           "source": "WST",
           "blockedRegions": [],
           "allowedRegions": []
