@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-27T14:37:06Z",
+  "generatedAt": "2026-12-28T17:52:41Z",
   "channels": [
     {
       "channelID": "f1",
@@ -8,6 +8,17 @@
       "source": "the F1 teams and the FIA",
       "sourceURL": null,
       "videos": [
+        {
+          "id": "0B0nWJsTE0E",
+          "title": "Alex & Carlos React to the Funniest Carbono Moments!",
+          "publishedAt": "2026-12-28T16:59:57Z",
+          "duration": "11:18",
+          "seconds": 678,
+          "thumbnail": "https://i.ytimg.com/vi/0B0nWJsTE0E/maxresdefault.jpg",
+          "source": "Atlassian Williams F1 Team",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
         {
           "id": "jBYr5LPEijQ",
           "title": "Can You Beat the Ultimate Williams F1 Quiz?",
@@ -306,17 +317,6 @@
           "allowedRegions": []
         },
         {
-          "id": "xX5kFp5zb78",
-          "title": "Who Would Survive in Hunger Games? | Team Torque | S3 E12",
-          "publishedAt": "2026-12-03T16:00:02Z",
-          "duration": "27:29",
-          "seconds": 1649,
-          "thumbnail": "https://i.ytimg.com/vi/xX5kFp5zb78/maxresdefault.jpg",
-          "source": "Atlassian Williams F1 Team",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
           "id": "0QWajL9LUc0",
           "title": "How a Passion for Rally Turned a Dream into a Reality",
           "publishedAt": "2026-12-03T11:00:02Z",
@@ -555,20 +555,6 @@
           "duration": "8:02",
           "seconds": 482,
           "thumbnail": "https://i.ytimg.com/vi/Cn4C153hCLk/maxresdefault.jpg",
-          "source": "FORMULA 1",
-          "blockedRegions": [
-            "BY",
-            "RU"
-          ],
-          "allowedRegions": []
-        },
-        {
-          "id": "tIiRK7hKScU",
-          "title": "Race Highlights | 2026 Mexico City Grand Prix",
-          "publishedAt": "2026-11-01T23:24:08Z",
-          "duration": "8:08",
-          "seconds": 488,
-          "thumbnail": "https://i.ytimg.com/vi/tIiRK7hKScU/maxresdefault.jpg",
           "source": "FORMULA 1",
           "blockedRegions": [
             "BY",
@@ -1431,6 +1417,17 @@
       "sourceURL": "https://www.youtube.com/channel/UC5lTEvtwu6SR3LMSmU9VZ2Q",
       "videos": [
         {
+          "id": "8VPfQbHYMak",
+          "title": "ICONIC! Alex Higgins Needs 'Impossible Break' to Survive vs Jimmy White | World Championship 1982",
+          "publishedAt": "2026-12-28T14:00:38Z",
+          "duration": "13:58",
+          "seconds": 838,
+          "thumbnail": "https://i.ytimg.com/vi/8VPfQbHYMak/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
           "id": "xr28oG8sdrA",
           "title": "MARCO'S FIRST 147!!! | Marco Fu vs Ken Doherty | 2000 Scottish Masters",
           "publishedAt": "2026-12-27T14:00:38Z",
@@ -1550,17 +1547,6 @@
           "source": "WST",
           "blockedRegions": [],
           "allowedRegions": []
-        },
-        {
-          "id": "Hmiza0iF7h8",
-          "title": "WORLD CHAMPION ON TOP! | Wu Yize vs Lyu Haotian | BetVictor Scottish Open 2026",
-          "publishedAt": "2026-12-19T07:00:17Z",
-          "duration": "10:05",
-          "seconds": 605,
-          "thumbnail": "https://i.ytimg.com/vi/Hmiza0iF7h8/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
         }
       ],
       "externalVideos": []
@@ -1670,17 +1656,6 @@
           "duration": "8:41",
           "seconds": 521,
           "thumbnail": "https://i.ytimg.com/vi/aMcDwgPgj4w/maxresdefault.jpg",
-          "source": "Lando Norris",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "w-mTXPKgGqM",
-          "title": "Winning the World Constructors Championship | LandoLOG 032",
-          "publishedAt": "2024-12-28T17:48:56Z",
-          "duration": "10:01",
-          "seconds": 601,
-          "thumbnail": "https://i.ytimg.com/vi/w-mTXPKgGqM/maxresdefault.jpg",
           "source": "Lando Norris",
           "blockedRegions": [],
           "allowedRegions": []
