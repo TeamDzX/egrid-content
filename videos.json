@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-28T17:52:41Z",
+  "generatedAt": "2026-12-29T15:48:49Z",
   "channels": [
     {
       "channelID": "f1",
@@ -1417,6 +1417,17 @@
       "sourceURL": "https://www.youtube.com/channel/UC5lTEvtwu6SR3LMSmU9VZ2Q",
       "videos": [
         {
+          "id": "PL5v00o-EL4",
+          "title": "YOU WON'T BELIEVE THE FRAME ENDING! Ronnie O'Sullivan vs John Higgins | Premier League 2008",
+          "publishedAt": "2026-12-29T14:00:25Z",
+          "duration": "12:07",
+          "seconds": 727,
+          "thumbnail": "https://i.ytimg.com/vi/PL5v00o-EL4/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
           "id": "8VPfQbHYMak",
           "title": "ICONIC! Alex Higgins Needs 'Impossible Break' to Survive vs Jimmy White | World Championship 1982",
           "publishedAt": "2026-12-28T14:00:38Z",
@@ -1533,17 +1544,6 @@
           "duration": "11:17",
           "seconds": 677,
           "thumbnail": "https://i.ytimg.com/vi/2fqD0-xzO6o/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "DK42sL1dNMc",
-          "title": "HEART-IN-MOUTH DUEL! | Zhou Yuelong vs Pang Junxu | BetVictor Scottish Open 2026",
-          "publishedAt": "2026-12-19T18:22:48Z",
-          "duration": "11:17",
-          "seconds": 677,
-          "thumbnail": "https://i.ytimg.com/vi/DK42sL1dNMc/maxresdefault.jpg",
           "source": "WST",
           "blockedRegions": [],
           "allowedRegions": []
