@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T04:41:55Z",
+  "generatedAt": "2026-12-30T01:55:12Z",
   "editions": [
+    {
+      "id": "2026-12-30-preview",
+      "kind": "preview",
+      "title": "This weekend on E-Grid",
+      "dateRange": "30 December – 4 January",
+      "intro": "A quiet week: nothing on across E-Grid's channels.",
+      "publishedAt": "2026-12-30T01:55:12Z",
+      "expiresAt": "2027-01-04T01:55:12Z",
+      "items": []
+    },
     {
       "id": "2026-12-29-recap",
       "kind": "recap",
@@ -30,16 +40,6 @@
       "intro": "A quiet week: nothing on across E-Grid's channels.",
       "publishedAt": "2026-12-27T02:39:51Z",
       "expiresAt": "2027-01-01T02:39:51Z",
-      "items": []
-    },
-    {
-      "id": "2026-12-26-preview",
-      "kind": "preview",
-      "title": "This weekend on E-Grid",
-      "dateRange": "25–28 December",
-      "intro": "A quiet week: nothing on across E-Grid's channels.",
-      "publishedAt": "2026-12-26T00:12:13Z",
-      "expiresAt": "2026-12-31T00:12:13Z",
       "items": []
     }
   ],
