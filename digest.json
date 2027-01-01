@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T06:45:15Z",
+  "generatedAt": "2027-01-01T02:50:40Z",
   "editions": [
+    {
+      "id": "2027-01-01-preview",
+      "kind": "preview",
+      "title": "This weekend on E-Grid",
+      "dateRange": "1–4 January",
+      "intro": "A quiet week: nothing on across E-Grid's channels.",
+      "publishedAt": "2027-01-01T02:50:40Z",
+      "expiresAt": "2027-01-06T02:50:40Z",
+      "items": []
+    },
     {
       "id": "2026-12-31-preview",
       "kind": "preview",
@@ -31,16 +41,6 @@
       "publishedAt": "2026-12-29T04:41:55Z",
       "expiresAt": "2027-01-02T04:41:55Z",
       "items": []
-    },
-    {
-      "id": "2026-12-28-recap",
-      "kind": "recap",
-      "title": "Last week on E-Grid",
-      "dateRange": "21–27 December",
-      "intro": "Nothing finished in the last seven days across E-Grid's channels.",
-      "publishedAt": "2026-12-28T02:55:09Z",
-      "expiresAt": "2027-01-01T02:55:09Z",
-      "items": []
     }
   ],
   "lastRaces": [
@@ -59,35 +59,10 @@
       "channelID": "f1",
       "channelName": "Formula 1",
       "headline": "Abu Dhabi Grand Prix",
-      "detail": "Yas Marina Circuit, UAE · Sun 6 Dec",
-      "body": "Max Verstappen took the Abu Dhabi Grand Prix from fourth on the grid, finishing 1.7 seconds clear of Oscar Piastri with Andrea Kimi Antonelli third. A dry afternoon saw two virtual safety cars, and Gabriel Bortoleto, Valtteri Bottas and Arvid Lindblad all failed to finish. Verstappen also claimed the fastest lap, while Antonelli's championship lead over him narrowed from 111 to 101 points.",
+      "detail": "Yas Marina Circuit, United Arab Emirates · Sun 6 Dec",
+      "body": "Formula 1 reaches the final Grand Prix of the season at the Yas Marina Circuit in the United Arab Emirates on Sunday 6 December, round 23 of the calendar. It is the last championship race of the year and the concluding event for drivers before the off-season begins.",
       "date": "2026-12-06",
       "round": 23,
-      "facts": [
-        "Max Verstappen won from 4th on the grid, 1.7 seconds ahead of Oscar Piastri",
-        "Fastest lap: Max Verstappen, 1:27.335",
-        "Did not finish: Gabriel Bortoleto, Valtteri Bottas and Arvid Lindblad",
-        "Andrea Kimi Antonelli's championship lead over Max Verstappen went from 111 to 101 points over the weekend",
-        "Virtual safety car on laps 2 and 38",
-        "Dry, 26°C air and 30°C track"
-      ],
-      "podium": [
-        {
-          "position": 1,
-          "name": "Max Verstappen",
-          "team": "Red Bull"
-        },
-        {
-          "position": 2,
-          "name": "Oscar Piastri",
-          "team": "McLaren"
-        },
-        {
-          "position": 3,
-          "name": "Andrea Kimi Antonelli",
-          "team": "Mercedes"
-        }
-      ],
       "factsVersion": 4,
       "writer": "own server"
     },
@@ -117,34 +92,9 @@
       "channelName": "NASCAR Cup Series",
       "headline": "Championship Race",
       "detail": "Homestead-Miami Speedway · Sun 8 Nov",
-      "body": "Ryan Blaney won from ninth on the grid, holding Tyler Reddick of 23XI Racing for a 0.314-second margin in a 267-lap race in which eight drivers traded the lead. William Byron completed the podium for Hendrick Motorsports behind him, while Larson's Chase edge over Bell fell from 67 to 49 points.",
+      "body": "NASCAR's Championship Race takes place at Homestead-Miami Speedway on Sunday 8 November, round 36 of the Cup Series calendar. It is the season finale that decides the title in a single decisive event.",
       "date": "2026-11-08",
       "round": 36,
-      "facts": [
-        "Ryan Blaney won from 9th on the grid",
-        "Most laps led: Denny Hamlin (87)",
-        "Stage winners: Stage 1 Tyler Reddick, Stage 2 Denny Hamlin",
-        "Margin of victory: 0.314 s",
-        "Kyle Larson's Chase lead over Christopher Bell went from 67 to 49 points this weekend, with the title decided",
-        "The win lifted Ryan Blaney from 7th to 4th in the Chase"
-      ],
-      "podium": [
-        {
-          "position": 1,
-          "name": "Ryan Blaney",
-          "team": "Team Penske"
-        },
-        {
-          "position": 2,
-          "name": "Tyler Reddick",
-          "team": "23XI Racing"
-        },
-        {
-          "position": 3,
-          "name": "William Byron",
-          "team": "Hendrick Motorsports"
-        }
-      ],
       "factsVersion": 4,
       "writer": "own server"
     },
