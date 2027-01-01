@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-31T15:19:40Z",
+  "generatedAt": "2027-01-01T15:51:21Z",
   "channels": [
     {
       "channelID": "f1",
@@ -295,17 +295,6 @@
           "allowedRegions": []
         },
         {
-          "id": "gxNRVF3-LQw",
-          "title": "Talking Bull REACTS To Max Verstappen's Thrilling Abu Dhabi GP Win!",
-          "publishedAt": "2026-12-07T14:26:55Z",
-          "duration": "26:57",
-          "seconds": 1617,
-          "thumbnail": "https://i.ytimg.com/vi/gxNRVF3-LQw/maxresdefault.jpg",
-          "source": "Red Bull Racing",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
           "id": "rBsZC20LzMY",
           "title": "The GABICO Challenge | Episode 06: The Final Showdown",
           "publishedAt": "2026-12-05T12:35:16Z",
@@ -400,6 +389,17 @@
           "duration": "1:57:10",
           "seconds": 7030,
           "thumbnail": "https://i.ytimg.com/vi/HxuLvtPZSmA/maxresdefault.jpg",
+          "source": "FIA",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
+          "id": "N3g9u4WN9lQ",
+          "title": "Main Race | LIVE | FIA F4 World Cup Macau 2026",
+          "publishedAt": "2026-11-22T02:38:12Z",
+          "duration": "1:32:26",
+          "seconds": 5546,
+          "thumbnail": "https://i.ytimg.com/vi/N3g9u4WN9lQ/maxresdefault.jpg",
           "source": "FIA",
           "blockedRegions": [],
           "allowedRegions": []
@@ -1417,6 +1417,17 @@
       "sourceURL": "https://www.youtube.com/channel/UC5lTEvtwu6SR3LMSmU9VZ2Q",
       "videos": [
         {
+          "id": "X7nuhy-nreI",
+          "title": "ICONS WRESTLE TO REACH CRUCIBLE FINAL! | Mark Selby vs Ronnie O'Sullivan | 2020 World Championship",
+          "publishedAt": "2027-01-01T14:00:19Z",
+          "duration": "25:41",
+          "seconds": 1541,
+          "thumbnail": "https://i.ytimg.com/vi/X7nuhy-nreI/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
           "id": "GtBxOqGomfg",
           "title": "SUPERB FINAL 147! | Judd Trump vs Matthew Selt in Turkey! | 12 Frames of Christmas",
           "publishedAt": "2026-12-30T18:00:33Z",
@@ -1533,17 +1544,6 @@
           "duration": "9:11",
           "seconds": 551,
           "thumbnail": "https://i.ytimg.com/vi/-rZHV7IApMI/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "OogOntBt5oU",
-          "title": "ALL-CHINA FINAL IN EDINBURGH! | Wu Yize vs Zhou Yuelong | BetVictor Scottish Open 2026",
-          "publishedAt": "2026-12-20T15:57:49Z",
-          "duration": "8:07",
-          "seconds": 487,
-          "thumbnail": "https://i.ytimg.com/vi/OogOntBt5oU/maxresdefault.jpg",
           "source": "WST",
           "blockedRegions": [],
           "allowedRegions": []
