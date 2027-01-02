@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2027-01-01T15:51:21Z",
+  "generatedAt": "2027-01-02T14:31:35Z",
   "channels": [
     {
       "channelID": "f1",
@@ -1417,6 +1417,17 @@
       "sourceURL": "https://www.youtube.com/channel/UC5lTEvtwu6SR3LMSmU9VZ2Q",
       "videos": [
         {
+          "id": "09UlEr8JjFI",
+          "title": "SNOOKER HISTORY! Ronnie O'Sullivan Produces WORLD RECORD 153 Break vs Ryan Day | World Open 2026!",
+          "publishedAt": "2027-01-02T14:00:30Z",
+          "duration": "14:02",
+          "seconds": 842,
+          "thumbnail": "https://i.ytimg.com/vi/09UlEr8JjFI/maxresdefault.jpg",
+          "source": "WST",
+          "blockedRegions": [],
+          "allowedRegions": []
+        },
+        {
           "id": "X7nuhy-nreI",
           "title": "ICONS WRESTLE TO REACH CRUCIBLE FINAL! | Mark Selby vs Ronnie O'Sullivan | 2020 World Championship",
           "publishedAt": "2027-01-01T14:00:19Z",
@@ -1533,17 +1544,6 @@
           "duration": "8:46",
           "seconds": 526,
           "thumbnail": "https://i.ytimg.com/vi/-kGr8p2uFsA/maxresdefault.jpg",
-          "source": "WST",
-          "blockedRegions": [],
-          "allowedRegions": []
-        },
-        {
-          "id": "-rZHV7IApMI",
-          "title": "THE FINAL MATCH OF 2026! | Wu Yize vs Zhou Yuelong | BetVictor Scottish Open 2026",
-          "publishedAt": "2026-12-20T20:27:28Z",
-          "duration": "9:11",
-          "seconds": 551,
-          "thumbnail": "https://i.ytimg.com/vi/-rZHV7IApMI/maxresdefault.jpg",
           "source": "WST",
           "blockedRegions": [],
           "allowedRegions": []
