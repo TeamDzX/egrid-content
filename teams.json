@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2027-01-01T16:00:54Z",
+ "generatedAt": "2027-01-02T14:46:47Z",
  "teams": [
   {
    "id": "formulae-jaguar-tcs-racing",
@@ -29,11 +29,11 @@
     ]
    },
    "review": {
-    "summary": "Leading the standings with 288 points, Jaguar have both drivers scoring well. Evans is third on 160 and Da Costa sixth on 128, a close gap between them. Neither has taken a win or podium so far.",
+    "summary": "Leading the championship on 288 points, seventeen clear of Porsche. Evans is third in the drivers' standings with 160, while Da Costa sits sixth on 128. Neither has taken a win or a podium this season, so their lead rests entirely on steady point-scoring rather than race victories.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2027-01-01T16:00:54Z"
+   "publishedAt": "2027-01-02T14:46:47Z"
   },
   {
    "id": "formulae-porsche-formula-e-team",
@@ -62,11 +62,11 @@
     ]
    },
    "review": {
-    "summary": "Second on 271 points, Porsche are well behind Jaguar but stay in touch through Wehrlein. He is top of the drivers on 169 while Müller sits ninth on 102, a wider split than their rivals.",
+    "summary": "Second on 271 points, seventeen behind Jaguar. Wehrlein leads the drivers' standings first with 169, but Müller is far off in ninth on 102. A wide gap between the two teammates, and neither has claimed a win or podium this season.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2027-01-01T16:00:54Z"
+   "publishedAt": "2027-01-02T14:46:47Z"
   },
   {
    "id": "formulae-mahindra-racing",
@@ -95,11 +95,11 @@
     ]
    },
    "review": {
-    "summary": "Third on 252 points, Mahindra keep both drivers in the points. Mortara is fifth on 137 and De Vries seventh on 115, so their pair are closely matched with neither a winner or podium yet.",
+    "summary": "Third on 252 points, twenty short of Porsche. Mortara is fifth with 137 and De Vries seventh on 115, a narrow spread that keeps the two close together. No wins or podiums yet, so their standing depends on consistent finishes.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2027-01-01T16:00:54Z"
+   "publishedAt": "2027-01-02T14:46:47Z"
   },
   {
    "id": "formulae-andretti-formula-e",
@@ -128,11 +128,11 @@
     ]
    },
    "review": {
-    "summary": "Fourth on 229 points, Andretti have Dennis as their main scorer. He is second on 164 while Drugovich sits fourteenth on 65, a large gap that leaves the team resting heavily on one driver.",
+    "summary": "Fourth on 229 points, twenty-three behind Mahindra. Dennis is second in the drivers' standings with 164, but Drugovich is well back in fourteenth on just 65. A large gap between the two teammates leaves most of the points to one driver.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2027-01-01T16:00:54Z"
+   "publishedAt": "2027-01-02T14:46:47Z"
   },
   {
    "id": "formulae-citroën-racing",
@@ -161,11 +161,11 @@
     ]
    },
    "review": {
-    "summary": "Fifth on 182 points, Citroën are in the middle of the field. Cassidy is eighth on 114 and Vergne twelfth on 68, so there is a clear lead role for Cassidy with Vergne trailing well behind.",
+    "summary": "Fifth on 182 points, forty-seven behind Andretti. Cassidy is eighth with 114 and Vergne twelfth on 68, so the team's points lean heavily toward one driver. No wins or podiums this season.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2027-01-01T16:00:54Z"
+   "publishedAt": "2027-01-02T14:46:47Z"
   },
   {
    "id": "formulae-nissan-formula-e-team",
@@ -194,11 +194,11 @@
     ]
    },
    "review": {
-    "summary": "Sixth on 157 points, Nissan rely strongly on Rowland. He is fourth on 137 while Nato is nineteenth with just 20, a very wide margin that leaves the team short of depth.",
+    "summary": "Sixth on 157 points, thirty-five behind Citroën. Rowland is fourth with 137 while Nato is nineteenth on just 20. A very wide spread between the two teammates leaves most of the points to one driver.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2027-01-01T16:00:54Z"
+   "publishedAt": "2027-01-02T14:46:47Z"
   },
   {
    "id": "formulae-envision-racing",
@@ -227,11 +227,11 @@
     ]
    },
    "review": {
-    "summary": "Seventh on 152 points, Envision have a modest pair. Buemi is tenth on 97 and Eriksson sixteenth on 55, so the points come mostly from Buemi with Eriksson clear of the back markers.",
+    "summary": "Seventh on 152 points, five behind Nissan. Buemi is tenth with 97 and Eriksson sixteenth on 55, a moderate gap between the two teammates. No wins or podiums this season.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2027-01-01T16:00:54Z"
+   "publishedAt": "2027-01-02T14:46:47Z"
   },
   {
    "id": "formulae-cupra-kiro",
@@ -260,11 +260,11 @@
     ]
    },
    "review": {
-    "summary": "Eighth on 128 points, Cupra Kiro are evenly matched. Martí is thirteenth on 66 and Ticktum fifteenth on 62, a narrow spread that keeps them competitive in the lower half of the field.",
+    "summary": "Eighth on 128 points, twenty-four behind Envision. Martí is thirteenth with 66 and Ticktum fifteenth on 62, a very narrow spread that keeps the two close together throughout.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2027-01-01T16:00:54Z"
+   "publishedAt": "2027-01-02T14:46:47Z"
   },
   {
    "id": "formulae-ds-penske",
@@ -293,11 +293,11 @@
     ]
    },
    "review": {
-    "summary": "Ninth on 91 points, DS Penske are near the back. Barnard is eleventh on 68 while Günther is eighteenth with just 23, a big gap that leaves them leaning heavily on one driver.",
+    "summary": "Ninth on 91 points, thirty-seven behind Cupra Kiro. Barnard is eleventh with 68 while Günther is eighteenth on just 23. A wide gap between the two teammates leaves most of the team's points to one driver.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2027-01-01T16:00:54Z"
+   "publishedAt": "2027-01-02T14:46:47Z"
   },
   {
    "id": "formulae-lola-yamaha-abt-formula-e-team",
@@ -326,11 +326,11 @@
     ]
    },
    "review": {
-    "summary": "Last on 35 points, Lola Yamaha ABT are well adrift. Di Grassi is seventeenth on 32 while Maloney is twentieth with just 3, so almost all of the team's score comes from one driver.",
+    "summary": "Tenth on 35 points, far behind everyone ahead. Di Grassi is seventeenth with 32 while Maloney is twentieth on just 3. A very wide spread leaves almost all of the team's points to one driver.",
     "lastRace": "",
     "writer": "own server"
    },
-   "publishedAt": "2027-01-01T16:00:54Z"
+   "publishedAt": "2027-01-02T14:46:47Z"
   }
  ],
  "drivers": [
@@ -349,10 +349,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Third in the standings with 160 points and no wins or podiums so far this season. He sits above teammate António Félix Da Costa, who trails behind on fewer points.",
+    "summary": "Evans sits third in the standings on 160 points after a winless, podium-less run so far. He holds a comfortable 32-point advantage over Jaguar TCS Racing teammate António Félix Da Costa, who trails sixth on 128.",
     "writer": "own server"
    },
-   "publishedAt": "2027-01-01T16:00:54Z"
+   "publishedAt": "2027-01-02T14:46:47Z"
   },
   {
    "channelID": "formulae",
@@ -369,10 +369,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Sixth in the standings with 128 points and no wins or podiums. He sits below teammate Mitch Evans, who leads the pair on 160.",
+    "summary": "Da Costa sits sixth on 128 points, still without a win or podium. He trails Jaguar TCS Racing teammate Mitch Evans by 32 in the standings, Evans sitting third on 160.",
     "writer": "own server"
    },
-   "publishedAt": "2027-01-01T16:00:54Z"
+   "publishedAt": "2027-01-02T14:46:47Z"
   },
   {
    "channelID": "formulae",
@@ -389,10 +389,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Top of the standings with 169 points and no wins or podiums yet this season. He sits above teammate Nico Müller, who trails on 102.",
+    "summary": "Wehrlein leads the championship on 169 points after a winless, podium-less season so far. He holds a 67-point lead over Porsche Formula E Team teammate Nico Müller, who sits ninth on 102.",
     "writer": "own server"
    },
-   "publishedAt": "2027-01-01T16:00:54Z"
+   "publishedAt": "2027-01-02T14:46:47Z"
   },
   {
    "channelID": "formulae",
@@ -409,10 +409,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Ninth in the standings with 102 points and no wins or podiums. He sits below teammate Pascal Wehrlein, who leads the pair on 169.",
+    "summary": "Müller sits ninth on 102 points without a win or podium. He traces Porsche Formula E Team teammate Pascal Wehrlein by 67 in the standings; Wehrlein leads first on 169.",
     "writer": "own server"
    },
-   "publishedAt": "2027-01-01T16:00:54Z"
+   "publishedAt": "2027-01-02T14:46:47Z"
   },
   {
    "channelID": "formulae",
@@ -429,10 +429,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Fifth in the standings with 137 points and no wins or podiums. He sits above teammate Nyck De Vries, who trails on 115.",
+    "summary": "Mortara sits fifth on 137 points without a win or podium. He holds a 22-point edge over Mahindra Racing teammate Nyck De Vries, who trails seventh on 115.",
     "writer": "own server"
    },
-   "publishedAt": "2027-01-01T16:00:54Z"
+   "publishedAt": "2027-01-02T14:46:47Z"
   },
   {
    "channelID": "formulae",
@@ -449,10 +449,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Seventh in the standings with 115 points and no wins or podiums. He sits below teammate Edoardo Mortara, who leads the pair on 137.",
+    "summary": "De Vries sits seventh on 115 points without a win or podium. He trails Mahindra Racing teammate Edoardo Mortara by 22 in the standings; Mortara sits fifth on 137.",
     "writer": "own server"
    },
-   "publishedAt": "2027-01-01T16:00:54Z"
+   "publishedAt": "2027-01-02T14:46:47Z"
   },
   {
    "channelID": "formulae",
@@ -469,10 +469,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Second in the standings with 164 points and no wins or podiums yet this season. He sits above teammate Felipe Drugovich, who trails on 65.",
+    "summary": "Dennis sits second on 164 points after a winless, podium-less run so far. He holds a substantial 99-point advantage over Andretti Formula E teammate Felipe Drugovich, who trails fourteenth on 65.",
     "writer": "own server"
    },
-   "publishedAt": "2027-01-01T16:00:54Z"
+   "publishedAt": "2027-01-02T14:46:47Z"
   },
   {
    "channelID": "formulae",
@@ -489,10 +489,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Fourteenth in the standings with 65 points and no wins or podiums. He sits below teammate Jake Dennis, who leads the pair on 164.",
+    "summary": "Drugovich sits fourteenth on 65 points without a win or podium. He traces Andretti Formula E teammate Jake Dennis by 99 in the standings; Dennis sits second on 164.",
     "writer": "own server"
    },
-   "publishedAt": "2027-01-01T16:00:54Z"
+   "publishedAt": "2027-01-02T14:46:47Z"
   },
   {
    "channelID": "formulae",
@@ -509,10 +509,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Cassidy sits eighth on 114 points, comfortably ahead of teammate Jean-Éric Vergne within Citroën's pairing. With no wins or podiums this season, his standing rests on consistent point-scoring rather than a single standout result.",
+    "summary": "Cassidy leads Citroën Racing's pair in the standings, eighth with 114 points and no wins or podiums this season. He holds a comfortable margin over team-mate Jean-Éric Vergne, who sits further back down the order.",
     "writer": "own server"
    },
-   "publishedAt": "2027-01-01T16:00:54Z"
+   "publishedAt": "2027-01-02T14:46:47Z"
   },
   {
    "channelID": "formulae",
@@ -529,10 +529,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Vergne sits twelfth on 68 points behind teammate Nick Cassidy in Citroën's pairing. He has yet to win or reach a podium this season, and the gap between the two keeps him mid-pack.",
+    "summary": "Vergne is the lower of Citroën's two drivers, twelfth on 68 points this season, with no wins or podiums. He trails team-mate Nick Cassidy in the standings.",
     "writer": "own server"
    },
-   "publishedAt": "2027-01-01T16:00:54Z"
+   "publishedAt": "2027-01-02T14:46:47Z"
   },
   {
    "channelID": "formulae",
@@ -549,10 +549,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Rowland leads Nissan's pairing in fourth on 137 points, well ahead of teammate Norman Nato. With no wins or podiums so far this season, his place comes from steady point-scoring rather than race victories.",
+    "summary": "Rowland tops Nissan Formula E Team's lineup, fourth in the standings with 137 points and no wins or podiums yet this season. He holds a clear advantage over team-mate Norman Nato, who sits well further back.",
     "writer": "own server"
    },
-   "publishedAt": "2027-01-01T16:00:54Z"
+   "publishedAt": "2027-01-02T14:46:47Z"
   },
   {
    "channelID": "formulae",
@@ -569,10 +569,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Nato sits nineteenth on just 20 points, some distance behind team-mate Oliver Rowland in Nissan's pairing. He has not won or reached a podium this season and is among the lower-ranked drivers.",
+    "summary": "Nato is the lower of Nissan's two drivers, nineteenth on 20 points this season, without a win or podium. He trails team-mate Oliver Rowland in the standings.",
     "writer": "own server"
    },
-   "publishedAt": "2027-01-01T16:00:54Z"
+   "publishedAt": "2027-01-02T14:46:47Z"
   },
   {
    "channelID": "formulae",
@@ -589,10 +589,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Buemi sits tenth on 97 points, ahead of teammate Joel Eriksson within Envision's pairing. No wins or podiums yet this season; his standing comes from accumulating points rather than race results.",
+    "summary": "Buemi leads Envision Racing's pair, tenth on 97 points with no wins or podiums this season. He sits ahead of team-mate Joel Eriksson, who is further down the order.",
     "writer": "own server"
    },
-   "publishedAt": "2027-01-01T16:00:54Z"
+   "publishedAt": "2027-01-02T14:46:47Z"
   },
   {
    "channelID": "formulae",
@@ -609,10 +609,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Eriksson sits sixteenth on 55 points behind team-mate Sébastien Buemi in Envision's pairing. He has not won or reached a podium this season and trails Buemi comfortably.",
+    "summary": "Eriksson is the lower of Envision's two drivers, sixteenth on 55 points and without a win or podium this season. He trails team-mate Sébastien Buemi in the standings.",
     "writer": "own server"
    },
-   "publishedAt": "2027-01-01T16:00:54Z"
+   "publishedAt": "2027-01-02T14:46:47Z"
   },
   {
    "channelID": "formulae",
@@ -629,10 +629,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Martí sits thirteenth on 66 points, narrowly ahead of teammate Dan Ticktum within Cupra Kiro's pairing. No wins or podiums so far this season; his place rests on steady point-scoring.",
+    "summary": "Martí leads Cupra Kiro's lineup, thirteenth on 66 points with no wins or podiums yet this season. He holds a narrow edge over team-mate Dan Ticktum, who sits just behind him.",
     "writer": "own server"
    },
-   "publishedAt": "2027-01-01T16:00:54Z"
+   "publishedAt": "2027-01-02T14:46:47Z"
   },
   {
    "channelID": "formulae",
@@ -649,10 +649,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Ticktum sits fifteenth on 62 points behind team-mate Josep Maria Martí in Cupra Kiro's pairing. He has not won or reached a podium this season and trails Martí closely.",
+    "summary": "Ticktum is the lower of Cupra Kiro's two drivers, fifteenth on 62 points and without a win or podium this season. He trails team-mate Josep Maria Martí in the standings.",
     "writer": "own server"
    },
-   "publishedAt": "2027-01-01T16:00:54Z"
+   "publishedAt": "2027-01-02T14:46:47Z"
   },
   {
    "channelID": "formulae",
@@ -669,10 +669,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Barnard sits 11th in the standings with 68 points and no wins or podiums so far this season. He holds a comfortable margin over DS Penske teammate Maximilian Günther, who is 18th on 23 points.",
+    "summary": "Taylor Barnard sits 11th in the standings with 68 points and no wins or podiums so far. He leads his DS Penske teammate Maximilian Günther comfortably, though neither has yet reached a podium.",
     "writer": "own server"
    },
-   "publishedAt": "2027-01-01T16:00:54Z"
+   "publishedAt": "2027-01-02T14:46:47Z"
   },
   {
    "channelID": "formulae",
@@ -689,10 +689,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Günther is 18th in the standings with 23 points and no wins or podiums yet. He trails DS Penske teammate Taylor Barnard, who sits comfortably ahead at 11th on 68 points.",
+    "summary": "Maximilian Günther is 18th in the standings with 23 points and no wins or podiums. He trails team-mate Taylor Barnard at DS Penske, who holds a comfortable lead over him.",
     "writer": "own server"
    },
-   "publishedAt": "2027-01-01T16:00:54Z"
+   "publishedAt": "2027-01-02T14:46:47Z"
   },
   {
    "channelID": "formulae",
@@ -709,10 +709,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Di Grassi is 17th in the standings with 32 points and no wins or podiums. He leads Lola Yamaha ABT teammate Zane Maloney, who sits 20th on just 3 points.",
+    "summary": "Lucas Di Grassi sits 17th in the standings with 32 points and no wins or podiums this season. He is well clear of his Lola Yamaha ABT team-mate Zane Maloney.",
     "writer": "own server"
    },
-   "publishedAt": "2027-01-01T16:00:54Z"
+   "publishedAt": "2027-01-02T14:46:47Z"
   },
   {
    "channelID": "formulae",
@@ -729,10 +729,10 @@
     "podiums": 0
    },
    "review": {
-    "summary": "Maloney is 20th in the standings with just 3 points and no wins or podiums this season. He trails Lola Yamaha ABT teammate Lucas Di Grassi comfortably, who sits 17th on 32 points.",
+    "summary": "Zane Maloney is 20th in the standings with just 3 points and no wins or podiums. He trails significantly behind team-mate Lucas Di Grassi at Lola Yamaha ABT.",
     "writer": "own server"
    },
-   "publishedAt": "2027-01-01T16:00:54Z"
+   "publishedAt": "2027-01-02T14:46:47Z"
   }
  ],
  "races": []
